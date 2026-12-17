@@ -1,0 +1,4323 @@
+﻿job_category,skill,jobs,group_jobs,rate_pct
+AI Evaluation,Python,33,170,19.41
+AI Evaluation,AI Evaluation Practice,16,170,9.41
+AI Evaluation,Model Evaluation,15,170,8.82
+AI Evaluation,CI/CD,13,170,7.65
+AI Evaluation,AI Agents,12,170,7.06
+AI Evaluation,Large Language Models,10,170,5.88
+AI Evaluation,SQL,8,170,4.71
+AI Evaluation,Statistics,8,170,4.71
+AI Evaluation,Data Quality,7,170,4.12
+AI Evaluation,Git,7,170,4.12
+AI Evaluation,JavaScript,6,170,3.53
+AI Evaluation,NLP,6,170,3.53
+AI Evaluation,Question Answering,6,170,3.53
+AI Evaluation,Red Teaming,6,170,3.53
+AI Evaluation,AWS,5,170,2.94
+AI Evaluation,Agent Evaluation,5,170,2.94
+AI Evaluation,C#,5,170,2.94
+AI Evaluation,CI/CD Pipelines,5,170,2.94
+AI Evaluation,Claude,5,170,2.94
+AI Evaluation,Playwright,5,170,2.94
+AI Evaluation,RAG,5,170,2.94
+AI Evaluation,TypeScript,5,170,2.94
+AI Evaluation,AI Ethics,4,170,2.35
+AI Evaluation,Distributed Systems,4,170,2.35
+AI Evaluation,LLM-as-Judge,4,170,2.35
+AI Evaluation,LangSmith,4,170,2.35
+AI Evaluation,Azure,3,170,1.76
+AI Evaluation,Benchmark Design,3,170,1.76
+AI Evaluation,Figma,3,170,1.76
+AI Evaluation,Java,3,170,1.76
+AI Evaluation,Kubernetes,3,170,1.76
+AI Evaluation,Microservices,3,170,1.76
+AI Evaluation,PMP,3,170,1.76
+AI Evaluation,Prompt Engineering,3,170,1.76
+AI Evaluation,SDLC,3,170,1.76
+AI Evaluation,Security Certification,3,170,1.76
+AI Evaluation,AI Governance,2,170,1.18
+AI Evaluation,AI Safety,2,170,1.18
+AI Evaluation,Adversarial Robustness,2,170,1.18
+AI Evaluation,C++,2,170,1.18
+AI Evaluation,Computer Vision,2,170,1.18
+AI Evaluation,Diffusion Models,2,170,1.18
+AI Evaluation,Docker,2,170,1.18
+AI Evaluation,Experimental Design,2,170,1.18
+AI Evaluation,Fine-tuning,2,170,1.18
+AI Evaluation,Gemini,2,170,1.18
+AI Evaluation,GitHub Copilot,2,170,1.18
+AI Evaluation,Go,2,170,1.18
+AI Evaluation,Google Cloud Platform,2,170,1.18
+AI Evaluation,LLM Observability,2,170,1.18
+AI Evaluation,MLOps,2,170,1.18
+AI Evaluation,Model Context Protocol,2,170,1.18
+AI Evaluation,Model Monitoring,2,170,1.18
+AI Evaluation,Multilingual NLP,2,170,1.18
+AI Evaluation,OpenTelemetry,2,170,1.18
+AI Evaluation,R,2,170,1.18
+AI Evaluation,RAG Architectures,2,170,1.18
+AI Evaluation,SLOs and SLAs,2,170,1.18
+AI Evaluation,Salesforce,2,170,1.18
+AI Evaluation,Testing & QA,2,170,1.18
+AI Evaluation,Tool Use / Function Calling,2,170,1.18
+AI Evaluation,A/B Testing,1,170,0.59
+AI Evaluation,Annotation & Data Labeling,1,170,0.59
+AI Evaluation,Arize,1,170,0.59
+AI Evaluation,Azure AI Search,1,170,0.59
+AI Evaluation,Azure DevOps,1,170,0.59
+AI Evaluation,Azure Monitor,1,170,0.59
+AI Evaluation,Azure OpenAI,1,170,0.59
+AI Evaluation,Braintrust,1,170,0.59
+AI Evaluation,Causal Inference,1,170,0.59
+AI Evaluation,Code Review,1,170,0.59
+AI Evaluation,Data Lineage,1,170,0.59
+AI Evaluation,Data Storytelling,1,170,0.59
+AI Evaluation,Datadog,1,170,0.59
+AI Evaluation,DeepEval,1,170,0.59
+AI Evaluation,Design Patterns,1,170,0.59
+AI Evaluation,DevOps,1,170,0.59
+AI Evaluation,ETL / ELT,1,170,0.59
+AI Evaluation,Elasticsearch,1,170,0.59
+AI Evaluation,Embeddings,1,170,0.59
+AI Evaluation,Explainability,1,170,0.59
+AI Evaluation,GPU Programming,1,170,0.59
+AI Evaluation,Grafana,1,170,0.59
+AI Evaluation,HTML,1,170,0.59
+AI Evaluation,Helm,1,170,0.59
+AI Evaluation,Image Generation,1,170,0.59
+AI Evaluation,JSON,1,170,0.59
+AI Evaluation,Kubeflow,1,170,0.59
+AI Evaluation,LangChain,1,170,0.59
+AI Evaluation,Linux,1,170,0.59
+AI Evaluation,LlamaIndex,1,170,0.59
+AI Evaluation,MLflow,1,170,0.59
+AI Evaluation,Motion Planning,1,170,0.59
+AI Evaluation,Multimodal Models,1,170,0.59
+AI Evaluation,MySQL,1,170,0.59
+AI Evaluation,NoSQL,1,170,0.59
+AI Evaluation,OpenAI Codex,1,170,0.59
+AI Evaluation,Pandas,1,170,0.59
+AI Evaluation,Pinecone,1,170,0.59
+AI Evaluation,Power BI,1,170,0.59
+AI Evaluation,Prometheus,1,170,0.59
+AI Evaluation,REST APIs,1,170,0.59
+AI Evaluation,ROS,1,170,0.59
+AI Evaluation,SaaS Platforms,1,170,0.59
+AI Evaluation,Semantic Kernel,1,170,0.59
+AI Evaluation,Sensor Fusion,1,170,0.59
+AI Evaluation,ServiceNow,1,170,0.59
+AI Evaluation,Simulation,1,170,0.59
+AI Evaluation,Snowflake,1,170,0.59
+AI Evaluation,Tableau,1,170,0.59
+AI Evaluation,Vector Databases,1,170,0.59
+AI Evaluation,Weaviate,1,170,0.59
+AI Evaluation,Weights & Biases,1,170,0.59
+AI Evaluation,XML,1,170,0.59
+AI Product,Python,284,2046,13.88
+AI Product,Large Language Models,237,2046,11.58
+AI Product,AI Agents,226,2046,11.05
+AI Product,Azure,158,2046,7.72
+AI Product,RAG,128,2046,6.26
+AI Product,SQL,119,2046,5.82
+AI Product,AWS,118,2046,5.77
+AI Product,Prompt Engineering,98,2046,4.79
+AI Product,TypeScript,95,2046,4.64
+AI Product,AI Ethics,90,2046,4.4
+AI Product,Google Cloud Platform,86,2046,4.2
+AI Product,Tool Use / Function Calling,86,2046,4.2
+AI Product,JavaScript,70,2046,3.42
+AI Product,CI/CD,67,2046,3.27
+AI Product,Git,65,2046,3.18
+AI Product,Kubernetes,62,2046,3.03
+AI Product,Claude,59,2046,2.88
+AI Product,Claude Code,57,2046,2.79
+AI Product,AI Governance,56,2046,2.74
+AI Product,LangChain,54,2046,2.64
+AI Product,SaaS Platforms,54,2046,2.64
+AI Product,MLOps,52,2046,2.54
+AI Product,Docker,51,2046,2.49
+AI Product,Data Quality,50,2046,2.44
+AI Product,Model Context Protocol,50,2046,2.44
+AI Product,OpenAI API,50,2046,2.44
+AI Product,Model Evaluation,48,2046,2.35
+AI Product,Quantization,48,2046,2.35
+AI Product,A/B Testing,47,2046,2.3
+AI Product,Privacy & Security,47,2046,2.3
+AI Product,Data Modeling,45,2046,2.2
+AI Product,Databricks,45,2046,2.2
+AI Product,LangGraph,45,2046,2.2
+AI Product,Speech Recognition,44,2046,2.15
+AI Product,Azure ML,43,2046,2.1
+AI Product,Audio Processing,42,2046,2.05
+AI Product,Speech Enhancement,42,2046,2.05
+AI Product,Fine-tuning,41,2046,2.0
+AI Product,Embeddings,40,2046,1.96
+AI Product,GitHub Copilot,40,2046,1.96
+AI Product,REST APIs,39,2046,1.91
+AI Product,Guardrails,37,2046,1.81
+AI Product,Context Engineering,36,2046,1.76
+AI Product,DevOps,36,2046,1.76
+AI Product,Snowflake,36,2046,1.76
+AI Product,Cursor,34,2046,1.66
+AI Product,Vertex AI,32,2046,1.56
+AI Product,Java,31,2046,1.52
+AI Product,Model Serving,31,2046,1.52
+AI Product,AWS Bedrock,30,2046,1.47
+AI Product,Microservices,30,2046,1.47
+AI Product,Vector Databases,30,2046,1.47
+AI Product,Anthropic API,29,2046,1.42
+AI Product,ETL / ELT,29,2046,1.42
+AI Product,Multi-Agent Systems,28,2046,1.37
+AI Product,React,28,2046,1.37
+AI Product,Salesforce,28,2046,1.37
+AI Product,Node.js,27,2046,1.32
+AI Product,Microsoft Copilot Studio,26,2046,1.27
+AI Product,C#,25,2046,1.22
+AI Product,Distributed Systems,25,2046,1.22
+AI Product,Statistics,25,2046,1.22
+AI Product,Azure AI Foundry,24,2046,1.17
+AI Product,PyTorch,24,2046,1.17
+AI Product,Apache Spark,23,2046,1.12
+AI Product,GPT,23,2046,1.12
+AI Product,Gemini,23,2046,1.12
+AI Product,Power BI,23,2046,1.12
+AI Product,Code Review,22,2046,1.08
+AI Product,Terraform,22,2046,1.08
+AI Product,CI/CD Pipelines,21,2046,1.03
+AI Product,Infrastructure as Code,21,2046,1.03
+AI Product,LlamaIndex,21,2046,1.03
+AI Product,Design Patterns,20,2046,0.98
+AI Product,OpenAI Codex,20,2046,0.98
+AI Product,AutoGen,19,2046,0.93
+AI Product,OAuth / OIDC,19,2046,0.93
+AI Product,CrewAI,18,2046,0.88
+AI Product,NLP,18,2046,0.88
+AI Product,PostgreSQL,18,2046,0.88
+AI Product,Semantic Kernel,18,2046,0.88
+AI Product,JSON,17,2046,0.83
+AI Product,MCP Servers,17,2046,0.83
+AI Product,AI Evaluation Practice,16,2046,0.78
+AI Product,Go,16,2046,0.78
+AI Product,Hugging Face,16,2046,0.78
+AI Product,MLflow,16,2046,0.78
+AI Product,Microsoft Excel,16,2046,0.78
+AI Product,Pinecone,16,2046,0.78
+AI Product,SDLC,16,2046,0.78
+AI Product,Figma,15,2046,0.73
+AI Product,GraphQL,15,2046,0.73
+AI Product,LLM Orchestration,15,2046,0.73
+AI Product,pgvector,15,2046,0.73
+AI Product,vLLM,15,2046,0.73
+AI Product,Azure DevOps,14,2046,0.68
+AI Product,NoSQL,14,2046,0.68
+AI Product,RAG Architectures,14,2046,0.68
+AI Product,AWS IAM,13,2046,0.64
+AI Product,Adversarial Robustness,13,2046,0.64
+AI Product,Airflow,13,2046,0.64
+AI Product,Amazon SageMaker,13,2046,0.64
+AI Product,Explainability,13,2046,0.64
+AI Product,FastAPI,13,2046,0.64
+AI Product,Linux,13,2046,0.64
+AI Product,Microsoft 365,13,2046,0.64
+AI Product,Milvus,13,2046,0.64
+AI Product,SAP,13,2046,0.64
+AI Product,TensorFlow,13,2046,0.64
+AI Product,Zapier,13,2046,0.64
+AI Product,Cost Optimization,12,2046,0.59
+AI Product,GPU Programming,12,2046,0.59
+AI Product,Hybrid Search,12,2046,0.59
+AI Product,Semantic Search,12,2046,0.59
+AI Product,Tableau,12,2046,0.59
+AI Product,Microsoft Entra ID,11,2046,0.54
+AI Product,Microsoft Fabric,11,2046,0.54
+AI Product,Time Series,11,2046,0.54
+AI Product,Triton,11,2046,0.54
+AI Product,CRM Systems,10,2046,0.49
+AI Product,Compliance Frameworks,10,2046,0.49
+AI Product,Kubeflow,10,2046,0.49
+AI Product,Multimodal Models,10,2046,0.49
+AI Product,ServiceNow,10,2046,0.49
+AI Product,AI Safety,9,2046,0.44
+AI Product,C++,9,2046,0.44
+AI Product,Computer Vision,9,2046,0.44
+AI Product,Data Storytelling,9,2046,0.44
+AI Product,OpenAI Agents SDK,9,2046,0.44
+AI Product,Oracle,9,2046,0.44
+AI Product,Pandas,9,2046,0.44
+AI Product,Azure AI Search,8,2046,0.39
+AI Product,Data Mesh,8,2046,0.39
+AI Product,DevSecOps,8,2046,0.39
+AI Product,Mistral,8,2046,0.39
+AI Product,Red Teaming,8,2046,0.39
+AI Product,Reinforcement Learning,8,2046,0.39
+AI Product,Reranking,8,2046,0.39
+AI Product,Streamlit,8,2046,0.39
+AI Product,Weaviate,8,2046,0.39
+AI Product,Azure AI Services,7,2046,0.34
+AI Product,Azure Key Vault,7,2046,0.34
+AI Product,BigQuery,7,2046,0.34
+AI Product,Chunking Strategies,7,2046,0.34
+AI Product,Hadoop,7,2046,0.34
+AI Product,Llama,7,2046,0.34
+AI Product,LoRA / PEFT,7,2046,0.34
+AI Product,Looker,7,2046,0.34
+AI Product,PMP,7,2046,0.34
+AI Product,Pydantic,7,2046,0.34
+AI Product,R,7,2046,0.34
+AI Product,Serverless,7,2046,0.34
+AI Product,Structured Output,7,2046,0.34
+AI Product,AI Observability,6,2046,0.29
+AI Product,CosmosDB,6,2046,0.29
+AI Product,Data Lineage,6,2046,0.29
+AI Product,Feature Engineering,6,2046,0.29
+AI Product,IoT,6,2046,0.29
+AI Product,Kafka,6,2046,0.29
+AI Product,MongoDB,6,2046,0.29
+AI Product,Rust,6,2046,0.29
+AI Product,Stripe,6,2046,0.29
+AI Product,Weights & Biases,6,2046,0.29
+AI Product,dbt,6,2046,0.29
+AI Product,scikit-learn,6,2046,0.29
+AI Product,AWS Certification,5,2046,0.24
+AI Product,Amazon ECS,5,2046,0.24
+AI Product,Azure Bicep,5,2046,0.24
+AI Product,Azure Monitor,5,2046,0.24
+AI Product,Claude Agent SDK,5,2046,0.24
+AI Product,FinOps,5,2046,0.24
+AI Product,Foundation Models,5,2046,0.24
+AI Product,Neo4j,5,2046,0.24
+AI Product,Prefect / Dagster,5,2046,0.24
+AI Product,RBAC,5,2046,0.24
+AI Product,Redis,5,2046,0.24
+AI Product,SLOs and SLAs,5,2046,0.24
+AI Product,XGBoost,5,2046,0.24
+AI Product,AI-Assisted Development,4,2046,0.2
+AI Product,AWS Lambda,4,2046,0.2
+AI Product,Amazon S3,4,2046,0.2
+AI Product,Arize,4,2046,0.2
+AI Product,Azure Logic Apps,4,2046,0.2
+AI Product,Bash,4,2046,0.2
+AI Product,HTML,4,2046,0.2
+AI Product,LangSmith,4,2046,0.2
+AI Product,Model Distillation,4,2046,0.2
+AI Product,Model Monitoring,4,2046,0.2
+AI Product,Model Registry,4,2046,0.2
+AI Product,Next.js,4,2046,0.2
+AI Product,OCR,4,2046,0.2
+AI Product,Playwright,4,2046,0.2
+AI Product,Qdrant,4,2046,0.2
+AI Product,Redshift,4,2046,0.2
+AI Product,SQL Server,4,2046,0.2
+AI Product,gRPC,4,2046,0.2
+AI Product,AWS Glue,3,2046,0.15
+AI Product,Amazon EC2,3,2046,0.15
+AI Product,Azure Certification,3,2046,0.15
+AI Product,Azure Databricks,3,2046,0.15
+AI Product,CSS,3,2046,0.15
+AI Product,Datadog,3,2046,0.15
+AI Product,DeepEval,3,2046,0.15
+AI Product,Distributed Training,3,2046,0.15
+AI Product,EHR Systems,3,2046,0.15
+AI Product,Google ADK,3,2046,0.15
+AI Product,Haystack,3,2046,0.15
+AI Product,InfiniBand,3,2046,0.15
+AI Product,Informatica,3,2046,0.15
+AI Product,LLM-as-Judge,3,2046,0.15
+AI Product,OpenTelemetry,3,2046,0.15
+AI Product,PII Handling,3,2046,0.15
+AI Product,Palantir Foundry,3,2046,0.15
+AI Product,Prometheus,3,2046,0.15
+AI Product,ROS,3,2046,0.15
+AI Product,Ruby,3,2046,0.15
+AI Product,Scala,3,2046,0.15
+AI Product,Transformers,3,2046,0.15
+AI Product,Vue,3,2046,0.15
+AI Product,Vue.js,3,2046,0.15
+AI Product,API Gateway,2,2046,0.1
+AI Product,Agent Memory,2,2046,0.1
+AI Product,Agent2Agent Protocol,2,2046,0.1
+AI Product,Anomaly Detection,2,2046,0.1
+AI Product,Argo,2,2046,0.1
+AI Product,Async Programming,2,2046,0.1
+AI Product,Azure OpenAI,2,2046,0.1
+AI Product,Azure Synapse,2,2046,0.1
+AI Product,Benchmark Design,2,2046,0.1
+AI Product,C,2,2046,0.1
+AI Product,CUDA,2,2046,0.1
+AI Product,ClickHouse,2,2046,0.1
+AI Product,Cloud Run,2,2046,0.1
+AI Product,DSPy,2,2046,0.1
+AI Product,DeepSeek,2,2046,0.1
+AI Product,Diffusion Models,2,2046,0.1
+AI Product,DynamoDB,2,2046,0.1
+AI Product,ELK Stack,2,2046,0.1
+AI Product,Elasticsearch,2,2046,0.1
+AI Product,FAISS,2,2046,0.1
+AI Product,Fairness & Bias,2,2046,0.1
+AI Product,GCP Certification,2,2046,0.1
+AI Product,Grafana,2,2046,0.1
+AI Product,Helm,2,2046,0.1
+AI Product,Hive,2,2046,0.1
+AI Product,JAX,2,2046,0.1
+AI Product,MATLAB,2,2046,0.1
+AI Product,Message Queues,2,2046,0.1
+AI Product,Microsoft Purview,2,2046,0.1
+AI Product,Parquet / Arrow,2,2046,0.1
+AI Product,Qwen,2,2046,0.1
+AI Product,RLHF,2,2046,0.1
+AI Product,Ray,2,2046,0.1
+AI Product,SQL CTEs & Window Functions,2,2046,0.1
+AI Product,Security Certification,2,2046,0.1
+AI Product,Snowflake Cortex,2,2046,0.1
+AI Product,Splunk,2,2046,0.1
+AI Product,Spring Boot,2,2046,0.1
+AI Product,Talend,2,2046,0.1
+AI Product,Testing & QA,2,2046,0.1
+AI Product,Agent Evaluation,1,2046,0.05
+AI Product,Albumentations,1,2046,0.05
+AI Product,Amazon VPC,1,2046,0.05
+AI Product,Azure Data Factory,1,2046,0.05
+AI Product,BERT,1,2046,0.05
+AI Product,Cassandra,1,2046,0.05
+AI Product,Causal Inference,1,2046,0.05
+AI Product,Chain-of-Thought Reasoning,1,2046,0.05
+AI Product,ChromaDB,1,2046,0.05
+AI Product,Clustering,1,2046,0.05
+AI Product,Cohere,1,2046,0.05
+AI Product,Control Systems,1,2046,0.05
+AI Product,DVC,1,2046,0.05
+AI Product,Dimensionality Reduction,1,2046,0.05
+AI Product,Django,1,2046,0.05
+AI Product,Dremio,1,2046,0.05
+AI Product,DuckDB,1,2046,0.05
+AI Product,Econometrics,1,2046,0.05
+AI Product,Event-Driven Architecture,1,2046,0.05
+AI Product,Exploratory Data Analysis,1,2046,0.05
+AI Product,Fivetran,1,2046,0.05
+AI Product,GPU Infrastructure,1,2046,0.05
+AI Product,Gradient Boosting,1,2046,0.05
+AI Product,High Performance Computing,1,2046,0.05
+AI Product,Imitation Learning,1,2046,0.05
+AI Product,Information Extraction,1,2046,0.05
+AI Product,Kotlin,1,2046,0.05
+AI Product,Kubernetes Certification,1,2046,0.05
+AI Product,LLM Inference Optimization,1,2046,0.05
+AI Product,LightGBM,1,2046,0.05
+AI Product,Manufacturing Execution Systems,1,2046,0.05
+AI Product,Multilingual NLP,1,2046,0.05
+AI Product,MySQL,1,2046,0.05
+AI Product,Named Entity Recognition,1,2046,0.05
+AI Product,Neural Networks,1,2046,0.05
+AI Product,NumPy,1,2046,0.05
+AI Product,ONNX,1,2046,0.05
+AI Product,OpenCV,1,2046,0.05
+AI Product,Optimization,1,2046,0.05
+AI Product,Pub/Sub,1,2046,0.05
+AI Product,Qlik,1,2046,0.05
+AI Product,RNN / LSTM,1,2046,0.05
+AI Product,Replit Agent,1,2046,0.05
+AI Product,Sentiment Analysis,1,2046,0.05
+AI Product,Simulation,1,2046,0.05
+AI Product,Site Reliability Engineering,1,2046,0.05
+AI Product,Snowpark,1,2046,0.05
+AI Product,Spark SQL,1,2046,0.05
+AI Product,Stanza,1,2046,0.05
+AI Product,Synthetic Data,1,2046,0.05
+AI Product,Text Generation,1,2046,0.05
+AI Product,Together AI,1,2046,0.05
+AI Product,Tokenization,1,2046,0.05
+AI Product,Topic Modeling,1,2046,0.05
+AI Product,VBA,1,2046,0.05
+AI Product,Vertica,1,2046,0.05
+AI Product,Vision-Language-Action Models,1,2046,0.05
+AI Product,Voice Agents,1,2046,0.05
+AI Product,WCAG Accessibility,1,2046,0.05
+AI Product,Wav2Vec,1,2046,0.05
+AI Product,Windsurf,1,2046,0.05
+AI Product,XML,1,2046,0.05
+AI Research,Python,781,3091,25.27
+AI Research,PyTorch,289,3091,9.35
+AI Research,C++,236,3091,7.64
+AI Research,Statistics,195,3091,6.31
+AI Research,Large Language Models,190,3091,6.15
+AI Research,Reinforcement Learning,123,3091,3.98
+AI Research,Computer Vision,122,3091,3.95
+AI Research,Go,103,3091,3.33
+AI Research,AI Agents,100,3091,3.24
+AI Research,Multimodal Models,99,3091,3.2
+AI Research,JAX,93,3091,3.01
+AI Research,Linux,93,3091,3.01
+AI Research,SQL,90,3091,2.91
+AI Research,Kubernetes,88,3091,2.85
+AI Research,TypeScript,88,3091,2.85
+AI Research,C,87,3091,2.81
+AI Research,Distributed Systems,84,3091,2.72
+AI Research,TensorFlow,83,3091,2.69
+AI Research,Fine-tuning,82,3091,2.65
+AI Research,GPU Programming,77,3091,2.49
+AI Research,Git,76,3091,2.46
+AI Research,AWS,71,3091,2.3
+AI Research,A/B Testing,69,3091,2.23
+AI Research,Distributed Training,65,3091,2.1
+AI Research,Docker,61,3091,1.97
+AI Research,Rust,60,3091,1.94
+AI Research,CUDA,53,3091,1.71
+AI Research,Azure,50,3091,1.62
+AI Research,MATLAB,50,3091,1.62
+AI Research,NLP,49,3091,1.59
+AI Research,Google Cloud Platform,48,3091,1.55
+AI Research,CI/CD,47,3091,1.52
+AI Research,R,46,3091,1.49
+AI Research,Audio Processing,44,3091,1.42
+AI Research,RLHF,44,3091,1.42
+AI Research,Tool Use / Function Calling,43,3091,1.39
+AI Research,Java,42,3091,1.36
+AI Research,Data Quality,38,3091,1.23
+AI Research,Explainability,38,3091,1.23
+AI Research,Transformers,38,3091,1.23
+AI Research,vLLM,38,3091,1.23
+AI Research,Experimental Design,37,3091,1.2
+AI Research,SaaS Platforms,37,3091,1.2
+AI Research,Terraform,37,3091,1.2
+AI Research,Model Evaluation,36,3091,1.16
+AI Research,Time Series,35,3091,1.13
+AI Research,Claude Code,34,3091,1.1
+AI Research,Hugging Face,33,3091,1.07
+AI Research,NumPy,33,3091,1.07
+AI Research,Infrastructure as Code,31,3091,1.0
+AI Research,LLM Inference Optimization,31,3091,1.0
+AI Research,Numerical Methods,31,3091,1.0
+AI Research,Pandas,30,3091,0.97
+AI Research,Privacy & Security,29,3091,0.94
+AI Research,React,29,3091,0.94
+AI Research,Microsoft Excel,28,3091,0.91
+AI Research,Model Serving,28,3091,0.91
+AI Research,Compliance Frameworks,27,3091,0.87
+AI Research,Design Patterns,27,3091,0.87
+AI Research,Cursor,24,3091,0.78
+AI Research,Data Modeling,24,3091,0.78
+AI Research,JavaScript,24,3091,0.78
+AI Research,Quantization,24,3091,0.78
+AI Research,ROS,24,3091,0.78
+AI Research,Bash,22,3091,0.71
+AI Research,DevOps,22,3091,0.71
+AI Research,Linear Algebra,22,3091,0.71
+AI Research,Synthetic Data,22,3091,0.71
+AI Research,Apache Spark,21,3091,0.68
+AI Research,Code Review,21,3091,0.68
+AI Research,Model Distillation,21,3091,0.68
+AI Research,Prompt Engineering,21,3091,0.68
+AI Research,Triton,21,3091,0.68
+AI Research,Multi-Agent Systems,20,3091,0.65
+AI Research,RAG,20,3091,0.65
+AI Research,Ray,20,3091,0.65
+AI Research,Red Teaming,20,3091,0.65
+AI Research,Control Systems,19,3091,0.61
+AI Research,MCP Servers,19,3091,0.61
+AI Research,OpenAI Codex,19,3091,0.61
+AI Research,scikit-learn,19,3091,0.61
+AI Research,Sensor Fusion,18,3091,0.58
+AI Research,Vision-Language-Action Models,18,3091,0.58
+AI Research,Async Programming,17,3091,0.55
+AI Research,HTML,17,3091,0.55
+AI Research,PostgreSQL,17,3091,0.55
+AI Research,Adversarial Robustness,16,3091,0.52
+AI Research,Imitation Learning,16,3091,0.52
+AI Research,Simulation,16,3091,0.52
+AI Research,CI/CD Pipelines,15,3091,0.49
+AI Research,Databricks,14,3091,0.45
+AI Research,Econometrics,14,3091,0.45
+AI Research,High Performance Computing,14,3091,0.45
+AI Research,NCCL,14,3091,0.45
+AI Research,Claude,13,3091,0.42
+AI Research,EHR Systems,13,3091,0.42
+AI Research,MLOps,13,3091,0.42
+AI Research,AWS IAM,12,3091,0.39
+AI Research,ETL / ELT,12,3091,0.39
+AI Research,Motion Planning,12,3091,0.39
+AI Research,Probability,12,3091,0.39
+AI Research,Text-to-Speech,12,3091,0.39
+AI Research,Embeddings,11,3091,0.36
+AI Research,GPU Infrastructure,11,3091,0.36
+AI Research,GRPO,11,3091,0.36
+AI Research,LangGraph,11,3091,0.36
+AI Research,Snowflake,11,3091,0.36
+AI Research,3D Vision,10,3091,0.32
+AI Research,CSS,10,3091,0.32
+AI Research,Manipulation,10,3091,0.32
+AI Research,Next.js,10,3091,0.32
+AI Research,OAuth / OIDC,10,3091,0.32
+AI Research,OpenAI Agents SDK,10,3091,0.32
+AI Research,AI Ethics,9,3091,0.29
+AI Research,Anthropic API,9,3091,0.29
+AI Research,Bayesian Methods,9,3091,0.29
+AI Research,Foundation Models,9,3091,0.29
+AI Research,GitHub Copilot,9,3091,0.29
+AI Research,Helm,9,3091,0.29
+AI Research,Kotlin,9,3091,0.29
+AI Research,OpenAI API,9,3091,0.29
+AI Research,Tokenization,9,3091,0.29
+AI Research,AI Safety,8,3091,0.26
+AI Research,Benchmark Design,8,3091,0.26
+AI Research,FHIR,8,3091,0.26
+AI Research,Fortran,8,3091,0.26
+AI Research,Microsoft Entra ID,8,3091,0.26
+AI Research,Neural Networks,8,3091,0.26
+AI Research,Stripe,8,3091,0.26
+AI Research,Swift,8,3091,0.26
+AI Research,Agent Memory,7,3091,0.23
+AI Research,Anomaly Detection,7,3091,0.23
+AI Research,Autonomous Driving,7,3091,0.23
+AI Research,Figma,7,3091,0.23
+AI Research,GPT,7,3091,0.23
+AI Research,Gurobi,7,3091,0.23
+AI Research,InfiniBand,7,3091,0.23
+AI Research,Information Extraction,7,3091,0.23
+AI Research,LoRA / PEFT,7,3091,0.23
+AI Research,MLflow,7,3091,0.23
+AI Research,Microservices,7,3091,0.23
+AI Research,ONNX,7,3091,0.23
+AI Research,Speech Recognition,7,3091,0.23
+AI Research,dbt,7,3091,0.23
+AI Research,AI-Assisted Development,6,3091,0.19
+AI Research,Causal Inference,6,3091,0.19
+AI Research,Data Storytelling,6,3091,0.19
+AI Research,Feature Engineering,6,3091,0.19
+AI Research,IoT,6,3091,0.19
+AI Research,LangChain,6,3091,0.19
+AI Research,Prometheus,6,3091,0.19
+AI Research,SAS,6,3091,0.19
+AI Research,SPSS,6,3091,0.19
+AI Research,Salesforce,6,3091,0.19
+AI Research,Testing & QA,6,3091,0.19
+AI Research,Verilog,6,3091,0.19
+AI Research,Weights & Biases,6,3091,0.19
+AI Research,Agent Evaluation,5,3091,0.16
+AI Research,Amazon VPC,5,3091,0.16
+AI Research,BigQuery,5,3091,0.16
+AI Research,Clustering,5,3091,0.16
+AI Research,Graph Machine Learning,5,3091,0.16
+AI Research,GraphQL,5,3091,0.16
+AI Research,Keras,5,3091,0.16
+AI Research,LLM Orchestration,5,3091,0.16
+AI Research,Model Context Protocol,5,3091,0.16
+AI Research,Offline RL,5,3091,0.16
+AI Research,Optimization,5,3091,0.16
+AI Research,REST APIs,5,3091,0.16
+AI Research,Scala,5,3091,0.16
+AI Research,Scaling Laws,5,3091,0.16
+AI Research,Semantic Search,5,3091,0.16
+AI Research,Tableau,5,3091,0.16
+AI Research,Video Understanding,5,3091,0.16
+AI Research,Wav2Vec,5,3091,0.16
+AI Research,XGBoost,5,3091,0.16
+AI Research,Airflow,4,3091,0.13
+AI Research,Amazon ECS,4,3091,0.13
+AI Research,Amazon SageMaker,4,3091,0.13
+AI Research,C#,4,3091,0.13
+AI Research,ELK Stack,4,3091,0.13
+AI Research,Grafana,4,3091,0.13
+AI Research,Hybrid Search,4,3091,0.13
+AI Research,Hypothesis Testing,4,3091,0.13
+AI Research,JSON,4,3091,0.13
+AI Research,Julia,4,3091,0.13
+AI Research,Kafka,4,3091,0.13
+AI Research,Matplotlib,4,3091,0.13
+AI Research,Medical Imaging,4,3091,0.13
+AI Research,Monte Carlo Methods,4,3091,0.13
+AI Research,Node.js,4,3091,0.13
+AI Research,Parquet / Arrow,4,3091,0.13
+AI Research,RBAC,4,3091,0.13
+AI Research,Recommender Systems,4,3091,0.13
+AI Research,Remote Sensing,4,3091,0.13
+AI Research,Reranking,4,3091,0.13
+AI Research,Site Reliability Engineering,4,3091,0.13
+AI Research,Vertex AI,4,3091,0.13
+AI Research,gRPC,4,3091,0.13
+AI Research,AI Evaluation Practice,3,3091,0.1
+AI Research,Chunking Strategies,3,3091,0.1
+AI Research,ClickHouse,3,3091,0.1
+AI Research,Dask,3,3091,0.1
+AI Research,DeepSeek,3,3091,0.1
+AI Research,DevSecOps,3,3091,0.1
+AI Research,Django,3,3091,0.1
+AI Research,FastAPI,3,3091,0.1
+AI Research,Flink,3,3091,0.1
+AI Research,GANs,3,3091,0.1
+AI Research,Gemini,3,3091,0.1
+AI Research,Graph Theory,3,3091,0.1
+AI Research,Guardrails,3,3091,0.1
+AI Research,Image Segmentation,3,3091,0.1
+AI Research,Information Theory,3,3091,0.1
+AI Research,Jupyter,3,3091,0.1
+AI Research,LLM-as-Judge,3,3091,0.1
+AI Research,Machine Translation,3,3091,0.1
+AI Research,Manufacturing Execution Systems,3,3091,0.1
+AI Research,Model Monitoring,3,3091,0.1
+AI Research,MongoDB,3,3091,0.1
+AI Research,Music Information Retrieval,3,3091,0.1
+AI Research,OpenCV,3,3091,0.1
+AI Research,Random Forest,3,3091,0.1
+AI Research,SDLC,3,3091,0.1
+AI Research,Text Generation,3,3091,0.1
+AI Research,VBA,3,3091,0.1
+AI Research,Vector Databases,3,3091,0.1
+AI Research,AI Governance,2,3091,0.06
+AI Research,AWS Bedrock,2,3091,0.06
+AI Research,Agent2Agent Protocol,2,3091,0.06
+AI Research,Amazon S3,2,3091,0.06
+AI Research,Context Engineering,2,3091,0.06
+AI Research,Data Lineage,2,3091,0.06
+AI Research,Datadog,2,3091,0.06
+AI Research,Diffusion Models,2,3091,0.06
+AI Research,Gradient Boosting,2,3091,0.06
+AI Research,Hadoop,2,3091,0.06
+AI Research,Image Generation,2,3091,0.06
+AI Research,Llama,2,3091,0.06
+AI Research,LlamaIndex,2,3091,0.06
+AI Research,Mechanistic Interpretability,2,3091,0.06
+AI Research,Mistral,2,3091,0.06
+AI Research,Named Entity Recognition,2,3091,0.06
+AI Research,NoSQL,2,3091,0.06
+AI Research,OCR,2,3091,0.06
+AI Research,Object Detection,2,3091,0.06
+AI Research,Optical Flow,2,3091,0.06
+AI Research,Oracle,2,3091,0.06
+AI Research,Palantir Foundry,2,3091,0.06
+AI Research,Playwright,2,3091,0.06
+AI Research,Polars,2,3091,0.06
+AI Research,Prefect / Dagster,2,3091,0.06
+AI Research,Question Answering,2,3091,0.06
+AI Research,Qwen,2,3091,0.06
+AI Research,Redis,2,3091,0.06
+AI Research,Regression,2,3091,0.06
+AI Research,Ruby,2,3091,0.06
+AI Research,SAP,2,3091,0.06
+AI Research,Security Certification,2,3091,0.06
+AI Research,Speech Enhancement,2,3091,0.06
+AI Research,Stanza,2,3091,0.06
+AI Research,Streamlit,2,3091,0.06
+AI Research,Together AI,2,3091,0.06
+AI Research,Vue,2,3091,0.06
+AI Research,llama.cpp,2,3091,0.06
+AI Research,spaCy,2,3091,0.06
+AI Research,AI Alignment,1,3091,0.03
+AI Research,AWS Lambda,1,3091,0.03
+AI Research,Amazon EC2,1,3091,0.03
+AI Research,Amazon EMR,1,3091,0.03
+AI Research,Argo,1,3091,0.03
+AI Research,Assembly,1,3091,0.03
+AI Research,AutoGen,1,3091,0.03
+AI Research,Azure Databricks,1,3091,0.03
+AI Research,Azure DevOps,1,3091,0.03
+AI Research,Azure ML,1,3091,0.03
+AI Research,Batch Inference,1,3091,0.03
+AI Research,Braintrust,1,3091,0.03
+AI Research,CNN,1,3091,0.03
+AI Research,Cassandra,1,3091,0.03
+AI Research,Change Data Capture,1,3091,0.03
+AI Research,Cost Optimization,1,3091,0.03
+AI Research,D3.js,1,3091,0.03
+AI Research,Data Mesh,1,3091,0.03
+AI Research,Dremio,1,3091,0.03
+AI Research,DynamoDB,1,3091,0.03
+AI Research,Exploratory Data Analysis,1,3091,0.03
+AI Research,Flask,1,3091,0.03
+AI Research,Generative AI,1,3091,0.03
+AI Research,Gensim,1,3091,0.03
+AI Research,Google ADK,1,3091,0.03
+AI Research,Groq,1,3091,0.03
+AI Research,Haskell,1,3091,0.03
+AI Research,Haystack,1,3091,0.03
+AI Research,Image Classification,1,3091,0.03
+AI Research,LightGBM,1,3091,0.03
+AI Research,Message Queues,1,3091,0.03
+AI Research,Microsoft 365,1,3091,0.03
+AI Research,Microsoft Purview,1,3091,0.03
+AI Research,Milvus,1,3091,0.03
+AI Research,Model Cards,1,3091,0.03
+AI Research,Model Registry,1,3091,0.03
+AI Research,Multilingual NLP,1,3091,0.03
+AI Research,MySQL,1,3091,0.03
+AI Research,NLTK,1,3091,0.03
+AI Research,Neo4j,1,3091,0.03
+AI Research,OpenTelemetry,1,3091,0.03
+AI Research,Pinecone,1,3091,0.03
+AI Research,Power BI,1,3091,0.03
+AI Research,Pub/Sub,1,3091,0.03
+AI Research,PyTorch Lightning,1,3091,0.03
+AI Research,Pydantic AI,1,3091,0.03
+AI Research,RAG Architectures,1,3091,0.03
+AI Research,RNN / LSTM,1,3091,0.03
+AI Research,SLOs and SLAs,1,3091,0.03
+AI Research,SQL Server,1,3091,0.03
+AI Research,Spark SQL,1,3091,0.03
+AI Research,Speaker Diarization,1,3091,0.03
+AI Research,Splunk,1,3091,0.03
+AI Research,Spring Boot,1,3091,0.03
+AI Research,Structured Output,1,3091,0.03
+AI Research,Support Vector Machine,1,3091,0.03
+AI Research,Text Classification,1,3091,0.03
+AI Research,Topic Modeling,1,3091,0.03
+AI Research,Transfer Learning,1,3091,0.03
+AI Research,Voice Agents,1,3091,0.03
+AI Research,WCAG Accessibility,1,3091,0.03
+AI Research,XML,1,3091,0.03
+Agentic AI,AI Agents,479,2180,21.97
+Agentic AI,Python,457,2180,20.96
+Agentic AI,Large Language Models,287,2180,13.17
+Agentic AI,Tool Use / Function Calling,207,2180,9.5
+Agentic AI,RAG,159,2180,7.29
+Agentic AI,AWS,154,2180,7.06
+Agentic AI,Azure,154,2180,7.06
+Agentic AI,CI/CD,153,2180,7.02
+Agentic AI,LangGraph,146,2180,6.7
+Agentic AI,TypeScript,140,2180,6.42
+Agentic AI,Prompt Engineering,137,2180,6.28
+Agentic AI,Model Context Protocol,121,2180,5.55
+Agentic AI,Git,112,2180,5.14
+Agentic AI,LangChain,112,2180,5.14
+Agentic AI,SQL,112,2180,5.14
+Agentic AI,Google Cloud Platform,109,2180,5.0
+Agentic AI,Kubernetes,107,2180,4.91
+Agentic AI,Guardrails,101,2180,4.63
+Agentic AI,Docker,98,2180,4.5
+Agentic AI,Multi-Agent Systems,93,2180,4.27
+Agentic AI,Claude Code,92,2180,4.22
+Agentic AI,Java,90,2180,4.13
+Agentic AI,Distributed Systems,88,2180,4.04
+Agentic AI,Go,77,2180,3.53
+Agentic AI,JavaScript,77,2180,3.53
+Agentic AI,GitHub Copilot,75,2180,3.44
+Agentic AI,CrewAI,73,2180,3.35
+Agentic AI,Claude,71,2180,3.26
+Agentic AI,REST APIs,70,2180,3.21
+Agentic AI,DevOps,66,2180,3.03
+Agentic AI,Microservices,65,2180,2.98
+Agentic AI,PostgreSQL,64,2180,2.94
+Agentic AI,SaaS Platforms,64,2180,2.94
+Agentic AI,AutoGen,59,2180,2.71
+Agentic AI,Embeddings,59,2180,2.71
+Agentic AI,OpenAI API,59,2180,2.71
+Agentic AI,Model Evaluation,58,2180,2.66
+Agentic AI,AI Ethics,55,2180,2.52
+Agentic AI,React,55,2180,2.52
+Agentic AI,CI/CD Pipelines,49,2180,2.25
+Agentic AI,Context Engineering,49,2180,2.25
+Agentic AI,Design Patterns,49,2180,2.25
+Agentic AI,PyTorch,46,2180,2.11
+Agentic AI,Vector Databases,46,2180,2.11
+Agentic AI,Cursor,44,2180,2.02
+Agentic AI,Fine-tuning,44,2180,2.02
+Agentic AI,A/B Testing,43,2180,1.97
+Agentic AI,MCP Servers,43,2180,1.97
+Agentic AI,C++,42,2180,1.93
+Agentic AI,Node.js,42,2180,1.93
+Agentic AI,Statistics,39,2180,1.79
+Agentic AI,Data Modeling,38,2180,1.74
+Agentic AI,Infrastructure as Code,38,2180,1.74
+Agentic AI,Gemini,37,2180,1.7
+Agentic AI,C#,35,2180,1.61
+Agentic AI,Terraform,35,2180,1.61
+Agentic AI,LlamaIndex,34,2180,1.56
+Agentic AI,FastAPI,33,2180,1.51
+Agentic AI,Anthropic API,32,2180,1.47
+Agentic AI,LangSmith,32,2180,1.47
+Agentic AI,OAuth / OIDC,32,2180,1.47
+Agentic AI,Salesforce,32,2180,1.47
+Agentic AI,AWS Bedrock,31,2180,1.42
+Agentic AI,Semantic Kernel,31,2180,1.42
+Agentic AI,Agent2Agent Protocol,30,2180,1.38
+Agentic AI,Async Programming,29,2180,1.33
+Agentic AI,Code Review,29,2180,1.33
+Agentic AI,Databricks,29,2180,1.33
+Agentic AI,Kafka,29,2180,1.33
+Agentic AI,MLOps,29,2180,1.33
+Agentic AI,Azure ML,28,2180,1.28
+Agentic AI,Linux,28,2180,1.28
+Agentic AI,OpenAI Codex,28,2180,1.28
+Agentic AI,TensorFlow,28,2180,1.28
+Agentic AI,Adversarial Robustness,27,2180,1.24
+Agentic AI,Agent Memory,27,2180,1.24
+Agentic AI,Snowflake,27,2180,1.24
+Agentic AI,ServiceNow,26,2180,1.19
+Agentic AI,AI Governance,25,2180,1.15
+Agentic AI,GPT,25,2180,1.15
+Agentic AI,LLM Orchestration,25,2180,1.15
+Agentic AI,NLP,25,2180,1.15
+Agentic AI,OpenTelemetry,24,2180,1.1
+Agentic AI,GraphQL,22,2180,1.01
+Agentic AI,Redis,22,2180,1.01
+Agentic AI,Vertex AI,22,2180,1.01
+Agentic AI,AWS IAM,21,2180,0.96
+Agentic AI,Apache Spark,21,2180,0.96
+Agentic AI,Google ADK,21,2180,0.96
+Agentic AI,MongoDB,21,2180,0.96
+Agentic AI,Semantic Search,21,2180,0.96
+Agentic AI,Multimodal Models,20,2180,0.92
+Agentic AI,Privacy & Security,20,2180,0.92
+Agentic AI,Reranking,20,2180,0.92
+Agentic AI,Azure AI Foundry,19,2180,0.87
+Agentic AI,CRM Systems,19,2180,0.87
+Agentic AI,Hybrid Search,19,2180,0.87
+Agentic AI,JSON,19,2180,0.87
+Agentic AI,Microsoft Copilot Studio,19,2180,0.87
+Agentic AI,MySQL,19,2180,0.87
+Agentic AI,Pinecone,19,2180,0.87
+Agentic AI,Testing & QA,19,2180,0.87
+Agentic AI,Zapier,19,2180,0.87
+Agentic AI,Agent Evaluation,18,2180,0.83
+Agentic AI,Azure DevOps,18,2180,0.83
+Agentic AI,Chunking Strategies,18,2180,0.83
+Agentic AI,Computer Vision,18,2180,0.83
+Agentic AI,OpenAI Agents SDK,18,2180,0.83
+Agentic AI,AI Evaluation Practice,17,2180,0.78
+Agentic AI,Data Quality,17,2180,0.78
+Agentic AI,Message Queues,17,2180,0.78
+Agentic AI,Reinforcement Learning,17,2180,0.78
+Agentic AI,vLLM,17,2180,0.78
+Agentic AI,CSS,16,2180,0.73
+Agentic AI,HTML,16,2180,0.73
+Agentic AI,Scala,16,2180,0.73
+Agentic AI,Claude Agent SDK,15,2180,0.69
+Agentic AI,ETL / ELT,15,2180,0.69
+Agentic AI,Microsoft Excel,15,2180,0.69
+Agentic AI,RAG Architectures,15,2180,0.69
+Agentic AI,gRPC,15,2180,0.69
+Agentic AI,scikit-learn,15,2180,0.69
+Agentic AI,AI Observability,14,2180,0.64
+Agentic AI,CUDA,14,2180,0.64
+Agentic AI,Hugging Face,14,2180,0.64
+Agentic AI,NoSQL,14,2180,0.64
+Agentic AI,Prometheus,14,2180,0.64
+Agentic AI,SDLC,14,2180,0.64
+Agentic AI,Structured Output,14,2180,0.64
+Agentic AI,pgvector,14,2180,0.64
+Agentic AI,BigQuery,13,2180,0.6
+Agentic AI,Explainability,13,2180,0.6
+Agentic AI,Model Serving,13,2180,0.6
+Agentic AI,NumPy,13,2180,0.6
+Agentic AI,Power BI,13,2180,0.6
+Agentic AI,Rust,13,2180,0.6
+Agentic AI,SAP,13,2180,0.6
+Agentic AI,Serverless,13,2180,0.6
+Agentic AI,DeepEval,12,2180,0.55
+Agentic AI,Site Reliability Engineering,12,2180,0.55
+Agentic AI,Spring Boot,12,2180,0.55
+Agentic AI,C,11,2180,0.5
+Agentic AI,Data Storytelling,11,2180,0.5
+Agentic AI,Datadog,11,2180,0.5
+Agentic AI,Compliance Frameworks,10,2180,0.46
+Agentic AI,Event-Driven Architecture,10,2180,0.46
+Agentic AI,Llama,10,2180,0.46
+Agentic AI,Neo4j,10,2180,0.46
+Agentic AI,Pandas,10,2180,0.46
+Agentic AI,Playwright,10,2180,0.46
+Agentic AI,Red Teaming,10,2180,0.46
+Agentic AI,Time Series,10,2180,0.46
+Agentic AI,Weaviate,10,2180,0.46
+Agentic AI,Azure AI Search,9,2180,0.41
+Agentic AI,Bash,9,2180,0.41
+Agentic AI,Data Mesh,9,2180,0.41
+Agentic AI,Elasticsearch,9,2180,0.41
+Agentic AI,FAISS,9,2180,0.41
+Agentic AI,IoT,9,2180,0.41
+Agentic AI,MLflow,9,2180,0.41
+Agentic AI,PHP,9,2180,0.41
+Agentic AI,SQL Server,9,2180,0.41
+Agentic AI,Airflow,8,2180,0.37
+Agentic AI,Argo,8,2180,0.37
+Agentic AI,DevSecOps,8,2180,0.37
+Agentic AI,DynamoDB,8,2180,0.37
+Agentic AI,Next.js,8,2180,0.37
+Agentic AI,Pub/Sub,8,2180,0.37
+Agentic AI,Transformers,8,2180,0.37
+Agentic AI,API Gateway,7,2180,0.32
+Agentic AI,Amazon S3,7,2180,0.32
+Agentic AI,Amazon SageMaker,7,2180,0.32
+Agentic AI,Arize,7,2180,0.32
+Agentic AI,Grafana,7,2180,0.32
+Agentic AI,Kotlin,7,2180,0.32
+Agentic AI,LLM Observability,7,2180,0.32
+Agentic AI,LLM-as-Judge,7,2180,0.32
+Agentic AI,Microsoft 365,7,2180,0.32
+Agentic AI,OCR,7,2180,0.32
+Agentic AI,Ruby,7,2180,0.32
+Agentic AI,Tableau,7,2180,0.32
+Agentic AI,AWS Lambda,6,2180,0.28
+Agentic AI,Cloud Run,6,2180,0.28
+Agentic AI,Django,6,2180,0.28
+Agentic AI,Flask,6,2180,0.28
+Agentic AI,GPU Programming,6,2180,0.28
+Agentic AI,Helm,6,2180,0.28
+Agentic AI,Oracle,6,2180,0.28
+Agentic AI,Qdrant,6,2180,0.28
+Agentic AI,Voice Agents,6,2180,0.28
+Agentic AI,AI Safety,5,2180,0.23
+Agentic AI,AWS Certification,5,2180,0.23
+Agentic AI,Azure Bicep,5,2180,0.23
+Agentic AI,Braintrust,5,2180,0.23
+Agentic AI,ChromaDB,5,2180,0.23
+Agentic AI,Cost Optimization,5,2180,0.23
+Agentic AI,Figma,5,2180,0.23
+Agentic AI,Mistral,5,2180,0.23
+Agentic AI,Model Monitoring,5,2180,0.23
+Agentic AI,Ollama,5,2180,0.23
+Agentic AI,Pydantic AI,5,2180,0.23
+Agentic AI,SLOs and SLAs,5,2180,0.23
+Agentic AI,Vue,5,2180,0.23
+Agentic AI,Windsurf,5,2180,0.23
+Agentic AI,dbt,5,2180,0.23
+Agentic AI,AI-Assisted Development,4,2180,0.18
+Agentic AI,Amazon ECS,4,2180,0.18
+Agentic AI,Azure Databricks,4,2180,0.18
+Agentic AI,Benchmark Design,4,2180,0.18
+Agentic AI,Chain-of-Thought Reasoning,4,2180,0.18
+Agentic AI,High Performance Computing,4,2180,0.18
+Agentic AI,Information Extraction,4,2180,0.18
+Agentic AI,JAX,4,2180,0.18
+Agentic AI,Matplotlib,4,2180,0.18
+Agentic AI,Microsoft Entra ID,4,2180,0.18
+Agentic AI,Microsoft Fabric,4,2180,0.18
+Agentic AI,Prefect / Dagster,4,2180,0.18
+Agentic AI,R,4,2180,0.18
+Agentic AI,RLHF,4,2180,0.18
+Agentic AI,Snowflake Cortex,4,2180,0.18
+Agentic AI,Speech Recognition,4,2180,0.18
+Agentic AI,Text Classification,4,2180,0.18
+Agentic AI,Text-to-Speech,4,2180,0.18
+Agentic AI,Tokenization,4,2180,0.18
+Agentic AI,Anomaly Detection,3,2180,0.14
+Agentic AI,Azure Key Vault,3,2180,0.14
+Agentic AI,Azure Monitor,3,2180,0.14
+Agentic AI,Causal Inference,3,2180,0.14
+Agentic AI,ClickHouse,3,2180,0.14
+Agentic AI,Clustering,3,2180,0.14
+Agentic AI,CosmosDB,3,2180,0.14
+Agentic AI,Distributed Training,3,2180,0.14
+Agentic AI,DuckDB,3,2180,0.14
+Agentic AI,ELK Stack,3,2180,0.14
+Agentic AI,Experimental Design,3,2180,0.14
+Agentic AI,Feature Engineering,3,2180,0.14
+Agentic AI,FinOps,3,2180,0.14
+Agentic AI,Firebase,3,2180,0.14
+Agentic AI,Hypothesis Testing,3,2180,0.14
+Agentic AI,Kubeflow,3,2180,0.14
+Agentic AI,LoRA / PEFT,3,2180,0.14
+Agentic AI,MATLAB,3,2180,0.14
+Agentic AI,Milvus,3,2180,0.14
+Agentic AI,Model Distillation,3,2180,0.14
+Agentic AI,ONNX,3,2180,0.14
+Agentic AI,PII Handling,3,2180,0.14
+Agentic AI,Parquet / Arrow,3,2180,0.14
+Agentic AI,Pydantic,3,2180,0.14
+Agentic AI,Question Answering,3,2180,0.14
+Agentic AI,RBAC,3,2180,0.14
+Agentic AI,Security Certification,3,2180,0.14
+Agentic AI,Sentiment Analysis,3,2180,0.14
+Agentic AI,Splunk,3,2180,0.14
+Agentic AI,Streamlit,3,2180,0.14
+Agentic AI,Stripe,3,2180,0.14
+Agentic AI,Wav2Vec,3,2180,0.14
+Agentic AI,Amazon EMR,2,2180,0.09
+Agentic AI,Architecture Decision Records,2,2180,0.09
+Agentic AI,Azure Logic Apps,2,2180,0.09
+Agentic AI,Azure OpenAI,2,2180,0.09
+Agentic AI,Azure SQL,2,2180,0.09
+Agentic AI,CNN,2,2180,0.09
+Agentic AI,Cohere,2,2180,0.09
+Agentic AI,DSPy,2,2180,0.09
+Agentic AI,Data Lineage,2,2180,0.09
+Agentic AI,DeepSeek,2,2180,0.09
+Agentic AI,Fairness & Bias,2,2180,0.09
+Agentic AI,Fivetran,2,2180,0.09
+Agentic AI,Flink,2,2180,0.09
+Agentic AI,GRPO,2,2180,0.09
+Agentic AI,Hadoop,2,2180,0.09
+Agentic AI,Keras,2,2180,0.09
+Agentic AI,Model Registry,2,2180,0.09
+Agentic AI,Neural Networks,2,2180,0.09
+Agentic AI,Quantization,2,2180,0.09
+Agentic AI,Qwen,2,2180,0.09
+Agentic AI,RNN / LSTM,2,2180,0.09
+Agentic AI,Ray,2,2180,0.09
+Agentic AI,Redshift,2,2180,0.09
+Agentic AI,Snowpark,2,2180,0.09
+Agentic AI,Swift,2,2180,0.09
+Agentic AI,Verilog,2,2180,0.09
+Agentic AI,Vertex AI Search,2,2180,0.09
+Agentic AI,XGBoost,2,2180,0.09
+Agentic AI,llama.cpp,2,2180,0.09
+Agentic AI,AI Alignment,1,2180,0.05
+Agentic AI,Amazon EC2,1,2180,0.05
+Agentic AI,Amazon VPC,1,2180,0.05
+Agentic AI,Annotation & Data Labeling,1,2180,0.05
+Agentic AI,Audio Processing,1,2180,0.05
+Agentic AI,Azure Synapse,1,2180,0.05
+Agentic AI,BERT,1,2180,0.05
+Agentic AI,Batch Inference,1,2180,0.05
+Agentic AI,Control Systems,1,2180,0.05
+Agentic AI,D3.js,1,2180,0.05
+Agentic AI,DAX,1,2180,0.05
+Agentic AI,Databricks Workflows,1,2180,0.05
+Agentic AI,Delta Live Tables,1,2180,0.05
+Agentic AI,EHR Systems,1,2180,0.05
+Agentic AI,Foundation Models,1,2180,0.05
+Agentic AI,GANs,1,2180,0.05
+Agentic AI,GCP Certification,1,2180,0.05
+Agentic AI,Gensim,1,2180,0.05
+Agentic AI,Google Dataflow,1,2180,0.05
+Agentic AI,Graph Theory,1,2180,0.05
+Agentic AI,HBase,1,2180,0.05
+Agentic AI,Haystack,1,2180,0.05
+Agentic AI,Hive,1,2180,0.05
+Agentic AI,Image Classification,1,2180,0.05
+Agentic AI,Image Generation,1,2180,0.05
+Agentic AI,Imitation Learning,1,2180,0.05
+Agentic AI,InfluxDB,1,2180,0.05
+Agentic AI,Informatica,1,2180,0.05
+Agentic AI,Jupyter,1,2180,0.05
+Agentic AI,Kubernetes Certification,1,2180,0.05
+Agentic AI,LLM Inference Optimization,1,2180,0.05
+Agentic AI,LightGBM,1,2180,0.05
+Agentic AI,Linear Algebra,1,2180,0.05
+Agentic AI,Looker,1,2180,0.05
+Agentic AI,Manufacturing Execution Systems,1,2180,0.05
+Agentic AI,Microsoft Purview,1,2180,0.05
+Agentic AI,Motion Planning,1,2180,0.05
+Agentic AI,Music Information Retrieval,1,2180,0.05
+Agentic AI,NLTK,1,2180,0.05
+Agentic AI,Numerical Methods,1,2180,0.05
+Agentic AI,OpenCV,1,2180,0.05
+Agentic AI,PMP,1,2180,0.05
+Agentic AI,Plotly,1,2180,0.05
+Agentic AI,Polars,1,2180,0.05
+Agentic AI,ROS,1,2180,0.05
+Agentic AI,Recommender Systems,1,2180,0.05
+Agentic AI,SQL CTEs & Window Functions,1,2180,0.05
+Agentic AI,SQLite,1,2180,0.05
+Agentic AI,Sensor Fusion,1,2180,0.05
+Agentic AI,Sentry,1,2180,0.05
+Agentic AI,Simulation,1,2180,0.05
+Agentic AI,Spark SQL,1,2180,0.05
+Agentic AI,Stanza,1,2180,0.05
+Agentic AI,Summarization,1,2180,0.05
+Agentic AI,Synthetic Data,1,2180,0.05
+Agentic AI,Vue.js,1,2180,0.05
+Agentic AI,WCAG Accessibility,1,2180,0.05
+Agentic AI,Weights & Biases,1,2180,0.05
+Agentic AI,Whisper,1,2180,0.05
+Agentic AI,XML,1,2180,0.05
+Agentic AI,spaCy,1,2180,0.05
+Artificial Intelligence,Python,1552,5359,28.96
+Artificial Intelligence,Large Language Models,776,5359,14.48
+Artificial Intelligence,AI Agents,738,5359,13.77
+Artificial Intelligence,Azure,583,5359,10.88
+Artificial Intelligence,AWS,528,5359,9.85
+Artificial Intelligence,Prompt Engineering,472,5359,8.81
+Artificial Intelligence,RAG,465,5359,8.68
+Artificial Intelligence,CI/CD,460,5359,8.58
+Artificial Intelligence,Google Cloud Platform,436,5359,8.14
+Artificial Intelligence,SQL,423,5359,7.89
+Artificial Intelligence,Git,397,5359,7.41
+Artificial Intelligence,Docker,389,5359,7.26
+Artificial Intelligence,PyTorch,380,5359,7.09
+Artificial Intelligence,LangChain,357,5359,6.66
+Artificial Intelligence,Kubernetes,350,5359,6.53
+Artificial Intelligence,Tool Use / Function Calling,335,5359,6.25
+Artificial Intelligence,TypeScript,321,5359,5.99
+Artificial Intelligence,TensorFlow,305,5359,5.69
+Artificial Intelligence,MLOps,303,5359,5.65
+Artificial Intelligence,Embeddings,258,5359,4.81
+Artificial Intelligence,LangGraph,257,5359,4.8
+Artificial Intelligence,Java,254,5359,4.74
+Artificial Intelligence,Fine-tuning,221,5359,4.12
+Artificial Intelligence,Statistics,217,5359,4.05
+Artificial Intelligence,Distributed Systems,213,5359,3.97
+Artificial Intelligence,OpenAI API,203,5359,3.79
+Artificial Intelligence,NLP,197,5359,3.68
+Artificial Intelligence,Model Evaluation,196,5359,3.66
+Artificial Intelligence,CI/CD Pipelines,177,5359,3.3
+Artificial Intelligence,Guardrails,175,5359,3.27
+Artificial Intelligence,Model Context Protocol,174,5359,3.25
+Artificial Intelligence,AI Ethics,172,5359,3.21
+Artificial Intelligence,scikit-learn,171,5359,3.19
+Artificial Intelligence,JavaScript,163,5359,3.04
+Artificial Intelligence,Databricks,162,5359,3.02
+Artificial Intelligence,FastAPI,162,5359,3.02
+Artificial Intelligence,Microservices,160,5359,2.99
+Artificial Intelligence,Vector Databases,160,5359,2.99
+Artificial Intelligence,Infrastructure as Code,155,5359,2.89
+Artificial Intelligence,DevOps,152,5359,2.84
+Artificial Intelligence,REST APIs,150,5359,2.8
+Artificial Intelligence,Claude,147,5359,2.74
+Artificial Intelligence,Multi-Agent Systems,141,5359,2.63
+Artificial Intelligence,Computer Vision,139,5359,2.59
+Artificial Intelligence,LlamaIndex,139,5359,2.59
+Artificial Intelligence,Claude Code,134,5359,2.5
+Artificial Intelligence,Azure ML,133,5359,2.48
+Artificial Intelligence,Design Patterns,129,5359,2.41
+Artificial Intelligence,Snowflake,128,5359,2.39
+Artificial Intelligence,Terraform,117,5359,2.18
+Artificial Intelligence,ETL / ELT,116,5359,2.16
+Artificial Intelligence,React,116,5359,2.16
+Artificial Intelligence,A/B Testing,115,5359,2.15
+Artificial Intelligence,C++,114,5359,2.13
+Artificial Intelligence,Go,114,5359,2.13
+Artificial Intelligence,CrewAI,113,5359,2.11
+Artificial Intelligence,Data Quality,113,5359,2.11
+Artificial Intelligence,Model Serving,112,5359,2.09
+Artificial Intelligence,Apache Spark,111,5359,2.07
+Artificial Intelligence,GitHub Copilot,111,5359,2.07
+Artificial Intelligence,Vertex AI,111,5359,2.07
+Artificial Intelligence,Node.js,109,5359,2.03
+Artificial Intelligence,Data Modeling,106,5359,1.98
+Artificial Intelligence,PostgreSQL,106,5359,1.98
+Artificial Intelligence,AWS Bedrock,105,5359,1.96
+Artificial Intelligence,MLflow,101,5359,1.88
+Artificial Intelligence,Anthropic API,99,5359,1.85
+Artificial Intelligence,AutoGen,97,5359,1.81
+Artificial Intelligence,Hugging Face,97,5359,1.81
+Artificial Intelligence,Gemini,93,5359,1.74
+Artificial Intelligence,AI Governance,90,5359,1.68
+Artificial Intelligence,Chunking Strategies,88,5359,1.64
+Artificial Intelligence,C#,86,5359,1.6
+Artificial Intelligence,Context Engineering,86,5359,1.6
+Artificial Intelligence,Privacy & Security,77,5359,1.44
+Artificial Intelligence,Multimodal Models,76,5359,1.42
+Artificial Intelligence,R,76,5359,1.42
+Artificial Intelligence,Amazon SageMaker,75,5359,1.4
+Artificial Intelligence,SDLC,75,5359,1.4
+Artificial Intelligence,Semantic Kernel,74,5359,1.38
+Artificial Intelligence,Pinecone,73,5359,1.36
+Artificial Intelligence,GPT,72,5359,1.34
+Artificial Intelligence,SaaS Platforms,71,5359,1.32
+Artificial Intelligence,Cursor,70,5359,1.31
+Artificial Intelligence,Code Review,69,5359,1.29
+Artificial Intelligence,Feature Engineering,68,5359,1.27
+Artificial Intelligence,Kafka,68,5359,1.27
+Artificial Intelligence,NoSQL,67,5359,1.25
+Artificial Intelligence,Pandas,67,5359,1.25
+Artificial Intelligence,Reinforcement Learning,64,5359,1.19
+Artificial Intelligence,Time Series,62,5359,1.16
+Artificial Intelligence,AWS IAM,59,5359,1.1
+Artificial Intelligence,Linux,59,5359,1.1
+Artificial Intelligence,Azure AI Foundry,58,5359,1.08
+Artificial Intelligence,NumPy,55,5359,1.03
+Artificial Intelligence,BigQuery,54,5359,1.01
+Artificial Intelligence,MCP Servers,54,5359,1.01
+Artificial Intelligence,PII Handling,54,5359,1.01
+Artificial Intelligence,Semantic Search,54,5359,1.01
+Artificial Intelligence,LLM Orchestration,53,5359,0.99
+Artificial Intelligence,LangSmith,53,5359,0.99
+Artificial Intelligence,GPU Programming,52,5359,0.97
+Artificial Intelligence,Data Mesh,51,5359,0.95
+Artificial Intelligence,Serverless,51,5359,0.95
+Artificial Intelligence,Transformers,50,5359,0.93
+Artificial Intelligence,Scala,49,5359,0.91
+Artificial Intelligence,Weaviate,49,5359,0.91
+Artificial Intelligence,Airflow,48,5359,0.9
+Artificial Intelligence,Azure AI Search,47,5359,0.88
+Artificial Intelligence,Microsoft Fabric,47,5359,0.88
+Artificial Intelligence,Model Monitoring,47,5359,0.88
+Artificial Intelligence,Salesforce,47,5359,0.88
+Artificial Intelligence,Elasticsearch,46,5359,0.86
+Artificial Intelligence,Next.js,46,5359,0.86
+Artificial Intelligence,pgvector,46,5359,0.86
+Artificial Intelligence,Adversarial Robustness,44,5359,0.82
+Artificial Intelligence,Explainability,44,5359,0.82
+Artificial Intelligence,vLLM,44,5359,0.82
+Artificial Intelligence,Microsoft Copilot Studio,43,5359,0.8
+Artificial Intelligence,OpenAI Codex,43,5359,0.8
+Artificial Intelligence,AI Evaluation Practice,42,5359,0.78
+Artificial Intelligence,Power BI,42,5359,0.78
+Artificial Intelligence,Google ADK,41,5359,0.77
+Artificial Intelligence,Llama,41,5359,0.77
+Artificial Intelligence,Reranking,41,5359,0.77
+Artificial Intelligence,JSON,39,5359,0.73
+Artificial Intelligence,CUDA,38,5359,0.71
+Artificial Intelligence,Data Storytelling,37,5359,0.69
+Artificial Intelligence,Django,37,5359,0.69
+Artificial Intelligence,MongoDB,37,5359,0.69
+Artificial Intelligence,OpenTelemetry,37,5359,0.69
+Artificial Intelligence,FAISS,36,5359,0.67
+Artificial Intelligence,JAX,36,5359,0.67
+Artificial Intelligence,OAuth / OIDC,36,5359,0.67
+Artificial Intelligence,Testing & QA,35,5359,0.65
+Artificial Intelligence,dbt,35,5359,0.65
+Artificial Intelligence,Azure DevOps,34,5359,0.63
+Artificial Intelligence,Flask,34,5359,0.63
+Artificial Intelligence,HTML,34,5359,0.63
+Artificial Intelligence,Hybrid Search,34,5359,0.63
+Artificial Intelligence,Mistral,33,5359,0.62
+Artificial Intelligence,Model Registry,33,5359,0.62
+Artificial Intelligence,RBAC,33,5359,0.62
+Artificial Intelligence,Agent Memory,31,5359,0.58
+Artificial Intelligence,GraphQL,31,5359,0.58
+Artificial Intelligence,Hadoop,31,5359,0.58
+Artificial Intelligence,Microsoft Excel,31,5359,0.58
+Artificial Intelligence,Red Teaming,31,5359,0.58
+Artificial Intelligence,Structured Output,31,5359,0.58
+Artificial Intelligence,Zapier,31,5359,0.58
+Artificial Intelligence,Keras,30,5359,0.56
+Artificial Intelligence,LoRA / PEFT,30,5359,0.56
+Artificial Intelligence,Streamlit,30,5359,0.56
+Artificial Intelligence,Azure AI Services,29,5359,0.54
+Artificial Intelligence,Quantization,29,5359,0.54
+Artificial Intelligence,Spring Boot,29,5359,0.54
+Artificial Intelligence,Agent2Agent Protocol,28,5359,0.52
+Artificial Intelligence,Microsoft 365,28,5359,0.52
+Artificial Intelligence,OpenAI Agents SDK,28,5359,0.52
+Artificial Intelligence,RAG Architectures,28,5359,0.52
+Artificial Intelligence,Tableau,28,5359,0.52
+Artificial Intelligence,AWS Lambda,27,5359,0.5
+Artificial Intelligence,Cloud Run,27,5359,0.5
+Artificial Intelligence,Grafana,27,5359,0.5
+Artificial Intelligence,Haystack,27,5359,0.5
+Artificial Intelligence,Rust,27,5359,0.5
+Artificial Intelligence,Synthetic Data,27,5359,0.5
+Artificial Intelligence,Amazon S3,26,5359,0.49
+Artificial Intelligence,Async Programming,26,5359,0.49
+Artificial Intelligence,Cost Optimization,26,5359,0.49
+Artificial Intelligence,Milvus,26,5359,0.49
+Artificial Intelligence,Oracle,26,5359,0.49
+Artificial Intelligence,ServiceNow,26,5359,0.49
+Artificial Intelligence,Amazon ECS,25,5359,0.47
+Artificial Intelligence,Delta Live Tables,25,5359,0.47
+Artificial Intelligence,Qdrant,25,5359,0.47
+Artificial Intelligence,CSS,24,5359,0.45
+Artificial Intelligence,Foundation Models,24,5359,0.45
+Artificial Intelligence,Kubeflow,24,5359,0.45
+Artificial Intelligence,MySQL,24,5359,0.45
+Artificial Intelligence,SAP,24,5359,0.45
+Artificial Intelligence,SQL Server,24,5359,0.45
+Artificial Intelligence,XGBoost,24,5359,0.45
+Artificial Intelligence,Pub/Sub,23,5359,0.43
+Artificial Intelligence,Redis,23,5359,0.43
+Artificial Intelligence,Anomaly Detection,22,5359,0.41
+Artificial Intelligence,Pydantic,22,5359,0.41
+Artificial Intelligence,Vue,22,5359,0.41
+Artificial Intelligence,Bash,21,5359,0.39
+Artificial Intelligence,Compliance Frameworks,21,5359,0.39
+Artificial Intelligence,DevSecOps,21,5359,0.39
+Artificial Intelligence,Neural Networks,21,5359,0.39
+Artificial Intelligence,C,20,5359,0.37
+Artificial Intelligence,DeepEval,20,5359,0.37
+Artificial Intelligence,Microsoft Entra ID,20,5359,0.37
+Artificial Intelligence,OCR,20,5359,0.37
+Artificial Intelligence,Snowpark,20,5359,0.37
+Artificial Intelligence,Prometheus,19,5359,0.35
+Artificial Intelligence,Snowflake Cortex,19,5359,0.35
+Artificial Intelligence,CRM Systems,18,5359,0.34
+Artificial Intelligence,Claude Agent SDK,18,5359,0.34
+Artificial Intelligence,High Performance Computing,18,5359,0.34
+Artificial Intelligence,IoT,18,5359,0.34
+Artificial Intelligence,Message Queues,18,5359,0.34
+Artificial Intelligence,OpenCV,18,5359,0.34
+Artificial Intelligence,AI Observability,17,5359,0.32
+Artificial Intelligence,Azure Monitor,17,5359,0.32
+Artificial Intelligence,Clustering,17,5359,0.32
+Artificial Intelligence,LLM Observability,17,5359,0.32
+Artificial Intelligence,Neo4j,17,5359,0.32
+Artificial Intelligence,ONNX,17,5359,0.32
+Artificial Intelligence,Security Certification,17,5359,0.32
+Artificial Intelligence,AI-Assisted Development,16,5359,0.3
+Artificial Intelligence,Datadog,16,5359,0.3
+Artificial Intelligence,Distributed Training,16,5359,0.3
+Artificial Intelligence,DynamoDB,16,5359,0.3
+Artificial Intelligence,LLM Inference Optimization,16,5359,0.3
+Artificial Intelligence,Model Distillation,16,5359,0.3
+Artificial Intelligence,Ray,16,5359,0.3
+Artificial Intelligence,Arize,15,5359,0.28
+Artificial Intelligence,Azure Key Vault,15,5359,0.28
+Artificial Intelligence,Databricks Workflows,15,5359,0.28
+Artificial Intelligence,Redshift,15,5359,0.28
+Artificial Intelligence,AI Safety,14,5359,0.26
+Artificial Intelligence,API Gateway,14,5359,0.26
+Artificial Intelligence,Helm,14,5359,0.26
+Artificial Intelligence,Hive,14,5359,0.26
+Artificial Intelligence,Tokenization,14,5359,0.26
+Artificial Intelligence,Weights & Biases,14,5359,0.26
+Artificial Intelligence,LLM-as-Judge,13,5359,0.24
+Artificial Intelligence,Prefect / Dagster,13,5359,0.24
+Artificial Intelligence,Qwen,13,5359,0.24
+Artificial Intelligence,Speech Recognition,13,5359,0.24
+Artificial Intelligence,Vertex AI Search,13,5359,0.24
+Artificial Intelligence,gRPC,13,5359,0.24
+Artificial Intelligence,AWS Glue,12,5359,0.22
+Artificial Intelligence,Azure Data Factory,12,5359,0.22
+Artificial Intelligence,Feature Store,12,5359,0.22
+Artificial Intelligence,FinOps,12,5359,0.22
+Artificial Intelligence,LightGBM,12,5359,0.22
+Artificial Intelligence,Ollama,12,5359,0.22
+Artificial Intelligence,Pydantic AI,12,5359,0.22
+Artificial Intelligence,Azure Logic Apps,11,5359,0.21
+Artificial Intelligence,CosmosDB,11,5359,0.21
+Artificial Intelligence,Data Lineage,11,5359,0.21
+Artificial Intelligence,Jupyter,11,5359,0.21
+Artificial Intelligence,Random Forest,11,5359,0.21
+Artificial Intelligence,Site Reliability Engineering,11,5359,0.21
+Artificial Intelligence,Vue.js,11,5359,0.21
+Artificial Intelligence,AWS Certification,10,5359,0.19
+Artificial Intelligence,Architecture Decision Records,10,5359,0.19
+Artificial Intelligence,Audio Processing,10,5359,0.19
+Artificial Intelligence,Braintrust,10,5359,0.19
+Artificial Intelligence,Event-Driven Architecture,10,5359,0.19
+Artificial Intelligence,Experimental Design,10,5359,0.19
+Artificial Intelligence,HBase,10,5359,0.19
+Artificial Intelligence,Parquet / Arrow,10,5359,0.19
+Artificial Intelligence,RLHF,10,5359,0.19
+Artificial Intelligence,Recommender Systems,10,5359,0.19
+Artificial Intelligence,Amazon VPC,9,5359,0.17
+Artificial Intelligence,Argo,9,5359,0.17
+Artificial Intelligence,Azure Bicep,9,5359,0.17
+Artificial Intelligence,BERT,9,5359,0.17
+Artificial Intelligence,CNN,9,5359,0.17
+Artificial Intelligence,Fairness & Bias,9,5359,0.17
+Artificial Intelligence,GANs,9,5359,0.17
+Artificial Intelligence,Gradient Boosting,9,5359,0.17
+Artificial Intelligence,Linear Algebra,9,5359,0.17
+Artificial Intelligence,Named Entity Recognition,9,5359,0.17
+Artificial Intelligence,Azure OpenAI,8,5359,0.15
+Artificial Intelligence,Cohere,8,5359,0.15
+Artificial Intelligence,Control Systems,8,5359,0.15
+Artificial Intelligence,Flink,8,5359,0.15
+Artificial Intelligence,GPU Infrastructure,8,5359,0.15
+Artificial Intelligence,Kotlin,8,5359,0.15
+Artificial Intelligence,Numerical Methods,8,5359,0.15
+Artificial Intelligence,Palantir Foundry,8,5359,0.15
+Artificial Intelligence,Plotly,8,5359,0.15
+Artificial Intelligence,SAS,8,5359,0.15
+Artificial Intelligence,SLOs and SLAs,8,5359,0.15
+Artificial Intelligence,Support Vector Machine,8,5359,0.15
+Artificial Intelligence,Triton,8,5359,0.15
+Artificial Intelligence,spaCy,8,5359,0.15
+Artificial Intelligence,Agent Evaluation,7,5359,0.13
+Artificial Intelligence,Amazon EventBridge,7,5359,0.13
+Artificial Intelligence,Azure Databricks,7,5359,0.13
+Artificial Intelligence,Bayesian Methods,7,5359,0.13
+Artificial Intelligence,Causal Inference,7,5359,0.13
+Artificial Intelligence,ChromaDB,7,5359,0.13
+Artificial Intelligence,DeepSeek,7,5359,0.13
+Artificial Intelligence,Exploratory Data Analysis,7,5359,0.13
+Artificial Intelligence,GRPO,7,5359,0.13
+Artificial Intelligence,Google Dataflow,7,5359,0.13
+Artificial Intelligence,LiteLLM,7,5359,0.13
+Artificial Intelligence,Object Detection,7,5359,0.13
+Artificial Intelligence,Playwright,7,5359,0.13
+Artificial Intelligence,Sentiment Analysis,7,5359,0.13
+Artificial Intelligence,Vertica,7,5359,0.13
+Artificial Intelligence,Amazon EC2,6,5359,0.11
+Artificial Intelligence,Annotation & Data Labeling,6,5359,0.11
+Artificial Intelligence,Azure Synapse,6,5359,0.11
+Artificial Intelligence,Chain-of-Thought Reasoning,6,5359,0.11
+Artificial Intelligence,Dimensionality Reduction,6,5359,0.11
+Artificial Intelligence,Dremio,6,5359,0.11
+Artificial Intelligence,Hyperparameter Tuning,6,5359,0.11
+Artificial Intelligence,MATLAB,6,5359,0.11
+Artificial Intelligence,Matplotlib,6,5359,0.11
+Artificial Intelligence,RNN / LSTM,6,5359,0.11
+Artificial Intelligence,Ruby,6,5359,0.11
+Artificial Intelligence,Stripe,6,5359,0.11
+Artificial Intelligence,Text-to-Speech,6,5359,0.11
+Artificial Intelligence,Amazon EMR,5,5359,0.09
+Artificial Intelligence,Azure SQL,5,5359,0.09
+Artificial Intelligence,Cassandra,5,5359,0.09
+Artificial Intelligence,Change Data Capture,5,5359,0.09
+Artificial Intelligence,DSPy,5,5359,0.09
+Artificial Intelligence,DVC,5,5359,0.09
+Artificial Intelligence,Econometrics,5,5359,0.09
+Artificial Intelligence,Fivetran,5,5359,0.09
+Artificial Intelligence,GCP Certification,5,5359,0.09
+Artificial Intelligence,Google BigQuery ML,5,5359,0.09
+Artificial Intelligence,Information Extraction,5,5359,0.09
+Artificial Intelligence,Kubernetes Certification,5,5359,0.09
+Artificial Intelligence,Looker,5,5359,0.09
+Artificial Intelligence,Manufacturing Execution Systems,5,5359,0.09
+Artificial Intelligence,Medical Imaging,5,5359,0.09
+Artificial Intelligence,Microsoft Purview,5,5359,0.09
+Artificial Intelligence,ROS,5,5359,0.09
+Artificial Intelligence,Sensor Fusion,5,5359,0.09
+Artificial Intelligence,Simulation,5,5359,0.09
+Artificial Intelligence,Spark SQL,5,5359,0.09
+Artificial Intelligence,Splunk,5,5359,0.09
+Artificial Intelligence,Wav2Vec,5,5359,0.09
+Artificial Intelligence,XML,5,5359,0.09
+Artificial Intelligence,Databricks Certification,4,5359,0.07
+Artificial Intelligence,Figma,4,5359,0.07
+Artificial Intelligence,Gymnasium,4,5359,0.07
+Artificial Intelligence,Hypothesis Testing,4,5359,0.07
+Artificial Intelligence,Image Classification,4,5359,0.07
+Artificial Intelligence,Imitation Learning,4,5359,0.07
+Artificial Intelligence,Informatica,4,5359,0.07
+Artificial Intelligence,NLTK,4,5359,0.07
+Artificial Intelligence,Perl,4,5359,0.07
+Artificial Intelligence,Qlik,4,5359,0.07
+Artificial Intelligence,Regression,4,5359,0.07
+Artificial Intelligence,Sentry,4,5359,0.07
+Artificial Intelligence,Shadow Deployment,4,5359,0.07
+Artificial Intelligence,Text Classification,4,5359,0.07
+Artificial Intelligence,Transfer Learning,4,5359,0.07
+Artificial Intelligence,Whisper,4,5359,0.07
+Artificial Intelligence,Windsurf,4,5359,0.07
+Artificial Intelligence,YOLO,4,5359,0.07
+Artificial Intelligence,llama.cpp,4,5359,0.07
+Artificial Intelligence,Apache NiFi,3,5359,0.06
+Artificial Intelligence,Benchmark Design,3,5359,0.06
+Artificial Intelligence,CatBoost,3,5359,0.06
+Artificial Intelligence,ClickHouse,3,5359,0.06
+Artificial Intelligence,D3.js,3,5359,0.06
+Artificial Intelligence,DAX,3,5359,0.06
+Artificial Intelligence,Diffusion Models,3,5359,0.06
+Artificial Intelligence,Firebase,3,5359,0.06
+Artificial Intelligence,Graph Machine Learning,3,5359,0.06
+Artificial Intelligence,Image Generation,3,5359,0.06
+Artificial Intelligence,Image Segmentation,3,5359,0.06
+Artificial Intelligence,Manipulation,3,5359,0.06
+Artificial Intelligence,Optimization,3,5359,0.06
+Artificial Intelligence,PHP,3,5359,0.06
+Artificial Intelligence,Question Answering,3,5359,0.06
+Artificial Intelligence,SQL CTEs & Window Functions,3,5359,0.06
+Artificial Intelligence,Video Understanding,3,5359,0.06
+Artificial Intelligence,Airbyte,2,5359,0.04
+Artificial Intelligence,Albumentations,2,5359,0.04
+Artificial Intelligence,Batch Inference,2,5359,0.04
+Artificial Intelligence,EHR Systems,2,5359,0.04
+Artificial Intelligence,ELK Stack,2,5359,0.04
+Artificial Intelligence,Gensim,2,5359,0.04
+Artificial Intelligence,Google Dataproc,2,5359,0.04
+Artificial Intelligence,InfiniBand,2,5359,0.04
+Artificial Intelligence,LanceDB,2,5359,0.04
+Artificial Intelligence,Monte Carlo Methods,2,5359,0.04
+Artificial Intelligence,Motion Planning,2,5359,0.04
+Artificial Intelligence,PMP,2,5359,0.04
+Artificial Intelligence,Probability,2,5359,0.04
+Artificial Intelligence,SPSS,2,5359,0.04
+Artificial Intelligence,SSIS,2,5359,0.04
+Artificial Intelligence,Text Generation,2,5359,0.04
+Artificial Intelligence,VBA,2,5359,0.04
+Artificial Intelligence,Verilog,2,5359,0.04
+Artificial Intelligence,Voice Agents,2,5359,0.04
+Artificial Intelligence,AI Alignment,1,5359,0.02
+Artificial Intelligence,ClearML,1,5359,0.02
+Artificial Intelligence,Comet ML,1,5359,0.02
+Artificial Intelligence,Dask,1,5359,0.02
+Artificial Intelligence,Devin,1,5359,0.02
+Artificial Intelligence,DuckDB,1,5359,0.02
+Artificial Intelligence,ETL Processes,1,5359,0.02
+Artificial Intelligence,FHIR,1,5359,0.02
+Artificial Intelligence,Graph Theory,1,5359,0.02
+Artificial Intelligence,Machine Translation,1,5359,0.02
+Artificial Intelligence,Mechanistic Interpretability,1,5359,0.02
+Artificial Intelligence,Multi-Armed Bandits,1,5359,0.02
+Artificial Intelligence,Multilingual NLP,1,5359,0.02
+Artificial Intelligence,NCCL,1,5359,0.02
+Artificial Intelligence,Offline RL,1,5359,0.02
+Artificial Intelligence,Polars,1,5359,0.02
+Artificial Intelligence,Pose Estimation,1,5359,0.02
+Artificial Intelligence,Remote Sensing,1,5359,0.02
+Artificial Intelligence,Replit Agent,1,5359,0.02
+Artificial Intelligence,SQLite,1,5359,0.02
+Artificial Intelligence,SageMaker Pipelines,1,5359,0.02
+Artificial Intelligence,Scaling Laws,1,5359,0.02
+Artificial Intelligence,Speech Enhancement,1,5359,0.02
+Artificial Intelligence,Stanza,1,5359,0.02
+Artificial Intelligence,Summarization,1,5359,0.02
+Artificial Intelligence,Swift,1,5359,0.02
+Artificial Intelligence,Talend,1,5359,0.02
+Artificial Intelligence,Topic Modeling,1,5359,0.02
+Artificial Intelligence,Vision-Language-Action Models,1,5359,0.02
+Artificial Intelligence,WCAG Accessibility,1,5359,0.02
+Computer Vision,Python,205,578,35.47
+Computer Vision,Computer Vision,199,578,34.43
+Computer Vision,C++,149,578,25.78
+Computer Vision,PyTorch,124,578,21.45
+Computer Vision,Sensor Fusion,67,578,11.59
+Computer Vision,Object Detection,63,578,10.9
+Computer Vision,TensorFlow,61,578,10.55
+Computer Vision,OpenCV,43,578,7.44
+Computer Vision,Multimodal Models,40,578,6.92
+Computer Vision,3D Vision,36,578,6.23
+Computer Vision,Linux,27,578,4.67
+Computer Vision,ROS,27,578,4.67
+Computer Vision,Image Segmentation,25,578,4.33
+Computer Vision,vLLM,23,578,3.98
+Computer Vision,Git,22,578,3.81
+Computer Vision,C,20,578,3.46
+Computer Vision,Linear Algebra,20,578,3.46
+Computer Vision,Autonomous Driving,19,578,3.29
+Computer Vision,Docker,19,578,3.29
+Computer Vision,ONNX,19,578,3.29
+Computer Vision,CUDA,18,578,3.11
+Computer Vision,MLOps,18,578,3.11
+Computer Vision,Pose Estimation,17,578,2.94
+Computer Vision,Transformers,17,578,2.94
+Computer Vision,NumPy,16,578,2.77
+Computer Vision,Fine-tuning,15,578,2.6
+Computer Vision,GPU Programming,15,578,2.6
+Computer Vision,Image Classification,15,578,2.6
+Computer Vision,Kubernetes,14,578,2.42
+Computer Vision,Statistics,14,578,2.42
+Computer Vision,AWS,13,578,2.25
+Computer Vision,Optical Flow,13,578,2.25
+Computer Vision,Synthetic Data,13,578,2.25
+Computer Vision,scikit-learn,13,578,2.25
+Computer Vision,A/B Testing,12,578,2.08
+Computer Vision,JAX,12,578,2.08
+Computer Vision,CI/CD,11,578,1.9
+Computer Vision,MATLAB,11,578,1.9
+Computer Vision,Pandas,11,578,1.9
+Computer Vision,Azure,10,578,1.73
+Computer Vision,Google Cloud Platform,10,578,1.73
+Computer Vision,Rust,10,578,1.73
+Computer Vision,Model Evaluation,9,578,1.56
+Computer Vision,Numerical Methods,9,578,1.56
+Computer Vision,Quantization,9,578,1.56
+Computer Vision,SQL,9,578,1.56
+Computer Vision,Audio Processing,8,578,1.38
+Computer Vision,IoT,8,578,1.38
+Computer Vision,Keras,8,578,1.38
+Computer Vision,Model Serving,8,578,1.38
+Computer Vision,Video Understanding,8,578,1.38
+Computer Vision,CI/CD Pipelines,7,578,1.21
+Computer Vision,Control Systems,7,578,1.21
+Computer Vision,Data Quality,7,578,1.21
+Computer Vision,Distributed Training,7,578,1.21
+Computer Vision,Feature Engineering,7,578,1.21
+Computer Vision,Large Language Models,7,578,1.21
+Computer Vision,OCR,7,578,1.21
+Computer Vision,AI Agents,6,578,1.04
+Computer Vision,Anomaly Detection,6,578,1.04
+Computer Vision,CNN,6,578,1.04
+Computer Vision,MLflow,6,578,1.04
+Computer Vision,Bayesian Methods,5,578,0.87
+Computer Vision,Design Patterns,5,578,0.87
+Computer Vision,Microservices,5,578,0.87
+Computer Vision,Motion Planning,5,578,0.87
+Computer Vision,YOLO,5,578,0.87
+Computer Vision,Annotation & Data Labeling,4,578,0.69
+Computer Vision,Azure ML,4,578,0.69
+Computer Vision,C#,4,578,0.69
+Computer Vision,Data Storytelling,4,578,0.69
+Computer Vision,Distributed Systems,4,578,0.69
+Computer Vision,Microsoft Excel,4,578,0.69
+Computer Vision,Neural Networks,4,578,0.69
+Computer Vision,Polars,4,578,0.69
+Computer Vision,Reinforcement Learning,4,578,0.69
+Computer Vision,Remote Sensing,4,578,0.69
+Computer Vision,AI-Assisted Development,3,578,0.52
+Computer Vision,Albumentations,3,578,0.52
+Computer Vision,Clustering,3,578,0.52
+Computer Vision,Embeddings,3,578,0.52
+Computer Vision,Experimental Design,3,578,0.52
+Computer Vision,Java,3,578,0.52
+Computer Vision,Manipulation,3,578,0.52
+Computer Vision,Matplotlib,3,578,0.52
+Computer Vision,Model Distillation,3,578,0.52
+Computer Vision,Privacy & Security,3,578,0.52
+Computer Vision,Probability,3,578,0.52
+Computer Vision,PyTorch Lightning,3,578,0.52
+Computer Vision,Simulation,3,578,0.52
+Computer Vision,Transfer Learning,3,578,0.52
+Computer Vision,Weights & Biases,3,578,0.52
+Computer Vision,Agent Memory,2,578,0.35
+Computer Vision,Apache Spark,2,578,0.35
+Computer Vision,Argo,2,578,0.35
+Computer Vision,Async Programming,2,578,0.35
+Computer Vision,Bash,2,578,0.35
+Computer Vision,Batch Inference,2,578,0.35
+Computer Vision,Code Review,2,578,0.35
+Computer Vision,DevOps,2,578,0.35
+Computer Vision,GANs,2,578,0.35
+Computer Vision,Helm,2,578,0.35
+Computer Vision,Hugging Face,2,578,0.35
+Computer Vision,Hyperparameter Tuning,2,578,0.35
+Computer Vision,Image Generation,2,578,0.35
+Computer Vision,Jupyter,2,578,0.35
+Computer Vision,Kubeflow,2,578,0.35
+Computer Vision,NLP,2,578,0.35
+Computer Vision,Qwen,2,578,0.35
+Computer Vision,RNN / LSTM,2,578,0.35
+Computer Vision,Ray,2,578,0.35
+Computer Vision,Vision-Language-Action Models,2,578,0.35
+Computer Vision,AI Ethics,1,578,0.17
+Computer Vision,AI Governance,1,578,0.17
+Computer Vision,Airflow,1,578,0.17
+Computer Vision,Amazon ECS,1,578,0.17
+Computer Vision,Apache NiFi,1,578,0.17
+Computer Vision,Causal Inference,1,578,0.17
+Computer Vision,Claude,1,578,0.17
+Computer Vision,Claude Code,1,578,0.17
+Computer Vision,Cursor,1,578,0.17
+Computer Vision,DVC,1,578,0.17
+Computer Vision,Databricks,1,578,0.17
+Computer Vision,ETL / ELT,1,578,0.17
+Computer Vision,Explainability,1,578,0.17
+Computer Vision,Exploratory Data Analysis,1,578,0.17
+Computer Vision,FastAPI,1,578,0.17
+Computer Vision,Figma,1,578,0.17
+Computer Vision,Foundation Models,1,578,0.17
+Computer Vision,GRPO,1,578,0.17
+Computer Vision,GitHub Copilot,1,578,0.17
+Computer Vision,Graph Machine Learning,1,578,0.17
+Computer Vision,Imitation Learning,1,578,0.17
+Computer Vision,Medical Imaging,1,578,0.17
+Computer Vision,Message Queues,1,578,0.17
+Computer Vision,Model Context Protocol,1,578,0.17
+Computer Vision,Model Registry,1,578,0.17
+Computer Vision,OpenAI API,1,578,0.17
+Computer Vision,OpenAI Agents SDK,1,578,0.17
+Computer Vision,OpenAI Codex,1,578,0.17
+Computer Vision,Optimization,1,578,0.17
+Computer Vision,Prefect / Dagster,1,578,0.17
+Computer Vision,Prompt Engineering,1,578,0.17
+Computer Vision,R,1,578,0.17
+Computer Vision,RAG,1,578,0.17
+Computer Vision,RLHF,1,578,0.17
+Computer Vision,Semantic Search,1,578,0.17
+Computer Vision,Spring Boot,1,578,0.17
+Computer Vision,Survival Analysis,1,578,0.17
+Computer Vision,Swift,1,578,0.17
+Computer Vision,Testing & QA,1,578,0.17
+Computer Vision,Time Series,1,578,0.17
+Computer Vision,Triton,1,578,0.17
+Computer Vision,Vector Databases,1,578,0.17
+Computer Vision,XGBoost,1,578,0.17
+Data Engineering (AI/ML),SQL,2115,6658,31.77
+Data Engineering (AI/ML),Python,2074,6658,31.15
+Data Engineering (AI/ML),Data Modeling,1342,6658,20.16
+Data Engineering (AI/ML),Data Quality,1124,6658,16.88
+Data Engineering (AI/ML),Apache Spark,1097,6658,16.48
+Data Engineering (AI/ML),Databricks,1046,6658,15.71
+Data Engineering (AI/ML),ETL / ELT,981,6658,14.73
+Data Engineering (AI/ML),Azure,859,6658,12.9
+Data Engineering (AI/ML),AWS,775,6658,11.64
+Data Engineering (AI/ML),Snowflake,766,6658,11.5
+Data Engineering (AI/ML),CI/CD,673,6658,10.11
+Data Engineering (AI/ML),Airflow,658,6658,9.88
+Data Engineering (AI/ML),Git,651,6658,9.78
+Data Engineering (AI/ML),Google Cloud Platform,512,6658,7.69
+Data Engineering (AI/ML),BigQuery,411,6658,6.17
+Data Engineering (AI/ML),Kafka,389,6658,5.84
+Data Engineering (AI/ML),Java,382,6658,5.74
+Data Engineering (AI/ML),Scala,363,6658,5.45
+Data Engineering (AI/ML),Data Mesh,347,6658,5.21
+Data Engineering (AI/ML),Power BI,327,6658,4.91
+Data Engineering (AI/ML),Redshift,315,6658,4.73
+Data Engineering (AI/ML),dbt,310,6658,4.66
+Data Engineering (AI/ML),PostgreSQL,255,6658,3.83
+Data Engineering (AI/ML),Terraform,253,6658,3.8
+Data Engineering (AI/ML),Azure Data Factory,251,6658,3.77
+Data Engineering (AI/ML),Amazon S3,244,6658,3.66
+Data Engineering (AI/ML),Statistics,242,6658,3.63
+Data Engineering (AI/ML),Infrastructure as Code,240,6658,3.6
+Data Engineering (AI/ML),DevOps,229,6658,3.44
+Data Engineering (AI/ML),AWS Glue,222,6658,3.33
+Data Engineering (AI/ML),Docker,222,6658,3.33
+Data Engineering (AI/ML),NoSQL,221,6658,3.32
+Data Engineering (AI/ML),Kubernetes,219,6658,3.29
+Data Engineering (AI/ML),Hadoop,212,6658,3.18
+Data Engineering (AI/ML),Tableau,208,6658,3.12
+Data Engineering (AI/ML),Distributed Systems,199,6658,2.99
+Data Engineering (AI/ML),AI Agents,185,6658,2.78
+Data Engineering (AI/ML),SQL Server,177,6658,2.66
+Data Engineering (AI/ML),CI/CD Pipelines,174,6658,2.61
+Data Engineering (AI/ML),Data Lineage,170,6658,2.55
+Data Engineering (AI/ML),Large Language Models,167,6658,2.51
+Data Engineering (AI/ML),Prefect / Dagster,159,6658,2.39
+Data Engineering (AI/ML),Microsoft Fabric,154,6658,2.31
+Data Engineering (AI/ML),Data Storytelling,150,6658,2.25
+Data Engineering (AI/ML),Parquet / Arrow,140,6658,2.1
+Data Engineering (AI/ML),Dremio,137,6658,2.06
+Data Engineering (AI/ML),Linux,128,6658,1.92
+Data Engineering (AI/ML),AWS Lambda,122,6658,1.83
+Data Engineering (AI/ML),MySQL,121,6658,1.82
+Data Engineering (AI/ML),Azure DevOps,120,6658,1.8
+Data Engineering (AI/ML),Oracle,112,6658,1.68
+Data Engineering (AI/ML),Code Review,110,6658,1.65
+Data Engineering (AI/ML),Amazon EMR,109,6658,1.64
+Data Engineering (AI/ML),Looker,106,6658,1.59
+Data Engineering (AI/ML),Pandas,105,6658,1.58
+Data Engineering (AI/ML),Privacy & Security,105,6658,1.58
+Data Engineering (AI/ML),Flink,102,6658,1.53
+Data Engineering (AI/ML),Azure Synapse,101,6658,1.52
+Data Engineering (AI/ML),Spark SQL,101,6658,1.52
+Data Engineering (AI/ML),Bash,95,6658,1.43
+Data Engineering (AI/ML),Azure Databricks,94,6658,1.41
+Data Engineering (AI/ML),REST APIs,92,6658,1.38
+Data Engineering (AI/ML),AWS IAM,87,6658,1.31
+Data Engineering (AI/ML),Google Dataflow,83,6658,1.25
+Data Engineering (AI/ML),Change Data Capture,81,6658,1.22
+Data Engineering (AI/ML),Hive,77,6658,1.16
+Data Engineering (AI/ML),Fivetran,76,6658,1.14
+Data Engineering (AI/ML),GitHub Copilot,76,6658,1.14
+Data Engineering (AI/ML),MLOps,76,6658,1.14
+Data Engineering (AI/ML),MongoDB,76,6658,1.14
+Data Engineering (AI/ML),Time Series,74,6658,1.11
+Data Engineering (AI/ML),Informatica,72,6658,1.08
+Data Engineering (AI/ML),RAG,70,6658,1.05
+Data Engineering (AI/ML),Azure SQL,66,6658,0.99
+Data Engineering (AI/ML),Design Patterns,66,6658,0.99
+Data Engineering (AI/ML),Claude Code,65,6658,0.98
+Data Engineering (AI/ML),Serverless,63,6658,0.95
+Data Engineering (AI/ML),JSON,62,6658,0.93
+Data Engineering (AI/ML),SDLC,62,6658,0.93
+Data Engineering (AI/ML),Apache NiFi,60,6658,0.9
+Data Engineering (AI/ML),Testing & QA,59,6658,0.89
+Data Engineering (AI/ML),Microsoft Excel,57,6658,0.86
+Data Engineering (AI/ML),Databricks Workflows,55,6658,0.83
+Data Engineering (AI/ML),Pub/Sub,55,6658,0.83
+Data Engineering (AI/ML),SaaS Platforms,54,6658,0.81
+Data Engineering (AI/ML),Claude,53,6658,0.8
+Data Engineering (AI/ML),Talend,52,6658,0.78
+Data Engineering (AI/ML),C#,51,6658,0.77
+Data Engineering (AI/ML),Cursor,51,6658,0.77
+Data Engineering (AI/ML),R,50,6658,0.75
+Data Engineering (AI/ML),Go,49,6658,0.74
+Data Engineering (AI/ML),SSIS,47,6658,0.71
+Data Engineering (AI/ML),SAP,46,6658,0.69
+Data Engineering (AI/ML),NumPy,44,6658,0.66
+Data Engineering (AI/ML),Salesforce,44,6658,0.66
+Data Engineering (AI/ML),Cassandra,43,6658,0.65
+Data Engineering (AI/ML),Cost Optimization,43,6658,0.65
+Data Engineering (AI/ML),Palantir Foundry,43,6658,0.65
+Data Engineering (AI/ML),RBAC,43,6658,0.65
+Data Engineering (AI/ML),SLOs and SLAs,43,6658,0.65
+Data Engineering (AI/ML),TypeScript,43,6658,0.65
+Data Engineering (AI/ML),C++,42,6658,0.63
+Data Engineering (AI/ML),Delta Live Tables,42,6658,0.63
+Data Engineering (AI/ML),Elasticsearch,42,6658,0.63
+Data Engineering (AI/ML),Clustering,41,6658,0.62
+Data Engineering (AI/ML),Computer Vision,40,6658,0.6
+Data Engineering (AI/ML),DynamoDB,40,6658,0.6
+Data Engineering (AI/ML),JavaScript,40,6658,0.6
+Data Engineering (AI/ML),Microservices,39,6658,0.59
+Data Engineering (AI/ML),Google Dataproc,38,6658,0.57
+Data Engineering (AI/ML),Prompt Engineering,38,6658,0.57
+Data Engineering (AI/ML),Amazon EC2,37,6658,0.56
+Data Engineering (AI/ML),DAX,37,6658,0.56
+Data Engineering (AI/ML),Embeddings,37,6658,0.56
+Data Engineering (AI/ML),MLflow,36,6658,0.54
+Data Engineering (AI/ML),Message Queues,36,6658,0.54
+Data Engineering (AI/ML),scikit-learn,36,6658,0.54
+Data Engineering (AI/ML),Anomaly Detection,35,6658,0.53
+Data Engineering (AI/ML),Vertica,35,6658,0.53
+Data Engineering (AI/ML),A/B Testing,34,6658,0.51
+Data Engineering (AI/ML),LangChain,34,6658,0.51
+Data Engineering (AI/ML),Qlik,34,6658,0.51
+Data Engineering (AI/ML),SQL CTEs & Window Functions,34,6658,0.51
+Data Engineering (AI/ML),TensorFlow,34,6658,0.51
+Data Engineering (AI/ML),XML,34,6658,0.51
+Data Engineering (AI/ML),Model Context Protocol,33,6658,0.5
+Data Engineering (AI/ML),Microsoft Purview,32,6658,0.48
+Data Engineering (AI/ML),Vector Databases,31,6658,0.47
+Data Engineering (AI/ML),Amazon SageMaker,30,6658,0.45
+Data Engineering (AI/ML),CRM Systems,30,6658,0.45
+Data Engineering (AI/ML),AI Ethics,29,6658,0.44
+Data Engineering (AI/ML),FastAPI,29,6658,0.44
+Data Engineering (AI/ML),Databricks Certification,28,6658,0.42
+Data Engineering (AI/ML),Azure Key Vault,27,6658,0.41
+Data Engineering (AI/ML),ETL Processes,27,6658,0.41
+Data Engineering (AI/ML),Guardrails,27,6658,0.41
+Data Engineering (AI/ML),PII Handling,27,6658,0.41
+Data Engineering (AI/ML),PyTorch,27,6658,0.41
+Data Engineering (AI/ML),ClickHouse,26,6658,0.39
+Data Engineering (AI/ML),Model Serving,26,6658,0.39
+Data Engineering (AI/ML),Amazon ECS,25,6658,0.38
+Data Engineering (AI/ML),Grafana,25,6658,0.38
+Data Engineering (AI/ML),Airbyte,24,6658,0.36
+Data Engineering (AI/ML),Cloud Run,24,6658,0.36
+Data Engineering (AI/ML),LangGraph,24,6658,0.36
+Data Engineering (AI/ML),Snowpark,24,6658,0.36
+Data Engineering (AI/ML),AWS Certification,23,6658,0.35
+Data Engineering (AI/ML),Flask,23,6658,0.35
+Data Engineering (AI/ML),Snowflake Cortex,23,6658,0.35
+Data Engineering (AI/ML),Tool Use / Function Calling,23,6658,0.35
+Data Engineering (AI/ML),Feature Engineering,22,6658,0.33
+Data Engineering (AI/ML),Gemini,22,6658,0.33
+Data Engineering (AI/ML),Jupyter,22,6658,0.33
+Data Engineering (AI/ML),SAS,22,6658,0.33
+Data Engineering (AI/ML),CosmosDB,20,6658,0.3
+Data Engineering (AI/ML),FinOps,20,6658,0.3
+Data Engineering (AI/ML),Neo4j,20,6658,0.3
+Data Engineering (AI/ML),OpenAI Codex,20,6658,0.3
+Data Engineering (AI/ML),Semantic Search,20,6658,0.3
+Data Engineering (AI/ML),Vertex AI,20,6658,0.3
+Data Engineering (AI/ML),Azure ML,19,6658,0.29
+Data Engineering (AI/ML),Datadog,19,6658,0.29
+Data Engineering (AI/ML),GraphQL,19,6658,0.29
+Data Engineering (AI/ML),HTML,19,6658,0.29
+Data Engineering (AI/ML),NLP,19,6658,0.29
+Data Engineering (AI/ML),Compliance Frameworks,18,6658,0.27
+Data Engineering (AI/ML),GPT,18,6658,0.27
+Data Engineering (AI/ML),IoT,18,6658,0.27
+Data Engineering (AI/ML),OpenAI API,18,6658,0.27
+Data Engineering (AI/ML),Streamlit,17,6658,0.26
+Data Engineering (AI/ML),DevSecOps,16,6658,0.24
+Data Engineering (AI/ML),HBase,16,6658,0.24
+Data Engineering (AI/ML),Node.js,16,6658,0.24
+Data Engineering (AI/ML),Prometheus,16,6658,0.24
+Data Engineering (AI/ML),Security Certification,16,6658,0.24
+Data Engineering (AI/ML),Spring Boot,16,6658,0.24
+Data Engineering (AI/ML),Amazon EventBridge,15,6658,0.23
+Data Engineering (AI/ML),Amazon VPC,15,6658,0.23
+Data Engineering (AI/ML),Microsoft Entra ID,15,6658,0.23
+Data Engineering (AI/ML),Polars,15,6658,0.23
+Data Engineering (AI/ML),Rust,15,6658,0.23
+Data Engineering (AI/ML),FHIR,14,6658,0.21
+Data Engineering (AI/ML),LlamaIndex,14,6658,0.21
+Data Engineering (AI/ML),Redis,14,6658,0.21
+Data Engineering (AI/ML),ServiceNow,14,6658,0.21
+Data Engineering (AI/ML),Chunking Strategies,13,6658,0.2
+Data Engineering (AI/ML),DuckDB,13,6658,0.2
+Data Engineering (AI/ML),Manufacturing Execution Systems,13,6658,0.2
+Data Engineering (AI/ML),React,13,6658,0.2
+Data Engineering (AI/ML),Azure Bicep,12,6658,0.18
+Data Engineering (AI/ML),Azure Logic Apps,12,6658,0.18
+Data Engineering (AI/ML),EHR Systems,12,6658,0.18
+Data Engineering (AI/ML),Helm,12,6658,0.18
+Data Engineering (AI/ML),Model Registry,12,6658,0.18
+Data Engineering (AI/ML),Feature Store,11,6658,0.17
+Data Engineering (AI/ML),MCP Servers,11,6658,0.17
+Data Engineering (AI/ML),Model Monitoring,11,6658,0.17
+Data Engineering (AI/ML),OAuth / OIDC,11,6658,0.17
+Data Engineering (AI/ML),Pinecone,11,6658,0.17
+Data Engineering (AI/ML),Plotly,11,6658,0.17
+Data Engineering (AI/ML),Ray,11,6658,0.17
+Data Engineering (AI/ML),AI-Assisted Development,10,6658,0.15
+Data Engineering (AI/ML),AWS Bedrock,10,6658,0.15
+Data Engineering (AI/ML),Django,10,6658,0.15
+Data Engineering (AI/ML),Monte Carlo Methods,10,6658,0.15
+Data Engineering (AI/ML),Splunk,10,6658,0.15
+Data Engineering (AI/ML),pgvector,10,6658,0.15
+Data Engineering (AI/ML),AI Governance,9,6658,0.14
+Data Engineering (AI/ML),Azure AI Foundry,9,6658,0.14
+Data Engineering (AI/ML),Context Engineering,9,6658,0.14
+Data Engineering (AI/ML),ELK Stack,9,6658,0.14
+Data Engineering (AI/ML),Fine-tuning,9,6658,0.14
+Data Engineering (AI/ML),Kotlin,9,6658,0.14
+Data Engineering (AI/ML),Matplotlib,9,6658,0.14
+Data Engineering (AI/ML),Microsoft 365,9,6658,0.14
+Data Engineering (AI/ML),API Gateway,8,6658,0.12
+Data Engineering (AI/ML),Anthropic API,8,6658,0.12
+Data Engineering (AI/ML),Event-Driven Architecture,8,6658,0.12
+Data Engineering (AI/ML),Model Evaluation,8,6658,0.12
+Data Engineering (AI/ML),Numerical Methods,8,6658,0.12
+Data Engineering (AI/ML),CSS,7,6658,0.11
+Data Engineering (AI/ML),DVC,7,6658,0.11
+Data Engineering (AI/ML),Exploratory Data Analysis,7,6658,0.11
+Data Engineering (AI/ML),Hugging Face,7,6658,0.11
+Data Engineering (AI/ML),Hybrid Search,7,6658,0.11
+Data Engineering (AI/ML),Multi-Agent Systems,7,6658,0.11
+Data Engineering (AI/ML),gRPC,7,6658,0.11
+Data Engineering (AI/ML),Argo,6,6658,0.09
+Data Engineering (AI/ML),Async Programming,6,6658,0.09
+Data Engineering (AI/ML),Azure Monitor,6,6658,0.09
+Data Engineering (AI/ML),D3.js,6,6658,0.09
+Data Engineering (AI/ML),Kubeflow,6,6658,0.09
+Data Engineering (AI/ML),LLM Orchestration,6,6658,0.09
+Data Engineering (AI/ML),Microsoft Copilot Studio,6,6658,0.09
+Data Engineering (AI/ML),Multimodal Models,6,6658,0.09
+Data Engineering (AI/ML),Tokenization,6,6658,0.09
+Data Engineering (AI/ML),AI Evaluation Practice,5,6658,0.08
+Data Engineering (AI/ML),CUDA,5,6658,0.08
+Data Engineering (AI/ML),Dask,5,6658,0.08
+Data Engineering (AI/ML),GPU Programming,5,6658,0.08
+Data Engineering (AI/ML),Named Entity Recognition,5,6658,0.08
+Data Engineering (AI/ML),OpenTelemetry,5,6658,0.08
+Data Engineering (AI/ML),Playwright,5,6658,0.08
+Data Engineering (AI/ML),Reranking,5,6658,0.08
+Data Engineering (AI/ML),Site Reliability Engineering,5,6658,0.08
+Data Engineering (AI/ML),Stripe,5,6658,0.08
+Data Engineering (AI/ML),AutoGen,4,6658,0.06
+Data Engineering (AI/ML),Azure AI Search,4,6658,0.06
+Data Engineering (AI/ML),CNN,4,6658,0.06
+Data Engineering (AI/ML),Haystack,4,6658,0.06
+Data Engineering (AI/ML),Hypothesis Testing,4,6658,0.06
+Data Engineering (AI/ML),Information Extraction,4,6658,0.06
+Data Engineering (AI/ML),LangSmith,4,6658,0.06
+Data Engineering (AI/ML),MATLAB,4,6658,0.06
+Data Engineering (AI/ML),OCR,4,6658,0.06
+Data Engineering (AI/ML),RAG Architectures,4,6658,0.06
+Data Engineering (AI/ML),Replicate,4,6658,0.06
+Data Engineering (AI/ML),Semantic Kernel,4,6658,0.06
+Data Engineering (AI/ML),Weaviate,4,6658,0.06
+Data Engineering (AI/ML),Adversarial Robustness,3,6658,0.05
+Data Engineering (AI/ML),C,3,6658,0.05
+Data Engineering (AI/ML),CrewAI,3,6658,0.05
+Data Engineering (AI/ML),Experimental Design,3,6658,0.05
+Data Engineering (AI/ML),Fairness & Bias,3,6658,0.05
+Data Engineering (AI/ML),High Performance Computing,3,6658,0.05
+Data Engineering (AI/ML),Keras,3,6658,0.05
+Data Engineering (AI/ML),LLM Observability,3,6658,0.05
+Data Engineering (AI/ML),Milvus,3,6658,0.05
+Data Engineering (AI/ML),PMP,3,6658,0.05
+Data Engineering (AI/ML),Pydantic,3,6658,0.05
+Data Engineering (AI/ML),Reinforcement Learning,3,6658,0.05
+Data Engineering (AI/ML),Ruby,3,6658,0.05
+Data Engineering (AI/ML),Synthetic Data,3,6658,0.05
+Data Engineering (AI/ML),Windsurf,3,6658,0.05
+Data Engineering (AI/ML),Architecture Decision Records,2,6658,0.03
+Data Engineering (AI/ML),Azure Certification,2,6658,0.03
+Data Engineering (AI/ML),Batch Inference,2,6658,0.03
+Data Engineering (AI/ML),Bayesian Methods,2,6658,0.03
+Data Engineering (AI/ML),Causal Inference,2,6658,0.03
+Data Engineering (AI/ML),Control Systems,2,6658,0.03
+Data Engineering (AI/ML),Econometrics,2,6658,0.03
+Data Engineering (AI/ML),Explainability,2,6658,0.03
+Data Engineering (AI/ML),FAISS,2,6658,0.03
+Data Engineering (AI/ML),Firebase,2,6658,0.03
+Data Engineering (AI/ML),Graph Theory,2,6658,0.03
+Data Engineering (AI/ML),Gurobi,2,6658,0.03
+Data Engineering (AI/ML),Hyperparameter Tuning,2,6658,0.03
+Data Engineering (AI/ML),InfluxDB,2,6658,0.03
+Data Engineering (AI/ML),JAX,2,6658,0.03
+Data Engineering (AI/ML),Julia,2,6658,0.03
+Data Engineering (AI/ML),Llama,2,6658,0.03
+Data Engineering (AI/ML),Medical Imaging,2,6658,0.03
+Data Engineering (AI/ML),Next.js,2,6658,0.03
+Data Engineering (AI/ML),PHP,2,6658,0.03
+Data Engineering (AI/ML),Perl,2,6658,0.03
+Data Engineering (AI/ML),Qdrant,2,6658,0.03
+Data Engineering (AI/ML),VBA,2,6658,0.03
+Data Engineering (AI/ML),Weights & Biases,2,6658,0.03
+Data Engineering (AI/ML),XGBoost,2,6658,0.03
+Data Engineering (AI/ML),Zapier,2,6658,0.03
+Data Engineering (AI/ML),3D Vision,1,6658,0.02
+Data Engineering (AI/ML),AI Safety,1,6658,0.02
+Data Engineering (AI/ML),Agent Evaluation,1,6658,0.02
+Data Engineering (AI/ML),Agent Memory,1,6658,0.02
+Data Engineering (AI/ML),Annotation & Data Labeling,1,6658,0.02
+Data Engineering (AI/ML),Audio Processing,1,6658,0.02
+Data Engineering (AI/ML),Autonomous Driving,1,6658,0.02
+Data Engineering (AI/ML),Azure AI Services,1,6658,0.02
+Data Engineering (AI/ML),ChromaDB,1,6658,0.02
+Data Engineering (AI/ML),Claude Agent SDK,1,6658,0.02
+Data Engineering (AI/ML),Cohere,1,6658,0.02
+Data Engineering (AI/ML),Coreference Resolution,1,6658,0.02
+Data Engineering (AI/ML),Distributed Training,1,6658,0.02
+Data Engineering (AI/ML),Figma,1,6658,0.02
+Data Engineering (AI/ML),GCP Certification,1,6658,0.02
+Data Engineering (AI/ML),GRPO,1,6658,0.02
+Data Engineering (AI/ML),Gensim,1,6658,0.02
+Data Engineering (AI/ML),Kubernetes Certification,1,6658,0.02
+Data Engineering (AI/ML),LLM-as-Judge,1,6658,0.02
+Data Engineering (AI/ML),LightGBM,1,6658,0.02
+Data Engineering (AI/ML),Linear Algebra,1,6658,0.02
+Data Engineering (AI/ML),Manipulation,1,6658,0.02
+Data Engineering (AI/ML),NLTK,1,6658,0.02
+Data Engineering (AI/ML),Neural Networks,1,6658,0.02
+Data Engineering (AI/ML),Offline RL,1,6658,0.02
+Data Engineering (AI/ML),OpenAI Agents SDK,1,6658,0.02
+Data Engineering (AI/ML),OpenCV,1,6658,0.02
+Data Engineering (AI/ML),Optimization,1,6658,0.02
+Data Engineering (AI/ML),Pydantic AI,1,6658,0.02
+Data Engineering (AI/ML),RLHF,1,6658,0.02
+Data Engineering (AI/ML),Random Forest,1,6658,0.02
+Data Engineering (AI/ML),Regression,1,6658,0.02
+Data Engineering (AI/ML),Remote Sensing,1,6658,0.02
+Data Engineering (AI/ML),SQLite,1,6658,0.02
+Data Engineering (AI/ML),Sensor Fusion,1,6658,0.02
+Data Engineering (AI/ML),Streamlit Apps,1,6658,0.02
+Data Engineering (AI/ML),Structured Output,1,6658,0.02
+Data Engineering (AI/ML),Survival Analysis,1,6658,0.02
+Data Engineering (AI/ML),Swift,1,6658,0.02
+Data Engineering (AI/ML),Text Classification,1,6658,0.02
+Data Engineering (AI/ML),Text Generation,1,6658,0.02
+Data Engineering (AI/ML),Topic Modeling,1,6658,0.02
+Data Engineering (AI/ML),Transfer Learning,1,6658,0.02
+Data Engineering (AI/ML),Triton,1,6658,0.02
+Data Engineering (AI/ML),Video Understanding,1,6658,0.02
+Data Engineering (AI/ML),Vue,1,6658,0.02
+Data Engineering (AI/ML),Vue.js,1,6658,0.02
+Data Engineering (AI/ML),WCAG Accessibility,1,6658,0.02
+Data Science,Python,1729,4884,35.4
+Data Science,Statistics,1360,4884,27.85
+Data Science,SQL,1242,4884,25.43
+Data Science,R,417,4884,8.54
+Data Science,Time Series,362,4884,7.41
+Data Science,scikit-learn,324,4884,6.63
+Data Science,Data Storytelling,319,4884,6.53
+Data Science,PyTorch,315,4884,6.45
+Data Science,Git,308,4884,6.31
+Data Science,AWS,298,4884,6.1
+Data Science,Apache Spark,298,4884,6.1
+Data Science,A/B Testing,276,4884,5.65
+Data Science,TensorFlow,273,4884,5.59
+Data Science,Azure,271,4884,5.55
+Data Science,Pandas,265,4884,5.43
+Data Science,Large Language Models,260,4884,5.32
+Data Science,Tableau,248,4884,5.08
+Data Science,Power BI,232,4884,4.75
+Data Science,Google Cloud Platform,219,4884,4.48
+Data Science,Causal Inference,212,4884,4.34
+Data Science,AI Agents,207,4884,4.24
+Data Science,NLP,202,4884,4.14
+Data Science,Databricks,197,4884,4.03
+Data Science,NumPy,191,4884,3.91
+Data Science,Clustering,189,4884,3.87
+Data Science,MLOps,188,4884,3.85
+Data Science,Data Quality,177,4884,3.62
+Data Science,Feature Engineering,169,4884,3.46
+Data Science,CI/CD,139,4884,2.85
+Data Science,Model Evaluation,139,4884,2.85
+Data Science,Data Modeling,134,4884,2.74
+Data Science,Hypothesis Testing,129,4884,2.64
+Data Science,Experimental Design,128,4884,2.62
+Data Science,ETL / ELT,127,4884,2.6
+Data Science,RAG,121,4884,2.48
+Data Science,Computer Vision,118,4884,2.42
+Data Science,Snowflake,116,4884,2.38
+Data Science,Prompt Engineering,110,4884,2.25
+Data Science,Docker,105,4884,2.15
+Data Science,Microsoft Excel,104,4884,2.13
+Data Science,Hadoop,99,4884,2.03
+Data Science,XGBoost,93,4884,1.9
+Data Science,BigQuery,87,4884,1.78
+Data Science,Anomaly Detection,84,4884,1.72
+Data Science,Matplotlib,80,4884,1.64
+Data Science,Java,78,4884,1.6
+Data Science,LangChain,77,4884,1.58
+Data Science,SAS,73,4884,1.49
+Data Science,MLflow,70,4884,1.43
+Data Science,Explainability,69,4884,1.41
+Data Science,NoSQL,69,4884,1.41
+Data Science,Fine-tuning,68,4884,1.39
+Data Science,Embeddings,66,4884,1.35
+Data Science,Sentiment Analysis,65,4884,1.33
+Data Science,Airflow,64,4884,1.31
+Data Science,Exploratory Data Analysis,64,4884,1.31
+Data Science,Numerical Methods,63,4884,1.29
+Data Science,Bayesian Methods,62,4884,1.27
+Data Science,AI Ethics,60,4884,1.23
+Data Science,C++,60,4884,1.23
+Data Science,Econometrics,60,4884,1.23
+Data Science,Kubernetes,59,4884,1.21
+Data Science,Hive,58,4884,1.19
+Data Science,Model Serving,58,4884,1.19
+Data Science,Plotly,57,4884,1.17
+Data Science,Claude Code,55,4884,1.13
+Data Science,Hugging Face,52,4884,1.06
+Data Science,Gradient Boosting,49,4884,1.0
+Data Science,Keras,49,4884,1.0
+Data Science,LangGraph,49,4884,1.0
+Data Science,Regression,49,4884,1.0
+Data Science,Amazon SageMaker,48,4884,0.98
+Data Science,Code Review,48,4884,0.98
+Data Science,LightGBM,47,4884,0.96
+Data Science,Linux,46,4884,0.94
+Data Science,dbt,46,4884,0.94
+Data Science,Jupyter,45,4884,0.92
+Data Science,Looker,45,4884,0.92
+Data Science,Privacy & Security,45,4884,0.92
+Data Science,JavaScript,44,4884,0.9
+Data Science,PostgreSQL,43,4884,0.88
+Data Science,AI Governance,42,4884,0.86
+Data Science,Transformers,41,4884,0.84
+Data Science,MATLAB,40,4884,0.82
+Data Science,Model Registry,40,4884,0.82
+Data Science,MySQL,40,4884,0.82
+Data Science,Distributed Systems,39,4884,0.8
+Data Science,Reinforcement Learning,39,4884,0.8
+Data Science,Vertex AI,39,4884,0.8
+Data Science,CI/CD Pipelines,38,4884,0.78
+Data Science,Gurobi,38,4884,0.78
+Data Science,Tool Use / Function Calling,38,4884,0.78
+Data Science,Scala,37,4884,0.76
+Data Science,Amazon S3,36,4884,0.74
+Data Science,Model Monitoring,36,4884,0.74
+Data Science,Guardrails,35,4884,0.72
+Data Science,Kafka,35,4884,0.72
+Data Science,Random Forest,35,4884,0.72
+Data Science,DevOps,34,4884,0.7
+Data Science,GitHub Copilot,34,4884,0.7
+Data Science,Multimodal Models,33,4884,0.68
+Data Science,Azure ML,31,4884,0.63
+Data Science,Streamlit,30,4884,0.61
+Data Science,Flask,29,4884,0.59
+Data Science,HTML,29,4884,0.59
+Data Science,Cursor,28,4884,0.57
+Data Science,GPT,28,4884,0.57
+Data Science,Linear Algebra,28,4884,0.57
+Data Science,Redshift,28,4884,0.57
+Data Science,Vector Databases,28,4884,0.57
+Data Science,Amazon EMR,27,4884,0.55
+Data Science,Claude,26,4884,0.53
+Data Science,GPU Programming,25,4884,0.51
+Data Science,SaaS Platforms,25,4884,0.51
+Data Science,Model Context Protocol,24,4884,0.49
+Data Science,OpenAI Codex,24,4884,0.49
+Data Science,Probability,24,4884,0.49
+Data Science,Qlik,24,4884,0.49
+Data Science,Design Patterns,23,4884,0.47
+Data Science,LlamaIndex,23,4884,0.47
+Data Science,FastAPI,22,4884,0.45
+Data Science,Hyperparameter Tuning,21,4884,0.43
+Data Science,Palantir Foundry,21,4884,0.43
+Data Science,Semantic Search,20,4884,0.41
+Data Science,Support Vector Machine,20,4884,0.41
+Data Science,Dimensionality Reduction,19,4884,0.39
+Data Science,Gemini,19,4884,0.39
+Data Science,JSON,19,4884,0.39
+Data Science,OpenAI API,19,4884,0.39
+Data Science,Oracle,19,4884,0.39
+Data Science,SPSS,19,4884,0.39
+Data Science,TypeScript,19,4884,0.39
+Data Science,AWS Bedrock,18,4884,0.37
+Data Science,C#,18,4884,0.37
+Data Science,NLTK,18,4884,0.37
+Data Science,React,18,4884,0.37
+Data Science,Bash,17,4884,0.35
+Data Science,EHR Systems,17,4884,0.35
+Data Science,Graph Theory,17,4884,0.35
+Data Science,Optimization,17,4884,0.35
+Data Science,AI Evaluation Practice,16,4884,0.33
+Data Science,C,16,4884,0.33
+Data Science,Elasticsearch,16,4884,0.33
+Data Science,IoT,16,4884,0.33
+Data Science,LangSmith,16,4884,0.33
+Data Science,Multi-Agent Systems,16,4884,0.33
+Data Science,Testing & QA,16,4884,0.33
+Data Science,spaCy,16,4884,0.33
+Data Science,Information Extraction,15,4884,0.31
+Data Science,LLM Orchestration,15,4884,0.31
+Data Science,LoRA / PEFT,15,4884,0.31
+Data Science,Microservices,15,4884,0.31
+Data Science,Survival Analysis,15,4884,0.31
+Data Science,Text Classification,15,4884,0.31
+Data Science,AI-Assisted Development,14,4884,0.29
+Data Science,AWS Lambda,14,4884,0.29
+Data Science,Dremio,14,4884,0.29
+Data Science,Grafana,14,4884,0.29
+Data Science,MongoDB,14,4884,0.29
+Data Science,Prefect / Dagster,14,4884,0.29
+Data Science,REST APIs,14,4884,0.29
+Data Science,XML,14,4884,0.29
+Data Science,Amazon EC2,13,4884,0.27
+Data Science,Audio Processing,13,4884,0.27
+Data Science,Data Lineage,13,4884,0.27
+Data Science,SQL Server,13,4884,0.27
+Data Science,Salesforce,13,4884,0.27
+Data Science,Topic Modeling,13,4884,0.27
+Data Science,AI Safety,12,4884,0.25
+Data Science,AutoGen,12,4884,0.25
+Data Science,Azure AI Foundry,12,4884,0.25
+Data Science,Data Mesh,12,4884,0.25
+Data Science,ELK Stack,12,4884,0.25
+Data Science,Go,12,4884,0.25
+Data Science,Neural Networks,12,4884,0.25
+Data Science,RLHF,12,4884,0.25
+Data Science,Recommender Systems,12,4884,0.25
+Data Science,SAP,12,4884,0.25
+Data Science,CNN,11,4884,0.23
+Data Science,CRM Systems,11,4884,0.23
+Data Science,FAISS,11,4884,0.23
+Data Science,Gensim,11,4884,0.23
+Data Science,Kubeflow,11,4884,0.23
+Data Science,Monte Carlo Methods,11,4884,0.23
+Data Science,Pinecone,11,4884,0.23
+Data Science,RNN / LSTM,11,4884,0.23
+Data Science,Synthetic Data,11,4884,0.23
+Data Science,Adversarial Robustness,10,4884,0.2
+Data Science,CrewAI,10,4884,0.2
+Data Science,JAX,10,4884,0.2
+Data Science,Neo4j,10,4884,0.2
+Data Science,OpenCV,10,4884,0.2
+Data Science,Polars,10,4884,0.2
+Data Science,Security Certification,10,4884,0.2
+Data Science,Spark SQL,10,4884,0.2
+Data Science,Splunk,10,4884,0.2
+Data Science,Compliance Frameworks,9,4884,0.18
+Data Science,D3.js,9,4884,0.18
+Data Science,Fairness & Bias,9,4884,0.18
+Data Science,High Performance Computing,9,4884,0.18
+Data Science,Llama,9,4884,0.18
+Data Science,Microsoft Fabric,9,4884,0.18
+Data Science,Named Entity Recognition,9,4884,0.18
+Data Science,Spring Boot,9,4884,0.18
+Data Science,Agent Memory,8,4884,0.16
+Data Science,CSS,8,4884,0.16
+Data Science,Chunking Strategies,8,4884,0.16
+Data Science,DAX,8,4884,0.16
+Data Science,Google ADK,8,4884,0.16
+Data Science,Perl,8,4884,0.16
+Data Science,Terraform,8,4884,0.16
+Data Science,Weights & Biases,8,4884,0.16
+Data Science,vLLM,8,4884,0.16
+Data Science,AWS Glue,7,4884,0.14
+Data Science,AWS IAM,7,4884,0.14
+Data Science,Azure Data Factory,7,4884,0.14
+Data Science,Context Engineering,7,4884,0.14
+Data Science,Dask,7,4884,0.14
+Data Science,Microsoft Copilot Studio,7,4884,0.14
+Data Science,SQL CTEs & Window Functions,7,4884,0.14
+Data Science,Semantic Kernel,7,4884,0.14
+Data Science,Serverless,7,4884,0.14
+Data Science,Speech Recognition,7,4884,0.14
+Data Science,VBA,7,4884,0.14
+Data Science,Azure Databricks,6,4884,0.12
+Data Science,BERT,6,4884,0.12
+Data Science,Cloud Run,6,4884,0.12
+Data Science,Feature Store,6,4884,0.12
+Data Science,Google Dataflow,6,4884,0.12
+Data Science,Hybrid Search,6,4884,0.12
+Data Science,Node.js,6,4884,0.12
+Data Science,OCR,6,4884,0.12
+Data Science,OpenTelemetry,6,4884,0.12
+Data Science,Parquet / Arrow,6,4884,0.12
+Data Science,Pydantic AI,6,4884,0.12
+Data Science,Remote Sensing,6,4884,0.12
+Data Science,ServiceNow,6,4884,0.12
+Data Science,Snowflake Cortex,6,4884,0.12
+Data Science,Tokenization,6,4884,0.12
+Data Science,Transfer Learning,6,4884,0.12
+Data Science,pgvector,6,4884,0.12
+Data Science,AWS Certification,5,4884,0.1
+Data Science,Amazon ECS,5,4884,0.1
+Data Science,Apache NiFi,5,4884,0.1
+Data Science,Autonomous Driving,5,4884,0.1
+Data Science,Azure AI Search,5,4884,0.1
+Data Science,Azure DevOps,5,4884,0.1
+Data Science,CatBoost,5,4884,0.1
+Data Science,Cost Optimization,5,4884,0.1
+Data Science,GANs,5,4884,0.1
+Data Science,Google BigQuery ML,5,4884,0.1
+Data Science,Informatica,5,4884,0.1
+Data Science,LLM Observability,5,4884,0.1
+Data Science,PII Handling,5,4884,0.1
+Data Science,SDLC,5,4884,0.1
+Data Science,Snowpark,5,4884,0.1
+Data Science,AI Observability,4,4884,0.08
+Data Science,Agent2Agent Protocol,4,4884,0.08
+Data Science,Annotation & Data Labeling,4,4884,0.08
+Data Science,Anthropic API,4,4884,0.08
+Data Science,Async Programming,4,4884,0.08
+Data Science,Azure AI Services,4,4884,0.08
+Data Science,Batch Inference,4,4884,0.08
+Data Science,Cassandra,4,4884,0.08
+Data Science,ClickHouse,4,4884,0.08
+Data Science,Django,4,4884,0.08
+Data Science,Figma,4,4884,0.08
+Data Science,Fivetran,4,4884,0.08
+Data Science,Infrastructure as Code,4,4884,0.08
+Data Science,Julia,4,4884,0.08
+Data Science,LLM-as-Judge,4,4884,0.08
+Data Science,Manufacturing Execution Systems,4,4884,0.08
+Data Science,Medical Imaging,4,4884,0.08
+Data Science,Object Detection,4,4884,0.08
+Data Science,PMP,4,4884,0.08
+Data Science,RAG Architectures,4,4884,0.08
+Data Science,Ray,4,4884,0.08
+Data Science,Rust,4,4884,0.08
+Data Science,Vertica,4,4884,0.08
+Data Science,Braintrust,3,4884,0.06
+Data Science,CUDA,3,4884,0.06
+Data Science,Databricks Certification,3,4884,0.06
+Data Science,DeepEval,3,4884,0.06
+Data Science,DevSecOps,3,4884,0.06
+Data Science,Distributed Training,3,4884,0.06
+Data Science,DynamoDB,3,4884,0.06
+Data Science,Flink,3,4884,0.06
+Data Science,Fortran,3,4884,0.06
+Data Science,Foundation Models,3,4884,0.06
+Data Science,GCP Certification,3,4884,0.06
+Data Science,GraphQL,3,4884,0.06
+Data Science,Helm,3,4884,0.06
+Data Science,MCP Servers,3,4884,0.06
+Data Science,Model Distillation,3,4884,0.06
+Data Science,Reranking,3,4884,0.06
+Data Science,SLOs and SLAs,3,4884,0.06
+Data Science,Sensor Fusion,3,4884,0.06
+Data Science,Stripe,3,4884,0.06
+Data Science,Structured Output,3,4884,0.06
+Data Science,Talend,3,4884,0.06
+Data Science,Video Understanding,3,4884,0.06
+Data Science,Vue.js,3,4884,0.06
+Data Science,Weaviate,3,4884,0.06
+Data Science,YOLO,3,4884,0.06
+Data Science,API Gateway,2,4884,0.04
+Data Science,Agent Evaluation,2,4884,0.04
+Data Science,Argo,2,4884,0.04
+Data Science,Arize,2,4884,0.04
+Data Science,Azure Logic Apps,2,4884,0.04
+Data Science,Azure Synapse,2,4884,0.04
+Data Science,Bias Auditing,2,4884,0.04
+Data Science,Claude Agent SDK,2,4884,0.04
+Data Science,Comet ML,2,4884,0.04
+Data Science,Coreference Resolution,2,4884,0.04
+Data Science,CosmosDB,2,4884,0.04
+Data Science,Databricks Workflows,2,4884,0.04
+Data Science,Datadog,2,4884,0.04
+Data Science,DeepSeek,2,4884,0.04
+Data Science,Diffusion Models,2,4884,0.04
+Data Science,FHIR,2,4884,0.04
+Data Science,FinOps,2,4884,0.04
+Data Science,GPU Infrastructure,2,4884,0.04
+Data Science,GRPO,2,4884,0.04
+Data Science,Google Dataproc,2,4884,0.04
+Data Science,Graph Machine Learning,2,4884,0.04
+Data Science,HBase,2,4884,0.04
+Data Science,Image Classification,2,4884,0.04
+Data Science,Kotlin,2,4884,0.04
+Data Science,Message Queues,2,4884,0.04
+Data Science,Milvus,2,4884,0.04
+Data Science,Mistral,2,4884,0.04
+Data Science,Multilingual NLP,2,4884,0.04
+Data Science,OAuth / OIDC,2,4884,0.04
+Data Science,ONNX,2,4884,0.04
+Data Science,OpenAI Agents SDK,2,4884,0.04
+Data Science,Prometheus,2,4884,0.04
+Data Science,Qdrant,2,4884,0.04
+Data Science,Quantization,2,4884,0.04
+Data Science,RBAC,2,4884,0.04
+Data Science,Red Teaming,2,4884,0.04
+Data Science,Redis,2,4884,0.04
+Data Science,Ruby,2,4884,0.04
+Data Science,Text-to-Speech,2,4884,0.04
+Data Science,Vue,2,4884,0.04
+Data Science,Wav2Vec,2,4884,0.04
+Data Science,Whisper,2,4884,0.04
+Data Science,Amazon EventBridge,1,4884,0.02
+Data Science,Architecture Decision Records,1,4884,0.02
+Data Science,Azure Key Vault,1,4884,0.02
+Data Science,Azure SQL,1,4884,0.02
+Data Science,Chain-of-Thought Reasoning,1,4884,0.02
+Data Science,Change Data Capture,1,4884,0.02
+Data Science,ChromaDB,1,4884,0.02
+Data Science,ClearML,1,4884,0.02
+Data Science,Cohere,1,4884,0.02
+Data Science,Control Systems,1,4884,0.02
+Data Science,DSPy,1,4884,0.02
+Data Science,DVC,1,4884,0.02
+Data Science,DuckDB,1,4884,0.02
+Data Science,ETL Processes,1,4884,0.02
+Data Science,Event-Driven Architecture,1,4884,0.02
+Data Science,Firebase,1,4884,0.02
+Data Science,Gymnasium,1,4884,0.02
+Data Science,Haskell,1,4884,0.02
+Data Science,Haystack,1,4884,0.02
+Data Science,Image Segmentation,1,4884,0.02
+Data Science,Information Theory,1,4884,0.02
+Data Science,LLM Inference Optimization,1,4884,0.02
+Data Science,Microsoft 365,1,4884,0.02
+Data Science,Microsoft Entra ID,1,4884,0.02
+Data Science,Microsoft Purview,1,4884,0.02
+Data Science,Motion Planning,1,4884,0.02
+Data Science,Multi-Armed Bandits,1,4884,0.02
+Data Science,Offline RL,1,4884,0.02
+Data Science,Question Answering,1,4884,0.02
+Data Science,Qwen,1,4884,0.02
+Data Science,Redis Vector,1,4884,0.02
+Data Science,Replicate,1,4884,0.02
+Data Science,SSIS,1,4884,0.02
+Data Science,Speech Enhancement,1,4884,0.02
+Data Science,Stanza,1,4884,0.02
+Data Science,WCAG Accessibility,1,4884,0.02
+Data Science,Windsurf,1,4884,0.02
+Deep Learning,PyTorch,17,136,12.5
+Deep Learning,Python,17,136,12.5
+Deep Learning,TensorFlow,10,136,7.35
+Deep Learning,Transformers,10,136,7.35
+Deep Learning,C++,9,136,6.62
+Deep Learning,Statistics,8,136,5.88
+Deep Learning,Computer Vision,6,136,4.41
+Deep Learning,JAX,6,136,4.41
+Deep Learning,Neural Networks,5,136,3.68
+Deep Learning,C,4,136,2.94
+Deep Learning,A/B Testing,3,136,2.21
+Deep Learning,CUDA,3,136,2.21
+Deep Learning,Docker,3,136,2.21
+Deep Learning,GPU Programming,3,136,2.21
+Deep Learning,Git,3,136,2.21
+Deep Learning,Linux,3,136,2.21
+Deep Learning,Apache Spark,2,136,1.47
+Deep Learning,Clustering,2,136,1.47
+Deep Learning,Imitation Learning,2,136,1.47
+Deep Learning,Large Language Models,2,136,1.47
+Deep Learning,Model Distillation,2,136,1.47
+Deep Learning,Multimodal Models,2,136,1.47
+Deep Learning,NLP,2,136,1.47
+Deep Learning,Perl,2,136,1.47
+Deep Learning,Quantization,2,136,1.47
+Deep Learning,Sentiment Analysis,2,136,1.47
+Deep Learning,Time Series,2,136,1.47
+Deep Learning,AI Agents,1,136,0.74
+Deep Learning,AWS,1,136,0.74
+Deep Learning,Anomaly Detection,1,136,0.74
+Deep Learning,Azure,1,136,0.74
+Deep Learning,Azure Databricks,1,136,0.74
+Deep Learning,Azure ML,1,136,0.74
+Deep Learning,Bash,1,136,0.74
+Deep Learning,CI/CD,1,136,0.74
+Deep Learning,CNN,1,136,0.74
+Deep Learning,Cassandra,1,136,0.74
+Deep Learning,Data Quality,1,136,0.74
+Deep Learning,Distributed Systems,1,136,0.74
+Deep Learning,Distributed Training,1,136,0.74
+Deep Learning,Explainability,1,136,0.74
+Deep Learning,Feature Engineering,1,136,0.74
+Deep Learning,Go,1,136,0.74
+Deep Learning,Google Cloud Platform,1,136,0.74
+Deep Learning,High Performance Computing,1,136,0.74
+Deep Learning,Java,1,136,0.74
+Deep Learning,Kafka,1,136,0.74
+Deep Learning,Keras,1,136,0.74
+Deep Learning,Kubernetes,1,136,0.74
+Deep Learning,Linear Algebra,1,136,0.74
+Deep Learning,Model Evaluation,1,136,0.74
+Deep Learning,Model Serving,1,136,0.74
+Deep Learning,Motion Planning,1,136,0.74
+Deep Learning,Object Detection,1,136,0.74
+Deep Learning,OpenCV,1,136,0.74
+Deep Learning,Optimization,1,136,0.74
+Deep Learning,Probability,1,136,0.74
+Deep Learning,React,1,136,0.74
+Deep Learning,Reinforcement Learning,1,136,0.74
+Deep Learning,Scala,1,136,0.74
+Deep Learning,Simulation,1,136,0.74
+Deep Learning,Verilog,1,136,0.74
+Deep Learning,vLLM,1,136,0.74
+Generative AI,Python,214,824,25.97
+Generative AI,AI Agents,114,824,13.83
+Generative AI,Large Language Models,113,824,13.71
+Generative AI,Azure,112,824,13.59
+Generative AI,LangChain,94,824,11.41
+Generative AI,AWS,86,824,10.44
+Generative AI,Prompt Engineering,77,824,9.34
+Generative AI,RAG,77,824,9.34
+Generative AI,Google Cloud Platform,73,824,8.86
+Generative AI,LangGraph,68,824,8.25
+Generative AI,Docker,67,824,8.13
+Generative AI,Git,67,824,8.13
+Generative AI,CI/CD,64,824,7.77
+Generative AI,Kubernetes,62,824,7.52
+Generative AI,MLOps,57,824,6.92
+Generative AI,SQL,57,824,6.92
+Generative AI,PyTorch,54,824,6.55
+Generative AI,Fine-tuning,46,824,5.58
+Generative AI,Embeddings,45,824,5.46
+Generative AI,NLP,42,824,5.1
+Generative AI,CI/CD Pipelines,41,824,4.98
+Generative AI,LlamaIndex,41,824,4.98
+Generative AI,Model Evaluation,41,824,4.98
+Generative AI,OpenAI API,41,824,4.98
+Generative AI,Statistics,38,824,4.61
+Generative AI,AI Ethics,35,824,4.25
+Generative AI,Semantic Kernel,35,824,4.25
+Generative AI,Java,34,824,4.13
+Generative AI,TypeScript,34,824,4.13
+Generative AI,AutoGen,33,824,4.0
+Generative AI,Azure ML,33,824,4.0
+Generative AI,Microservices,33,824,4.0
+Generative AI,DevOps,32,824,3.88
+Generative AI,Tool Use / Function Calling,32,824,3.88
+Generative AI,Model Context Protocol,31,824,3.76
+Generative AI,TensorFlow,31,824,3.76
+Generative AI,FastAPI,30,824,3.64
+Generative AI,AWS Bedrock,29,824,3.52
+Generative AI,Claude,29,824,3.52
+Generative AI,scikit-learn,29,824,3.52
+Generative AI,Distributed Systems,28,824,3.4
+Generative AI,Hugging Face,28,824,3.4
+Generative AI,JavaScript,28,824,3.4
+Generative AI,CrewAI,26,824,3.16
+Generative AI,GPT,26,824,3.16
+Generative AI,Guardrails,23,824,2.79
+Generative AI,Databricks,22,824,2.67
+Generative AI,Gemini,21,824,2.55
+Generative AI,Pandas,21,824,2.55
+Generative AI,Pinecone,21,824,2.55
+Generative AI,Semantic Search,20,824,2.43
+Generative AI,Terraform,20,824,2.43
+Generative AI,GitHub Copilot,19,824,2.31
+Generative AI,Go,19,824,2.31
+Generative AI,REST APIs,19,824,2.31
+Generative AI,Transformers,19,824,2.31
+Generative AI,Multimodal Models,18,824,2.18
+Generative AI,PostgreSQL,18,824,2.18
+Generative AI,React,18,824,2.18
+Generative AI,Vertex AI,18,824,2.18
+Generative AI,Amazon SageMaker,17,824,2.06
+Generative AI,Design Patterns,17,824,2.06
+Generative AI,Azure AI Foundry,16,824,1.94
+Generative AI,Computer Vision,16,824,1.94
+Generative AI,Vector Databases,16,824,1.94
+Generative AI,AI Governance,15,824,1.82
+Generative AI,Apache Spark,15,824,1.82
+Generative AI,Azure DevOps,15,824,1.82
+Generative AI,ETL / ELT,15,824,1.82
+Generative AI,Infrastructure as Code,15,824,1.82
+Generative AI,NoSQL,15,824,1.82
+Generative AI,Azure AI Search,14,824,1.7
+Generative AI,LLM Orchestration,14,824,1.7
+Generative AI,MLflow,14,824,1.7
+Generative AI,NumPy,14,824,1.7
+Generative AI,Anthropic API,13,824,1.58
+Generative AI,C#,13,824,1.58
+Generative AI,C++,13,824,1.58
+Generative AI,Data Quality,13,824,1.58
+Generative AI,Model Serving,13,824,1.58
+Generative AI,Serverless,13,824,1.58
+Generative AI,Tokenization,13,824,1.58
+Generative AI,AWS Lambda,12,824,1.46
+Generative AI,Amazon S3,12,824,1.46
+Generative AI,Elasticsearch,12,824,1.46
+Generative AI,Llama,12,824,1.46
+Generative AI,Node.js,12,824,1.46
+Generative AI,AWS IAM,11,824,1.33
+Generative AI,Agent Memory,11,824,1.33
+Generative AI,LoRA / PEFT,11,824,1.33
+Generative AI,MongoDB,11,824,1.33
+Generative AI,Multi-Agent Systems,11,824,1.33
+Generative AI,Testing & QA,11,824,1.33
+Generative AI,Async Programming,10,824,1.21
+Generative AI,Claude Code,10,824,1.21
+Generative AI,Data Modeling,10,824,1.21
+Generative AI,LangSmith,10,824,1.21
+Generative AI,Privacy & Security,10,824,1.21
+Generative AI,SDLC,10,824,1.21
+Generative AI,Snowflake,10,824,1.21
+Generative AI,Weaviate,10,824,1.21
+Generative AI,pgvector,10,824,1.21
+Generative AI,A/B Testing,9,824,1.09
+Generative AI,Context Engineering,9,824,1.09
+Generative AI,Feature Engineering,9,824,1.09
+Generative AI,Hadoop,9,824,1.09
+Generative AI,Mistral,9,824,1.09
+Generative AI,CRM Systems,8,824,0.97
+Generative AI,Cost Optimization,8,824,0.97
+Generative AI,RAG Architectures,8,824,0.97
+Generative AI,Agent2Agent Protocol,7,824,0.85
+Generative AI,Airflow,7,824,0.85
+Generative AI,BigQuery,7,824,0.85
+Generative AI,Cursor,7,824,0.85
+Generative AI,Diffusion Models,7,824,0.85
+Generative AI,Explainability,7,824,0.85
+Generative AI,FAISS,7,824,0.85
+Generative AI,Flask,7,824,0.85
+Generative AI,Redis,7,824,0.85
+Generative AI,Reinforcement Learning,7,824,0.85
+Generative AI,Reranking,7,824,0.85
+Generative AI,Spring Boot,7,824,0.85
+Generative AI,API Gateway,6,824,0.73
+Generative AI,Adversarial Robustness,6,824,0.73
+Generative AI,Amazon ECS,6,824,0.73
+Generative AI,Azure AI Services,6,824,0.73
+Generative AI,Chunking Strategies,6,824,0.73
+Generative AI,Data Lineage,6,824,0.73
+Generative AI,Django,6,824,0.73
+Generative AI,HTML,6,824,0.73
+Generative AI,Kubeflow,6,824,0.73
+Generative AI,MCP Servers,6,824,0.73
+Generative AI,Microsoft Copilot Studio,6,824,0.73
+Generative AI,Microsoft Excel,6,824,0.73
+Generative AI,Milvus,6,824,0.73
+Generative AI,Next.js,6,824,0.73
+Generative AI,AI Observability,5,824,0.61
+Generative AI,Amazon EC2,5,824,0.61
+Generative AI,Code Review,5,824,0.61
+Generative AI,CosmosDB,5,824,0.61
+Generative AI,Data Mesh,5,824,0.61
+Generative AI,DynamoDB,5,824,0.61
+Generative AI,GANs,5,824,0.61
+Generative AI,Grafana,5,824,0.61
+Generative AI,GraphQL,5,824,0.61
+Generative AI,Linux,5,824,0.61
+Generative AI,Model Monitoring,5,824,0.61
+Generative AI,Model Registry,5,824,0.61
+Generative AI,OCR,5,824,0.61
+Generative AI,Oracle,5,824,0.61
+Generative AI,Salesforce,5,824,0.61
+Generative AI,ServiceNow,5,824,0.61
+Generative AI,Zapier,5,824,0.61
+Generative AI,vLLM,5,824,0.61
+Generative AI,Amazon EventBridge,4,824,0.49
+Generative AI,Azure Data Factory,4,824,0.49
+Generative AI,Azure Key Vault,4,824,0.49
+Generative AI,BERT,4,824,0.49
+Generative AI,Bash,4,824,0.49
+Generative AI,CSS,4,824,0.49
+Generative AI,Cloud Run,4,824,0.49
+Generative AI,Data Storytelling,4,824,0.49
+Generative AI,DeepEval,4,824,0.49
+Generative AI,Hybrid Search,4,824,0.49
+Generative AI,Informatica,4,824,0.49
+Generative AI,IoT,4,824,0.49
+Generative AI,JSON,4,824,0.49
+Generative AI,Kafka,4,824,0.49
+Generative AI,Keras,4,824,0.49
+Generative AI,Microsoft Fabric,4,824,0.49
+Generative AI,MySQL,4,824,0.49
+Generative AI,NLTK,4,824,0.49
+Generative AI,OAuth / OIDC,4,824,0.49
+Generative AI,Playwright,4,824,0.49
+Generative AI,Prometheus,4,824,0.49
+Generative AI,Pub/Sub,4,824,0.49
+Generative AI,Qdrant,4,824,0.49
+Generative AI,Quantization,4,824,0.49
+Generative AI,R,4,824,0.49
+Generative AI,RBAC,4,824,0.49
+Generative AI,Rust,4,824,0.49
+Generative AI,SaaS Platforms,4,824,0.49
+Generative AI,Site Reliability Engineering,4,824,0.49
+Generative AI,Streamlit,4,824,0.49
+Generative AI,spaCy,4,824,0.49
+Generative AI,AI Evaluation Practice,3,824,0.36
+Generative AI,AI-Assisted Development,3,824,0.36
+Generative AI,Anomaly Detection,3,824,0.36
+Generative AI,CUDA,3,824,0.36
+Generative AI,ChromaDB,3,824,0.36
+Generative AI,Clustering,3,824,0.36
+Generative AI,DevSecOps,3,824,0.36
+Generative AI,Event-Driven Architecture,3,824,0.36
+Generative AI,Foundation Models,3,824,0.36
+Generative AI,Google Dataflow,3,824,0.36
+Generative AI,Image Generation,3,824,0.36
+Generative AI,Information Extraction,3,824,0.36
+Generative AI,LLM Observability,3,824,0.36
+Generative AI,OpenTelemetry,3,824,0.36
+Generative AI,Power BI,3,824,0.36
+Generative AI,RLHF,3,824,0.36
+Generative AI,Red Teaming,3,824,0.36
+Generative AI,SLOs and SLAs,3,824,0.36
+Generative AI,Scala,3,824,0.36
+Generative AI,Summarization,3,824,0.36
+Generative AI,Triton,3,824,0.36
+Generative AI,AI Safety,2,824,0.24
+Generative AI,Arize,2,824,0.24
+Generative AI,Azure Monitor,2,824,0.24
+Generative AI,Azure OpenAI,2,824,0.24
+Generative AI,Batch Inference,2,824,0.24
+Generative AI,Claude Agent SDK,2,824,0.24
+Generative AI,Datadog,2,824,0.24
+Generative AI,EHR Systems,2,824,0.24
+Generative AI,Experimental Design,2,824,0.24
+Generative AI,Gensim,2,824,0.24
+Generative AI,Google ADK,2,824,0.24
+Generative AI,Haystack,2,824,0.24
+Generative AI,Image Classification,2,824,0.24
+Generative AI,JAX,2,824,0.24
+Generative AI,LLM-as-Judge,2,824,0.24
+Generative AI,LightGBM,2,824,0.24
+Generative AI,Matplotlib,2,824,0.24
+Generative AI,Message Queues,2,824,0.24
+Generative AI,Microsoft Entra ID,2,824,0.24
+Generative AI,Model Distillation,2,824,0.24
+Generative AI,Neo4j,2,824,0.24
+Generative AI,Numerical Methods,2,824,0.24
+Generative AI,ONNX,2,824,0.24
+Generative AI,Object Detection,2,824,0.24
+Generative AI,OpenAI Agents SDK,2,824,0.24
+Generative AI,OpenAI Codex,2,824,0.24
+Generative AI,OpenCV,2,824,0.24
+Generative AI,Pydantic,2,824,0.24
+Generative AI,SQL Server,2,824,0.24
+Generative AI,SageMaker Pipelines,2,824,0.24
+Generative AI,Vue.js,2,824,0.24
+Generative AI,Weights & Biases,2,824,0.24
+Generative AI,XGBoost,2,824,0.24
+Generative AI,gRPC,2,824,0.24
+Generative AI,AWS Glue,1,824,0.12
+Generative AI,Agent Evaluation,1,824,0.12
+Generative AI,Argo,1,824,0.12
+Generative AI,Azure Bicep,1,824,0.12
+Generative AI,Azure Databricks,1,824,0.12
+Generative AI,Azure SQL,1,824,0.12
+Generative AI,Azure Synapse,1,824,0.12
+Generative AI,Benchmark Design,1,824,0.12
+Generative AI,Change Data Capture,1,824,0.12
+Generative AI,Cohere,1,824,0.12
+Generative AI,Control Systems,1,824,0.12
+Generative AI,DVC,1,824,0.12
+Generative AI,Databricks Workflows,1,824,0.12
+Generative AI,Distributed Training,1,824,0.12
+Generative AI,Econometrics,1,824,0.12
+Generative AI,Exploratory Data Analysis,1,824,0.12
+Generative AI,Fairness & Bias,1,824,0.12
+Generative AI,Figma,1,824,0.12
+Generative AI,FinOps,1,824,0.12
+Generative AI,Firebase,1,824,0.12
+Generative AI,GPU Infrastructure,1,824,0.12
+Generative AI,GPU Programming,1,824,0.12
+Generative AI,Hyperparameter Tuning,1,824,0.12
+Generative AI,Image Segmentation,1,824,0.12
+Generative AI,LiteLLM,1,824,0.12
+Generative AI,Manufacturing Execution Systems,1,824,0.12
+Generative AI,Microsoft 365,1,824,0.12
+Generative AI,Microsoft Purview,1,824,0.12
+Generative AI,Named Entity Recognition,1,824,0.12
+Generative AI,Ollama,1,824,0.12
+Generative AI,PII Handling,1,824,0.12
+Generative AI,Polars,1,824,0.12
+Generative AI,Probability,1,824,0.12
+Generative AI,Qwen,1,824,0.12
+Generative AI,RNN / LSTM,1,824,0.12
+Generative AI,Random Forest,1,824,0.12
+Generative AI,Ray,1,824,0.12
+Generative AI,Redshift,1,824,0.12
+Generative AI,Regression,1,824,0.12
+Generative AI,Ruby,1,824,0.12
+Generative AI,SAP,1,824,0.12
+Generative AI,SAS,1,824,0.12
+Generative AI,Security Certification,1,824,0.12
+Generative AI,Snowpark,1,824,0.12
+Generative AI,Spark SQL,1,824,0.12
+Generative AI,Splunk,1,824,0.12
+Generative AI,Stanza,1,824,0.12
+Generative AI,Structured Output,1,824,0.12
+Generative AI,Support Vector Machine,1,824,0.12
+Generative AI,Synthetic Data,1,824,0.12
+Generative AI,Talend,1,824,0.12
+Generative AI,Text Generation,1,824,0.12
+Generative AI,Topic Modeling,1,824,0.12
+Generative AI,Transfer Learning,1,824,0.12
+Generative AI,Windsurf,1,824,0.12
+Generative AI,XML,1,824,0.12
+Generative AI,dbt,1,824,0.12
+Large Language Models,Large Language Models,311,997,31.19
+Large Language Models,Python,306,997,30.69
+Large Language Models,NLP,187,997,18.76
+Large Language Models,Fine-tuning,186,997,18.66
+Large Language Models,PyTorch,176,997,17.65
+Large Language Models,AI Agents,128,997,12.84
+Large Language Models,Neural Networks,119,997,11.94
+Large Language Models,Prompt Engineering,88,997,8.83
+Large Language Models,Model Evaluation,82,997,8.22
+Large Language Models,RAG,77,997,7.72
+Large Language Models,CI/CD,62,997,6.22
+Large Language Models,TensorFlow,59,997,5.92
+Large Language Models,Distributed Systems,52,997,5.22
+Large Language Models,Distributed Training,50,997,5.02
+Large Language Models,Tool Use / Function Calling,49,997,4.91
+Large Language Models,MLOps,46,997,4.61
+Large Language Models,Docker,44,997,4.41
+Large Language Models,Reinforcement Learning,44,997,4.41
+Large Language Models,DevOps,43,997,4.31
+Large Language Models,GPU Programming,43,997,4.31
+Large Language Models,Google Cloud Platform,43,997,4.31
+Large Language Models,A/B Testing,41,997,4.11
+Large Language Models,Embeddings,41,997,4.11
+Large Language Models,Azure,39,997,3.91
+Large Language Models,Multi-Agent Systems,39,997,3.91
+Large Language Models,JAX,38,997,3.81
+Large Language Models,Kubernetes,38,997,3.81
+Large Language Models,Git,37,997,3.71
+Large Language Models,Guardrails,36,997,3.61
+Large Language Models,SQL,35,997,3.51
+Large Language Models,Hugging Face,34,997,3.41
+Large Language Models,LangChain,34,997,3.41
+Large Language Models,AWS,32,997,3.21
+Large Language Models,Multimodal Models,32,997,3.21
+Large Language Models,Vector Databases,32,997,3.21
+Large Language Models,vLLM,30,997,3.01
+Large Language Models,Computer Vision,29,997,2.91
+Large Language Models,Model Serving,28,997,2.81
+Large Language Models,AI Ethics,27,997,2.71
+Large Language Models,Java,27,997,2.71
+Large Language Models,OpenAI API,27,997,2.71
+Large Language Models,RLHF,27,997,2.71
+Large Language Models,Statistics,27,997,2.71
+Large Language Models,C++,26,997,2.61
+Large Language Models,Transformers,24,997,2.41
+Large Language Models,Design Patterns,23,997,2.31
+Large Language Models,Model Context Protocol,23,997,2.31
+Large Language Models,Vertex AI,22,997,2.21
+Large Language Models,Architecture Decision Records,21,997,2.11
+Large Language Models,LangGraph,21,997,2.11
+Large Language Models,Chunking Strategies,20,997,2.01
+Large Language Models,Gemini,20,997,2.01
+Large Language Models,Agent Memory,19,997,1.91
+Large Language Models,Azure ML,19,997,1.91
+Large Language Models,Data Quality,19,997,1.91
+Large Language Models,Microservices,19,997,1.91
+Large Language Models,PII Handling,19,997,1.91
+Large Language Models,CUDA,18,997,1.81
+Large Language Models,LLM Inference Optimization,18,997,1.81
+Large Language Models,Quantization,17,997,1.71
+Large Language Models,Reranking,17,997,1.71
+Large Language Models,OpenTelemetry,16,997,1.6
+Large Language Models,Context Engineering,15,997,1.5
+Large Language Models,Foundation Models,15,997,1.5
+Large Language Models,LlamaIndex,15,997,1.5
+Large Language Models,Claude,14,997,1.4
+Large Language Models,FastAPI,14,997,1.4
+Large Language Models,Go,14,997,1.4
+Large Language Models,CI/CD Pipelines,13,997,1.3
+Large Language Models,Cloud Run,13,997,1.3
+Large Language Models,Infrastructure as Code,13,997,1.3
+Large Language Models,Vertex AI Search,13,997,1.3
+Large Language Models,AI Evaluation Practice,12,997,1.2
+Large Language Models,GPT,12,997,1.2
+Large Language Models,Model Distillation,12,997,1.2
+Large Language Models,Pinecone,12,997,1.2
+Large Language Models,React,12,997,1.2
+Large Language Models,Adversarial Robustness,11,997,1.1
+Large Language Models,Node.js,11,997,1.1
+Large Language Models,Snowflake,11,997,1.1
+Large Language Models,TypeScript,11,997,1.1
+Large Language Models,AWS Bedrock,10,997,1.0
+Large Language Models,AutoGen,10,997,1.0
+Large Language Models,GitHub Copilot,10,997,1.0
+Large Language Models,Llama,10,997,1.0
+Large Language Models,Privacy & Security,10,997,1.0
+Large Language Models,REST APIs,10,997,1.0
+Large Language Models,Ray,10,997,1.0
+Large Language Models,Semantic Search,10,997,1.0
+Large Language Models,AWS IAM,9,997,0.9
+Large Language Models,Anthropic API,9,997,0.9
+Large Language Models,Apache Spark,9,997,0.9
+Large Language Models,Async Programming,9,997,0.9
+Large Language Models,Claude Code,9,997,0.9
+Large Language Models,Cursor,9,997,0.9
+Large Language Models,Explainability,9,997,0.9
+Large Language Models,FAISS,9,997,0.9
+Large Language Models,FinOps,9,997,0.9
+Large Language Models,GRPO,9,997,0.9
+Large Language Models,Google ADK,9,997,0.9
+Large Language Models,LoRA / PEFT,9,997,0.9
+Large Language Models,OAuth / OIDC,9,997,0.9
+Large Language Models,Semantic Kernel,9,997,0.9
+Large Language Models,AI Safety,8,997,0.8
+Large Language Models,Agent2Agent Protocol,8,997,0.8
+Large Language Models,Code Review,8,997,0.8
+Large Language Models,CrewAI,8,997,0.8
+Large Language Models,Data Modeling,8,997,0.8
+Large Language Models,Databricks,8,997,0.8
+Large Language Models,DeepEval,8,997,0.8
+Large Language Models,Experimental Design,8,997,0.8
+Large Language Models,GPU Infrastructure,8,997,0.8
+Large Language Models,JSON,8,997,0.8
+Large Language Models,Pandas,8,997,0.8
+Large Language Models,RBAC,8,997,0.8
+Large Language Models,Salesforce,8,997,0.8
+Large Language Models,Streamlit,8,997,0.8
+Large Language Models,Weaviate,8,997,0.8
+Large Language Models,BigQuery,7,997,0.7
+Large Language Models,Model Monitoring,7,997,0.7
+Large Language Models,NumPy,7,997,0.7
+Large Language Models,PostgreSQL,7,997,0.7
+Large Language Models,R,7,997,0.7
+Large Language Models,RAG Architectures,7,997,0.7
+Large Language Models,Scala,7,997,0.7
+Large Language Models,Snowpark,7,997,0.7
+Large Language Models,Synthetic Data,7,997,0.7
+Large Language Models,AI Governance,6,997,0.6
+Large Language Models,C,6,997,0.6
+Large Language Models,Cost Optimization,6,997,0.6
+Large Language Models,High Performance Computing,6,997,0.6
+Large Language Models,Hybrid Search,6,997,0.6
+Large Language Models,LLM Orchestration,6,997,0.6
+Large Language Models,LLM-as-Judge,6,997,0.6
+Large Language Models,LangSmith,6,997,0.6
+Large Language Models,Linux,6,997,0.6
+Large Language Models,Next.js,6,997,0.6
+Large Language Models,Terraform,6,997,0.6
+Large Language Models,Time Series,6,997,0.6
+Large Language Models,Tokenization,6,997,0.6
+Large Language Models,Amazon SageMaker,5,997,0.5
+Large Language Models,Azure AI Foundry,5,997,0.5
+Large Language Models,Delta Live Tables,5,997,0.5
+Large Language Models,Feature Engineering,5,997,0.5
+Large Language Models,Kafka,5,997,0.5
+Large Language Models,Kotlin,5,997,0.5
+Large Language Models,OpenAI Agents SDK,5,997,0.5
+Large Language Models,Qwen,5,997,0.5
+Large Language Models,Simulation,5,997,0.5
+Large Language Models,Triton,5,997,0.5
+Large Language Models,Azure AI Search,4,997,0.4
+Large Language Models,Azure Monitor,4,997,0.4
+Large Language Models,Benchmark Design,4,997,0.4
+Large Language Models,Chain-of-Thought Reasoning,4,997,0.4
+Large Language Models,DeepSeek,4,997,0.4
+Large Language Models,ETL / ELT,4,997,0.4
+Large Language Models,Imitation Learning,4,997,0.4
+Large Language Models,IoT,4,997,0.4
+Large Language Models,JavaScript,4,997,0.4
+Large Language Models,MLflow,4,997,0.4
+Large Language Models,MySQL,4,997,0.4
+Large Language Models,NCCL,4,997,0.4
+Large Language Models,Red Teaming,4,997,0.4
+Large Language Models,Replit Agent,4,997,0.4
+Large Language Models,Rust,4,997,0.4
+Large Language Models,SaaS Platforms,4,997,0.4
+Large Language Models,Scaling Laws,4,997,0.4
+Large Language Models,Vision-Language-Action Models,4,997,0.4
+Large Language Models,gRPC,4,997,0.4
+Large Language Models,scikit-learn,4,997,0.4
+Large Language Models,Amazon S3,3,997,0.3
+Large Language Models,Amazon VPC,3,997,0.3
+Large Language Models,Autonomous Driving,3,997,0.3
+Large Language Models,Azure Key Vault,3,997,0.3
+Large Language Models,Bash,3,997,0.3
+Large Language Models,C#,3,997,0.3
+Large Language Models,CosmosDB,3,997,0.3
+Large Language Models,Django,3,997,0.3
+Large Language Models,Event-Driven Architecture,3,997,0.3
+Large Language Models,Flask,3,997,0.3
+Large Language Models,Grafana,3,997,0.3
+Large Language Models,Linear Algebra,3,997,0.3
+Large Language Models,Manipulation,3,997,0.3
+Large Language Models,Microsoft Entra ID,3,997,0.3
+Large Language Models,Milvus,3,997,0.3
+Large Language Models,MongoDB,3,997,0.3
+Large Language Models,Motion Planning,3,997,0.3
+Large Language Models,OCR,3,997,0.3
+Large Language Models,Object Detection,3,997,0.3
+Large Language Models,Pub/Sub,3,997,0.3
+Large Language Models,Qdrant,3,997,0.3
+Large Language Models,ROS,3,997,0.3
+Large Language Models,SQL Server,3,997,0.3
+Large Language Models,Serverless,3,997,0.3
+Large Language Models,Snowflake Cortex,3,997,0.3
+Large Language Models,Speech Recognition,3,997,0.3
+Large Language Models,Spring Boot,3,997,0.3
+Large Language Models,Testing & QA,3,997,0.3
+Large Language Models,Text-to-Speech,3,997,0.3
+Large Language Models,Transfer Learning,3,997,0.3
+Large Language Models,AWS Lambda,2,997,0.2
+Large Language Models,Agent Evaluation,2,997,0.2
+Large Language Models,Amazon EC2,2,997,0.2
+Large Language Models,Amazon ECS,2,997,0.2
+Large Language Models,Anomaly Detection,2,997,0.2
+Large Language Models,Azure DevOps,2,997,0.2
+Large Language Models,Azure Logic Apps,2,997,0.2
+Large Language Models,Compliance Frameworks,2,997,0.2
+Large Language Models,Data Mesh,2,997,0.2
+Large Language Models,Databricks Workflows,2,997,0.2
+Large Language Models,Fairness & Bias,2,997,0.2
+Large Language Models,Feature Store,2,997,0.2
+Large Language Models,GraphQL,2,997,0.2
+Large Language Models,Hyperparameter Tuning,2,997,0.2
+Large Language Models,InfiniBand,2,997,0.2
+Large Language Models,Keras,2,997,0.2
+Large Language Models,LiteLLM,2,997,0.2
+Large Language Models,Microsoft Excel,2,997,0.2
+Large Language Models,Mistral,2,997,0.2
+Large Language Models,Numerical Methods,2,997,0.2
+Large Language Models,ONNX,2,997,0.2
+Large Language Models,Parquet / Arrow,2,997,0.2
+Large Language Models,Power BI,2,997,0.2
+Large Language Models,Prometheus,2,997,0.2
+Large Language Models,Redis,2,997,0.2
+Large Language Models,SAS,2,997,0.2
+Large Language Models,SLOs and SLAs,2,997,0.2
+Large Language Models,Structured Output,2,997,0.2
+Large Language Models,Tableau,2,997,0.2
+Large Language Models,Together AI,2,997,0.2
+Large Language Models,Video Understanding,2,997,0.2
+Large Language Models,Vue,2,997,0.2
+Large Language Models,Weights & Biases,2,997,0.2
+Large Language Models,llama.cpp,2,997,0.2
+Large Language Models,pgvector,2,997,0.2
+Large Language Models,3D Vision,1,997,0.1
+Large Language Models,AI Observability,1,997,0.1
+Large Language Models,AI-Assisted Development,1,997,0.1
+Large Language Models,AWS Glue,1,997,0.1
+Large Language Models,Airflow,1,997,0.1
+Large Language Models,Arize,1,997,0.1
+Large Language Models,Audio Processing,1,997,0.1
+Large Language Models,Azure OpenAI,1,997,0.1
+Large Language Models,Azure SQL,1,997,0.1
+Large Language Models,BERT,1,997,0.1
+Large Language Models,Bayesian Methods,1,997,0.1
+Large Language Models,CNN,1,997,0.1
+Large Language Models,Causal Inference,1,997,0.1
+Large Language Models,ChromaDB,1,997,0.1
+Large Language Models,Clustering,1,997,0.1
+Large Language Models,Cohere,1,997,0.1
+Large Language Models,Dask,1,997,0.1
+Large Language Models,Datadog,1,997,0.1
+Large Language Models,Diffusion Models,1,997,0.1
+Large Language Models,Dremio,1,997,0.1
+Large Language Models,EHR Systems,1,997,0.1
+Large Language Models,Elasticsearch,1,997,0.1
+Large Language Models,Exploratory Data Analysis,1,997,0.1
+Large Language Models,GANs,1,997,0.1
+Large Language Models,Gradient Boosting,1,997,0.1
+Large Language Models,Graph Theory,1,997,0.1
+Large Language Models,HTML,1,997,0.1
+Large Language Models,Hadoop,1,997,0.1
+Large Language Models,Haystack,1,997,0.1
+Large Language Models,Hive,1,997,0.1
+Large Language Models,Image Classification,1,997,0.1
+Large Language Models,Image Segmentation,1,997,0.1
+Large Language Models,InfluxDB,1,997,0.1
+Large Language Models,Information Extraction,1,997,0.1
+Large Language Models,Jupyter,1,997,0.1
+Large Language Models,Kubeflow,1,997,0.1
+Large Language Models,MATLAB,1,997,0.1
+Large Language Models,MCP Servers,1,997,0.1
+Large Language Models,Message Queues,1,997,0.1
+Large Language Models,Microsoft Purview,1,997,0.1
+Large Language Models,NLTK,1,997,0.1
+Large Language Models,Named Entity Recognition,1,997,0.1
+Large Language Models,NoSQL,1,997,0.1
+Large Language Models,Ollama,1,997,0.1
+Large Language Models,OpenAI Codex,1,997,0.1
+Large Language Models,OpenCV,1,997,0.1
+Large Language Models,Optimization,1,997,0.1
+Large Language Models,Playwright,1,997,0.1
+Large Language Models,Pydantic AI,1,997,0.1
+Large Language Models,RNN / LSTM,1,997,0.1
+Large Language Models,Redshift,1,997,0.1
+Large Language Models,SDLC,1,997,0.1
+Large Language Models,Sentiment Analysis,1,997,0.1
+Large Language Models,Text Generation,1,997,0.1
+Large Language Models,Wav2Vec,1,997,0.1
+Large Language Models,Windsurf,1,997,0.1
+Large Language Models,XGBoost,1,997,0.1
+Large Language Models,YOLO,1,997,0.1
+Large Language Models,Zapier,1,997,0.1
+Large Language Models,dbt,1,997,0.1
+Large Language Models,spaCy,1,997,0.1
+MLOps,Python,475,1670,28.44
+MLOps,Kubernetes,306,1670,18.32
+MLOps,CI/CD,275,1670,16.47
+MLOps,MLOps,213,1670,12.75
+MLOps,Azure,200,1670,11.98
+MLOps,Infrastructure as Code,196,1670,11.74
+MLOps,Terraform,192,1670,11.5
+MLOps,Large Language Models,181,1670,10.84
+MLOps,Docker,166,1670,9.94
+MLOps,AWS,153,1670,9.16
+MLOps,Model Serving,151,1670,9.04
+MLOps,Distributed Systems,147,1670,8.8
+MLOps,AI Agents,146,1670,8.74
+MLOps,Google Cloud Platform,128,1670,7.66
+MLOps,Java,123,1670,7.37
+MLOps,Bash,112,1670,6.71
+MLOps,DevOps,111,1670,6.65
+MLOps,Git,109,1670,6.53
+MLOps,MLflow,106,1670,6.35
+MLOps,C++,105,1670,6.29
+MLOps,ETL / ELT,102,1670,6.11
+MLOps,Airflow,95,1670,5.69
+MLOps,RAG,94,1670,5.63
+MLOps,Kubeflow,93,1670,5.57
+MLOps,Databricks,91,1670,5.45
+MLOps,FinOps,89,1670,5.33
+MLOps,Go,89,1670,5.33
+MLOps,Distributed Training,84,1670,5.03
+MLOps,PyTorch,84,1670,5.03
+MLOps,CI/CD Pipelines,83,1670,4.97
+MLOps,GPU Programming,83,1670,4.97
+MLOps,SQL,83,1670,4.97
+MLOps,AWS IAM,75,1670,4.49
+MLOps,Model Registry,68,1670,4.07
+MLOps,SLOs and SLAs,66,1670,3.95
+MLOps,Tool Use / Function Calling,65,1670,3.89
+MLOps,Linux,64,1670,3.83
+MLOps,Guardrails,62,1670,3.71
+MLOps,Model Context Protocol,60,1670,3.59
+MLOps,Azure ML,58,1670,3.47
+MLOps,TypeScript,58,1670,3.47
+MLOps,Vector Databases,57,1670,3.41
+MLOps,Apache Spark,54,1670,3.23
+MLOps,Grafana,54,1670,3.23
+MLOps,AI Ethics,51,1670,3.05
+MLOps,TensorFlow,50,1670,2.99
+MLOps,Amazon SageMaker,48,1670,2.87
+MLOps,AWS Bedrock,45,1670,2.69
+MLOps,Embeddings,45,1670,2.69
+MLOps,Multi-Agent Systems,45,1670,2.69
+MLOps,Prometheus,45,1670,2.69
+MLOps,SaaS Platforms,45,1670,2.69
+MLOps,GPU Infrastructure,44,1670,2.63
+MLOps,Data Quality,43,1670,2.57
+MLOps,LangChain,43,1670,2.57
+MLOps,Model Evaluation,43,1670,2.57
+MLOps,Site Reliability Engineering,43,1670,2.57
+MLOps,Data Mesh,42,1670,2.51
+MLOps,Vertex AI,42,1670,2.51
+MLOps,Amazon S3,41,1670,2.46
+MLOps,Amazon VPC,41,1670,2.46
+MLOps,Design Patterns,41,1670,2.46
+MLOps,Cost Optimization,40,1670,2.4
+MLOps,Azure DevOps,39,1670,2.34
+MLOps,Serverless,39,1670,2.34
+MLOps,Snowflake,38,1670,2.28
+MLOps,vLLM,38,1670,2.28
+MLOps,Prompt Engineering,37,1670,2.22
+MLOps,LangGraph,36,1670,2.16
+MLOps,Microservices,36,1670,2.16
+MLOps,Microsoft Entra ID,36,1670,2.16
+MLOps,OpenTelemetry,36,1670,2.16
+MLOps,Azure Monitor,35,1670,2.1
+MLOps,PII Handling,34,1670,2.04
+MLOps,Code Review,32,1670,1.92
+MLOps,OAuth / OIDC,31,1670,1.86
+MLOps,Rust,31,1670,1.86
+MLOps,A/B Testing,30,1670,1.8
+MLOps,Kafka,29,1670,1.74
+MLOps,Statistics,29,1670,1.74
+MLOps,Cursor,28,1670,1.68
+MLOps,PostgreSQL,28,1670,1.68
+MLOps,Privacy & Security,28,1670,1.68
+MLOps,Ray,28,1670,1.68
+MLOps,CUDA,27,1670,1.62
+MLOps,Claude Code,27,1670,1.62
+MLOps,Data Modeling,27,1670,1.62
+MLOps,Elasticsearch,27,1670,1.62
+MLOps,FastAPI,27,1670,1.62
+MLOps,Context Engineering,25,1670,1.5
+MLOps,Feature Engineering,25,1670,1.5
+MLOps,RBAC,25,1670,1.5
+MLOps,Chunking Strategies,24,1670,1.44
+MLOps,Claude,24,1670,1.44
+MLOps,AI Governance,23,1670,1.38
+MLOps,AWS Lambda,23,1670,1.38
+MLOps,Helm,23,1670,1.38
+MLOps,SDLC,23,1670,1.38
+MLOps,Argo,22,1670,1.32
+MLOps,Fine-tuning,22,1670,1.32
+MLOps,LLM Inference Optimization,22,1670,1.32
+MLOps,MCP Servers,22,1670,1.32
+MLOps,Model Monitoring,22,1670,1.32
+MLOps,Node.js,22,1670,1.32
+MLOps,GitHub Copilot,21,1670,1.26
+MLOps,High Performance Computing,21,1670,1.26
+MLOps,Azure Key Vault,20,1670,1.2
+MLOps,InfiniBand,20,1670,1.2
+MLOps,LangSmith,20,1670,1.2
+MLOps,Azure AI Foundry,19,1670,1.14
+MLOps,Azure Bicep,18,1670,1.08
+MLOps,BigQuery,18,1670,1.08
+MLOps,Datadog,18,1670,1.08
+MLOps,OpenAI API,18,1670,1.08
+MLOps,API Gateway,17,1670,1.02
+MLOps,Microsoft Fabric,17,1670,1.02
+MLOps,NLP,17,1670,1.02
+MLOps,Quantization,17,1670,1.02
+MLOps,Scala,17,1670,1.02
+MLOps,Compliance Frameworks,16,1670,0.96
+MLOps,JavaScript,16,1670,0.96
+MLOps,Triton,16,1670,0.96
+MLOps,scikit-learn,16,1670,0.96
+MLOps,Amazon EC2,15,1670,0.9
+MLOps,Pandas,15,1670,0.9
+MLOps,Amazon ECS,14,1670,0.84
+MLOps,Anthropic API,14,1670,0.84
+MLOps,Azure Logic Apps,14,1670,0.84
+MLOps,ClickHouse,14,1670,0.84
+MLOps,Databricks Workflows,14,1670,0.84
+MLOps,Gemini,14,1670,0.84
+MLOps,NoSQL,14,1670,0.84
+MLOps,REST APIs,14,1670,0.84
+MLOps,React,14,1670,0.84
+MLOps,Async Programming,13,1670,0.78
+MLOps,Azure AI Search,13,1670,0.78
+MLOps,C#,13,1670,0.78
+MLOps,LlamaIndex,13,1670,0.78
+MLOps,Time Series,13,1670,0.78
+MLOps,DevSecOps,12,1670,0.72
+MLOps,Multimodal Models,12,1670,0.72
+MLOps,OpenAI Codex,12,1670,0.72
+MLOps,Adversarial Robustness,11,1670,0.66
+MLOps,Agent Memory,11,1670,0.66
+MLOps,JAX,11,1670,0.66
+MLOps,Computer Vision,10,1670,0.6
+MLOps,Hugging Face,10,1670,0.6
+MLOps,LiteLLM,10,1670,0.6
+MLOps,Power BI,10,1670,0.6
+MLOps,Semantic Kernel,10,1670,0.6
+MLOps,gRPC,10,1670,0.6
+MLOps,Dremio,9,1670,0.54
+MLOps,Explainability,9,1670,0.54
+MLOps,GPT,9,1670,0.54
+MLOps,Kubernetes Certification,9,1670,0.54
+MLOps,Prefect / Dagster,9,1670,0.54
+MLOps,Snowpark,9,1670,0.54
+MLOps,dbt,9,1670,0.54
+MLOps,pgvector,9,1670,0.54
+MLOps,Agent2Agent Protocol,8,1670,0.48
+MLOps,Architecture Decision Records,8,1670,0.48
+MLOps,Batch Inference,8,1670,0.48
+MLOps,Braintrust,8,1670,0.48
+MLOps,Data Lineage,8,1670,0.48
+MLOps,LLM Orchestration,8,1670,0.48
+MLOps,Message Queues,8,1670,0.48
+MLOps,Ollama,8,1670,0.48
+MLOps,Redis,8,1670,0.48
+MLOps,SQL Server,8,1670,0.48
+MLOps,Streamlit,8,1670,0.48
+MLOps,Azure SQL,7,1670,0.42
+MLOps,Feature Store,7,1670,0.42
+MLOps,Keras,7,1670,0.42
+MLOps,Model Distillation,7,1670,0.42
+MLOps,Neo4j,7,1670,0.42
+MLOps,NumPy,7,1670,0.42
+MLOps,Reinforcement Learning,7,1670,0.42
+MLOps,Ruby,7,1670,0.42
+MLOps,Salesforce,7,1670,0.42
+MLOps,Semantic Search,7,1670,0.42
+MLOps,ServiceNow,7,1670,0.42
+MLOps,Testing & QA,7,1670,0.42
+MLOps,Weights & Biases,7,1670,0.42
+MLOps,AI Evaluation Practice,6,1670,0.36
+MLOps,Azure Synapse,6,1670,0.36
+MLOps,DVC,6,1670,0.36
+MLOps,DynamoDB,6,1670,0.36
+MLOps,Flink,6,1670,0.36
+MLOps,Kotlin,6,1670,0.36
+MLOps,Microsoft 365,6,1670,0.36
+MLOps,Microsoft Copilot Studio,6,1670,0.36
+MLOps,Microsoft Excel,6,1670,0.36
+MLOps,MongoDB,6,1670,0.36
+MLOps,Next.js,6,1670,0.36
+MLOps,Parquet / Arrow,6,1670,0.36
+MLOps,Pydantic,6,1670,0.36
+MLOps,Red Teaming,6,1670,0.36
+MLOps,Security Certification,6,1670,0.36
+MLOps,Sentry,6,1670,0.36
+MLOps,Synthetic Data,6,1670,0.36
+MLOps,XGBoost,6,1670,0.36
+MLOps,AI Observability,5,1670,0.3
+MLOps,AI-Assisted Development,5,1670,0.3
+MLOps,Arize,5,1670,0.3
+MLOps,Azure AI Services,5,1670,0.3
+MLOps,Experimental Design,5,1670,0.3
+MLOps,Foundation Models,5,1670,0.3
+MLOps,GCP Certification,5,1670,0.3
+MLOps,Hadoop,5,1670,0.3
+MLOps,Haystack,5,1670,0.3
+MLOps,Hybrid Search,5,1670,0.3
+MLOps,IoT,5,1670,0.3
+MLOps,LLM Observability,5,1670,0.3
+MLOps,LLM-as-Judge,5,1670,0.3
+MLOps,Numerical Methods,5,1670,0.3
+MLOps,R,5,1670,0.3
+MLOps,RAG Architectures,5,1670,0.3
+MLOps,RLHF,5,1670,0.3
+MLOps,Wav2Vec,5,1670,0.3
+MLOps,AWS Certification,4,1670,0.24
+MLOps,Amazon EventBridge,4,1670,0.24
+MLOps,Anomaly Detection,4,1670,0.24
+MLOps,Azure Data Factory,4,1670,0.24
+MLOps,Azure Databricks,4,1670,0.24
+MLOps,C,4,1670,0.24
+MLOps,Change Data Capture,4,1670,0.24
+MLOps,Cloud Run,4,1670,0.24
+MLOps,CrewAI,4,1670,0.24
+MLOps,DAX,4,1670,0.24
+MLOps,Delta Live Tables,4,1670,0.24
+MLOps,GraphQL,4,1670,0.24
+MLOps,LoRA / PEFT,4,1670,0.24
+MLOps,Palantir Foundry,4,1670,0.24
+MLOps,Pinecone,4,1670,0.24
+MLOps,Polars,4,1670,0.24
+MLOps,Redshift,4,1670,0.24
+MLOps,Reranking,4,1670,0.24
+MLOps,SAP,4,1670,0.24
+MLOps,Transformers,4,1670,0.24
+MLOps,llama.cpp,4,1670,0.24
+MLOps,AWS Glue,3,1670,0.18
+MLOps,Agent Evaluation,3,1670,0.18
+MLOps,AutoGen,3,1670,0.18
+MLOps,Benchmark Design,3,1670,0.18
+MLOps,CRM Systems,3,1670,0.18
+MLOps,Claude Agent SDK,3,1670,0.18
+MLOps,Data Storytelling,3,1670,0.18
+MLOps,Event-Driven Architecture,3,1670,0.18
+MLOps,Flask,3,1670,0.18
+MLOps,GRPO,3,1670,0.18
+MLOps,Google ADK,3,1670,0.18
+MLOps,JSON,3,1670,0.18
+MLOps,Jupyter,3,1670,0.18
+MLOps,NCCL,3,1670,0.18
+MLOps,Pub/Sub,3,1670,0.18
+MLOps,SageMaker Pipelines,3,1670,0.18
+MLOps,Stripe,3,1670,0.18
+MLOps,Structured Output,3,1670,0.18
+MLOps,AI Safety,2,1670,0.12
+MLOps,Amazon EMR,2,1670,0.12
+MLOps,CosmosDB,2,1670,0.12
+MLOps,DSPy,2,1670,0.12
+MLOps,Django,2,1670,0.12
+MLOps,ELK Stack,2,1670,0.12
+MLOps,Figma,2,1670,0.12
+MLOps,Google Dataflow,2,1670,0.12
+MLOps,HTML,2,1670,0.12
+MLOps,Hive,2,1670,0.12
+MLOps,Hyperparameter Tuning,2,1670,0.12
+MLOps,Informatica,2,1670,0.12
+MLOps,Matplotlib,2,1670,0.12
+MLOps,Medical Imaging,2,1670,0.12
+MLOps,Microsoft Purview,2,1670,0.12
+MLOps,Milvus,2,1670,0.12
+MLOps,MySQL,2,1670,0.12
+MLOps,Neural Networks,2,1670,0.12
+MLOps,ONNX,2,1670,0.12
+MLOps,OpenAI Agents SDK,2,1670,0.12
+MLOps,PHP,2,1670,0.12
+MLOps,PyTorch Lightning,2,1670,0.12
+MLOps,SAS,2,1670,0.12
+MLOps,Snowflake Cortex,2,1670,0.12
+MLOps,Spark SQL,2,1670,0.12
+MLOps,Speech Recognition,2,1670,0.12
+MLOps,Splunk,2,1670,0.12
+MLOps,Spring Boot,2,1670,0.12
+MLOps,Tableau,2,1670,0.12
+MLOps,Voice Agents,2,1670,0.12
+MLOps,Weaviate,2,1670,0.12
+MLOps,Windsurf,2,1670,0.12
+MLOps,XML,2,1670,0.12
+MLOps,Zapier,2,1670,0.12
+MLOps,Autonomous Driving,1,1670,0.06
+MLOps,Azure OpenAI,1,1670,0.06
+MLOps,BERT,1,1670,0.06
+MLOps,CSS,1,1670,0.06
+MLOps,Clustering,1,1670,0.06
+MLOps,Control Systems,1,1670,0.06
+MLOps,D3.js,1,1670,0.06
+MLOps,DeepEval,1,1670,0.06
+MLOps,DuckDB,1,1670,0.06
+MLOps,FAISS,1,1670,0.06
+MLOps,FHIR,1,1670,0.06
+MLOps,HBase,1,1670,0.06
+MLOps,InfluxDB,1,1670,0.06
+MLOps,LightGBM,1,1670,0.06
+MLOps,MATLAB,1,1670,0.06
+MLOps,Metaflow,1,1670,0.06
+MLOps,Mistral,1,1670,0.06
+MLOps,OpenCV,1,1670,0.06
+MLOps,Oracle,1,1670,0.06
+MLOps,PMP,1,1670,0.06
+MLOps,Perl,1,1670,0.06
+MLOps,Pydantic AI,1,1670,0.06
+MLOps,Qwen,1,1670,0.06
+MLOps,ROS,1,1670,0.06
+MLOps,Recommender Systems,1,1670,0.06
+MLOps,SSIS,1,1670,0.06
+MLOps,Scaling Laws,1,1670,0.06
+MLOps,Sensor Fusion,1,1670,0.06
+MLOps,Simulation,1,1670,0.06
+MLOps,Text Classification,1,1670,0.06
+MLOps,Text-to-Speech,1,1670,0.06
+MLOps,Tokenization,1,1670,0.06
+MLOps,Vertex AI Search,1,1670,0.06
+MLOps,Vertica,1,1670,0.06
+MLOps,Video Understanding,1,1670,0.06
+Machine Learning,Python,1275,3738,34.11
+Machine Learning,PyTorch,798,3738,21.35
+Machine Learning,Computer Vision,629,3738,16.83
+Machine Learning,TensorFlow,553,3738,14.79
+Machine Learning,Large Language Models,502,3738,13.43
+Machine Learning,Statistics,385,3738,10.3
+Machine Learning,AWS,366,3738,9.79
+Machine Learning,Azure,302,3738,8.08
+Machine Learning,NLP,294,3738,7.87
+Machine Learning,Neural Networks,293,3738,7.84
+Machine Learning,MLOps,291,3738,7.78
+Machine Learning,SQL,289,3738,7.73
+Machine Learning,Google Cloud Platform,255,3738,6.82
+Machine Learning,Docker,253,3738,6.77
+Machine Learning,AI Agents,249,3738,6.66
+Machine Learning,Kubernetes,238,3738,6.37
+Machine Learning,scikit-learn,237,3738,6.34
+Machine Learning,CI/CD,223,3738,5.97
+Machine Learning,C++,222,3738,5.94
+Machine Learning,Git,212,3738,5.67
+Machine Learning,Feature Engineering,178,3738,4.76
+Machine Learning,Apache Spark,173,3738,4.63
+Machine Learning,Model Evaluation,152,3738,4.07
+Machine Learning,Model Serving,151,3738,4.04
+Machine Learning,Pandas,151,3738,4.04
+Machine Learning,RAG,150,3738,4.01
+Machine Learning,Fine-tuning,147,3738,3.93
+Machine Learning,Java,142,3738,3.8
+Machine Learning,Prompt Engineering,131,3738,3.5
+Machine Learning,NumPy,127,3738,3.4
+Machine Learning,A/B Testing,126,3738,3.37
+Machine Learning,Distributed Systems,126,3738,3.37
+Machine Learning,Reinforcement Learning,122,3738,3.26
+Machine Learning,JAX,113,3738,3.02
+Machine Learning,Time Series,113,3738,3.02
+Machine Learning,MLflow,111,3738,2.97
+Machine Learning,Multimodal Models,102,3738,2.73
+Machine Learning,Data Quality,100,3738,2.68
+Machine Learning,LangChain,98,3738,2.62
+Machine Learning,Hugging Face,92,3738,2.46
+Machine Learning,Databricks,91,3738,2.43
+Machine Learning,Embeddings,91,3738,2.43
+Machine Learning,Transformers,86,3738,2.3
+Machine Learning,GPU Programming,85,3738,2.27
+Machine Learning,Go,80,3738,2.14
+Machine Learning,Amazon SageMaker,78,3738,2.09
+Machine Learning,CI/CD Pipelines,76,3738,2.03
+Machine Learning,Design Patterns,76,3738,2.03
+Machine Learning,DevOps,68,3738,1.82
+Machine Learning,Distributed Training,67,3738,1.79
+Machine Learning,LangGraph,67,3738,1.79
+Machine Learning,Model Monitoring,65,3738,1.74
+Machine Learning,Microservices,64,3738,1.71
+Machine Learning,ETL / ELT,63,3738,1.69
+Machine Learning,AI Ethics,61,3738,1.63
+Machine Learning,Model Registry,60,3738,1.61
+Machine Learning,Keras,59,3738,1.58
+Machine Learning,Linux,59,3738,1.58
+Machine Learning,Tool Use / Function Calling,58,3738,1.55
+Machine Learning,Airflow,57,3738,1.52
+Machine Learning,vLLM,57,3738,1.52
+Machine Learning,Data Modeling,54,3738,1.44
+Machine Learning,FastAPI,53,3738,1.42
+Machine Learning,Ray,52,3738,1.39
+Machine Learning,Anomaly Detection,51,3738,1.36
+Machine Learning,Quantization,51,3738,1.36
+Machine Learning,Scala,51,3738,1.36
+Machine Learning,XGBoost,51,3738,1.36
+Machine Learning,Data Storytelling,50,3738,1.34
+Machine Learning,Vector Databases,48,3738,1.28
+Machine Learning,Azure ML,47,3738,1.26
+Machine Learning,R,46,3738,1.23
+Machine Learning,Clustering,44,3738,1.18
+Machine Learning,Experimental Design,44,3738,1.18
+Machine Learning,Infrastructure as Code,42,3738,1.12
+Machine Learning,Kafka,41,3738,1.1
+Machine Learning,PostgreSQL,40,3738,1.07
+Machine Learning,Terraform,40,3738,1.07
+Machine Learning,CUDA,39,3738,1.04
+Machine Learning,OpenAI API,38,3738,1.02
+Machine Learning,REST APIs,38,3738,1.02
+Machine Learning,Vertex AI,38,3738,1.02
+Machine Learning,AWS Bedrock,37,3738,0.99
+Machine Learning,Snowflake,37,3738,0.99
+Machine Learning,Guardrails,36,3738,0.96
+Machine Learning,Model Distillation,36,3738,0.96
+Machine Learning,Kubeflow,35,3738,0.94
+Machine Learning,Claude Code,34,3738,0.91
+Machine Learning,Model Context Protocol,34,3738,0.91
+Machine Learning,NoSQL,34,3738,0.91
+Machine Learning,TypeScript,34,3738,0.91
+Machine Learning,Amazon S3,33,3738,0.88
+Machine Learning,C,33,3738,0.88
+Machine Learning,Explainability,33,3738,0.88
+Machine Learning,Hadoop,33,3738,0.88
+Machine Learning,Causal Inference,31,3738,0.83
+Machine Learning,Code Review,31,3738,0.83
+Machine Learning,ONNX,31,3738,0.83
+Machine Learning,Privacy & Security,31,3738,0.83
+Machine Learning,Cursor,30,3738,0.8
+Machine Learning,RLHF,30,3738,0.8
+Machine Learning,Rust,30,3738,0.8
+Machine Learning,Sensor Fusion,30,3738,0.8
+Machine Learning,Multi-Agent Systems,29,3738,0.78
+Machine Learning,LlamaIndex,28,3738,0.75
+Machine Learning,AWS Lambda,27,3738,0.72
+Machine Learning,Batch Inference,27,3738,0.72
+Machine Learning,BigQuery,27,3738,0.72
+Machine Learning,Linear Algebra,27,3738,0.72
+Machine Learning,LoRA / PEFT,27,3738,0.72
+Machine Learning,GPT,26,3738,0.7
+Machine Learning,Matplotlib,26,3738,0.7
+Machine Learning,Numerical Methods,26,3738,0.7
+Machine Learning,Audio Processing,25,3738,0.67
+Machine Learning,Claude,25,3738,0.67
+Machine Learning,Gemini,25,3738,0.67
+Machine Learning,Hypothesis Testing,25,3738,0.67
+Machine Learning,JavaScript,25,3738,0.67
+Machine Learning,Regression,25,3738,0.67
+Machine Learning,Power BI,24,3738,0.64
+Machine Learning,AWS IAM,23,3738,0.62
+Machine Learning,LightGBM,23,3738,0.62
+Machine Learning,AI Evaluation Practice,22,3738,0.59
+Machine Learning,Grafana,22,3738,0.59
+Machine Learning,Object Detection,22,3738,0.59
+Machine Learning,React,22,3738,0.59
+Machine Learning,IoT,21,3738,0.56
+Machine Learning,Azure DevOps,20,3738,0.54
+Machine Learning,Flask,20,3738,0.54
+Machine Learning,Google ADK,20,3738,0.54
+Machine Learning,Hyperparameter Tuning,20,3738,0.54
+Machine Learning,LLM Orchestration,20,3738,0.54
+Machine Learning,Pinecone,20,3738,0.54
+Machine Learning,Tableau,20,3738,0.54
+Machine Learning,AI Governance,19,3738,0.51
+Machine Learning,Probability,19,3738,0.51
+Machine Learning,Synthetic Data,19,3738,0.51
+Machine Learning,Weights & Biases,19,3738,0.51
+Machine Learning,C#,18,3738,0.48
+Machine Learning,CrewAI,18,3738,0.48
+Machine Learning,OpenCV,18,3738,0.48
+Machine Learning,Prometheus,18,3738,0.48
+Machine Learning,dbt,18,3738,0.48
+Machine Learning,OpenAI Codex,17,3738,0.45
+Machine Learning,Semantic Search,17,3738,0.45
+Machine Learning,Triton,17,3738,0.45
+Machine Learning,spaCy,17,3738,0.45
+Machine Learning,Autonomous Driving,16,3738,0.43
+Machine Learning,Context Engineering,16,3738,0.43
+Machine Learning,Elasticsearch,16,3738,0.43
+Machine Learning,Exploratory Data Analysis,16,3738,0.43
+Machine Learning,Polars,16,3738,0.43
+Machine Learning,SaaS Platforms,16,3738,0.43
+Machine Learning,Testing & QA,16,3738,0.43
+Machine Learning,Text Classification,16,3738,0.43
+Machine Learning,Anthropic API,15,3738,0.4
+Machine Learning,Async Programming,15,3738,0.4
+Machine Learning,Azure OpenAI,15,3738,0.4
+Machine Learning,Bash,15,3738,0.4
+Machine Learning,GRPO,15,3738,0.4
+Machine Learning,GitHub Copilot,15,3738,0.4
+Machine Learning,Information Extraction,15,3738,0.4
+Machine Learning,LLM Inference Optimization,15,3738,0.4
+Machine Learning,NLTK,15,3738,0.4
+Machine Learning,SDLC,15,3738,0.4
+Machine Learning,AutoGen,14,3738,0.37
+Machine Learning,Bayesian Methods,14,3738,0.37
+Machine Learning,Gradient Boosting,14,3738,0.37
+Machine Learning,LangSmith,14,3738,0.37
+Machine Learning,MongoDB,14,3738,0.37
+Machine Learning,MySQL,14,3738,0.37
+Machine Learning,Weaviate,14,3738,0.37
+Machine Learning,3D Vision,13,3738,0.35
+Machine Learning,Agent Memory,13,3738,0.35
+Machine Learning,Azure AI Foundry,13,3738,0.35
+Machine Learning,Chunking Strategies,13,3738,0.35
+Machine Learning,Flink,13,3738,0.35
+Machine Learning,MATLAB,13,3738,0.35
+Machine Learning,Plotly,13,3738,0.35
+Machine Learning,RAG Architectures,13,3738,0.35
+Machine Learning,Amazon EC2,12,3738,0.32
+Machine Learning,Imitation Learning,12,3738,0.32
+Machine Learning,LLM-as-Judge,12,3738,0.32
+Machine Learning,Recommender Systems,12,3738,0.32
+Machine Learning,SAP,12,3738,0.32
+Machine Learning,gRPC,12,3738,0.32
+Machine Learning,Azure AI Search,11,3738,0.29
+Machine Learning,FAISS,11,3738,0.29
+Machine Learning,GANs,11,3738,0.29
+Machine Learning,HTML,11,3738,0.29
+Machine Learning,JSON,11,3738,0.29
+Machine Learning,Jupyter,11,3738,0.29
+Machine Learning,Oracle,11,3738,0.29
+Machine Learning,Prefect / Dagster,11,3738,0.29
+Machine Learning,Remote Sensing,11,3738,0.29
+Machine Learning,Serverless,11,3738,0.29
+Machine Learning,Compliance Frameworks,10,3738,0.27
+Machine Learning,Cost Optimization,10,3738,0.27
+Machine Learning,DevSecOps,10,3738,0.27
+Machine Learning,GPU Infrastructure,10,3738,0.27
+Machine Learning,GraphQL,10,3738,0.27
+Machine Learning,Kotlin,10,3738,0.27
+Machine Learning,Medical Imaging,10,3738,0.27
+Machine Learning,Microsoft Excel,10,3738,0.27
+Machine Learning,Palantir Foundry,10,3738,0.27
+Machine Learning,Pydantic,10,3738,0.27
+Machine Learning,RBAC,10,3738,0.27
+Machine Learning,Reranking,10,3738,0.27
+Machine Learning,Salesforce,10,3738,0.27
+Machine Learning,AWS Glue,9,3738,0.24
+Machine Learning,Amazon ECS,9,3738,0.24
+Machine Learning,Azure Databricks,9,3738,0.24
+Machine Learning,BERT,9,3738,0.24
+Machine Learning,DeepEval,9,3738,0.24
+Machine Learning,Diffusion Models,9,3738,0.24
+Machine Learning,Dimensionality Reduction,9,3738,0.24
+Machine Learning,Econometrics,9,3738,0.24
+Machine Learning,Graph Machine Learning,9,3738,0.24
+Machine Learning,Parquet / Arrow,9,3738,0.24
+Machine Learning,ROS,9,3738,0.24
+Machine Learning,Random Forest,9,3738,0.24
+Machine Learning,Redis,9,3738,0.24
+Machine Learning,Spring Boot,9,3738,0.24
+Machine Learning,Streamlit,9,3738,0.24
+Machine Learning,Support Vector Machine,9,3738,0.24
+Machine Learning,Transfer Learning,9,3738,0.24
+Machine Learning,pgvector,9,3738,0.24
+Machine Learning,Azure Data Factory,8,3738,0.21
+Machine Learning,Data Mesh,8,3738,0.21
+Machine Learning,Dremio,8,3738,0.21
+Machine Learning,DynamoDB,8,3738,0.21
+Machine Learning,Helm,8,3738,0.21
+Machine Learning,Message Queues,8,3738,0.21
+Machine Learning,Node.js,8,3738,0.21
+Machine Learning,OpenTelemetry,8,3738,0.21
+Machine Learning,Redshift,8,3738,0.21
+Machine Learning,SAS,8,3738,0.21
+Machine Learning,Speech Recognition,8,3738,0.21
+Machine Learning,llama.cpp,8,3738,0.21
+Machine Learning,API Gateway,7,3738,0.19
+Machine Learning,Adversarial Robustness,7,3738,0.19
+Machine Learning,Cassandra,7,3738,0.19
+Machine Learning,DVC,7,3738,0.19
+Machine Learning,Data Lineage,7,3738,0.19
+Machine Learning,Hive,7,3738,0.19
+Machine Learning,Llama,7,3738,0.19
+Machine Learning,MCP Servers,7,3738,0.19
+Machine Learning,Microsoft Entra ID,7,3738,0.19
+Machine Learning,Mistral,7,3738,0.19
+Machine Learning,OAuth / OIDC,7,3738,0.19
+Machine Learning,OCR,7,3738,0.19
+Machine Learning,Tokenization,7,3738,0.19
+Machine Learning,YOLO,7,3738,0.19
+Machine Learning,AI Safety,6,3738,0.16
+Machine Learning,AWS Certification,6,3738,0.16
+Machine Learning,Argo,6,3738,0.16
+Machine Learning,Azure Logic Apps,6,3738,0.16
+Machine Learning,Cloud Run,6,3738,0.16
+Machine Learning,Control Systems,6,3738,0.16
+Machine Learning,Dask,6,3738,0.16
+Machine Learning,Image Segmentation,6,3738,0.16
+Machine Learning,Milvus,6,3738,0.16
+Machine Learning,Neo4j,6,3738,0.16
+Machine Learning,Semantic Kernel,6,3738,0.16
+Machine Learning,ServiceNow,6,3738,0.16
+Machine Learning,Feature Store,5,3738,0.13
+Machine Learning,Foundation Models,5,3738,0.13
+Machine Learning,Gurobi,5,3738,0.13
+Machine Learning,Image Classification,5,3738,0.13
+Machine Learning,Microsoft Fabric,5,3738,0.13
+Machine Learning,Optical Flow,5,3738,0.13
+Machine Learning,Pydantic AI,5,3738,0.13
+Machine Learning,Ruby,5,3738,0.13
+Machine Learning,Snowflake Cortex,5,3738,0.13
+Machine Learning,Structured Output,5,3738,0.13
+Machine Learning,AI Observability,4,3738,0.11
+Machine Learning,Agent Evaluation,4,3738,0.11
+Machine Learning,Agent2Agent Protocol,4,3738,0.11
+Machine Learning,CSS,4,3738,0.11
+Machine Learning,Datadog,4,3738,0.11
+Machine Learning,ELK Stack,4,3738,0.11
+Machine Learning,Fairness & Bias,4,3738,0.11
+Machine Learning,Figma,4,3738,0.11
+Machine Learning,GCP Certification,4,3738,0.11
+Machine Learning,High Performance Computing,4,3738,0.11
+Machine Learning,Microsoft Copilot Studio,4,3738,0.11
+Machine Learning,Named Entity Recognition,4,3738,0.11
+Machine Learning,Optimization,4,3738,0.11
+Machine Learning,Pose Estimation,4,3738,0.11
+Machine Learning,Qdrant,4,3738,0.11
+Machine Learning,SageMaker Pipelines,4,3738,0.11
+Machine Learning,Site Reliability Engineering,4,3738,0.11
+Machine Learning,Vue,4,3738,0.11
+Machine Learning,Windsurf,4,3738,0.11
+Machine Learning,AI-Assisted Development,3,3738,0.08
+Machine Learning,Albumentations,3,3738,0.08
+Machine Learning,Amazon EMR,3,3738,0.08
+Machine Learning,Annotation & Data Labeling,3,3738,0.08
+Machine Learning,Arize,3,3738,0.08
+Machine Learning,Azure AI Services,3,3738,0.08
+Machine Learning,Azure Key Vault,3,3738,0.08
+Machine Learning,Azure Monitor,3,3738,0.08
+Machine Learning,Azure Synapse,3,3738,0.08
+Machine Learning,Benchmark Design,3,3738,0.08
+Machine Learning,CatBoost,3,3738,0.08
+Machine Learning,CosmosDB,3,3738,0.08
+Machine Learning,Django,3,3738,0.08
+Machine Learning,Gensim,3,3738,0.08
+Machine Learning,Google Dataflow,3,3738,0.08
+Machine Learning,Haskell,3,3738,0.08
+Machine Learning,Haystack,3,3738,0.08
+Machine Learning,Hybrid Search,3,3738,0.08
+Machine Learning,LiteLLM,3,3738,0.08
+Machine Learning,Monte Carlo Methods,3,3738,0.08
+Machine Learning,Ollama,3,3738,0.08
+Machine Learning,Playwright,3,3738,0.08
+Machine Learning,Pub/Sub,3,3738,0.08
+Machine Learning,RNN / LSTM,3,3738,0.08
+Machine Learning,SLOs and SLAs,3,3738,0.08
+Machine Learning,Scaling Laws,3,3738,0.08
+Machine Learning,Sentiment Analysis,3,3738,0.08
+Machine Learning,Simulation,3,3738,0.08
+Machine Learning,Spark SQL,3,3738,0.08
+Machine Learning,Survival Analysis,3,3738,0.08
+Machine Learning,Text Generation,3,3738,0.08
+Machine Learning,Text-to-Speech,3,3738,0.08
+Machine Learning,Vision-Language-Action Models,3,3738,0.08
+Machine Learning,Zapier,3,3738,0.08
+Machine Learning,Apache NiFi,2,3738,0.05
+Machine Learning,Architecture Decision Records,2,3738,0.05
+Machine Learning,Azure Bicep,2,3738,0.05
+Machine Learning,Braintrust,2,3738,0.05
+Machine Learning,CNN,2,3738,0.05
+Machine Learning,CRM Systems,2,3738,0.05
+Machine Learning,Chain-of-Thought Reasoning,2,3738,0.05
+Machine Learning,ChromaDB,2,3738,0.05
+Machine Learning,ClearML,2,3738,0.05
+Machine Learning,ClickHouse,2,3738,0.05
+Machine Learning,FinOps,2,3738,0.05
+Machine Learning,HBase,2,3738,0.05
+Machine Learning,InfluxDB,2,3738,0.05
+Machine Learning,LLM Observability,2,3738,0.05
+Machine Learning,Looker,2,3738,0.05
+Machine Learning,Manipulation,2,3738,0.05
+Machine Learning,Manufacturing Execution Systems,2,3738,0.05
+Machine Learning,Metaflow,2,3738,0.05
+Machine Learning,Motion Planning,2,3738,0.05
+Machine Learning,Multi-Armed Bandits,2,3738,0.05
+Machine Learning,NCCL,2,3738,0.05
+Machine Learning,Next.js,2,3738,0.05
+Machine Learning,Offline RL,2,3738,0.05
+Machine Learning,OpenAI Agents SDK,2,3738,0.05
+Machine Learning,PII Handling,2,3738,0.05
+Machine Learning,Perl,2,3738,0.05
+Machine Learning,Qwen,2,3738,0.05
+Machine Learning,Replit Agent,2,3738,0.05
+Machine Learning,SQL Server,2,3738,0.05
+Machine Learning,SSIS,2,3738,0.05
+Machine Learning,Snowpark,2,3738,0.05
+Machine Learning,Topic Modeling,2,3738,0.05
+Machine Learning,Verilog,2,3738,0.05
+Machine Learning,Voice Agents,2,3738,0.05
+Machine Learning,Wav2Vec,2,3738,0.05
+Machine Learning,XML,2,3738,0.05
+Machine Learning,Amazon EventBridge,1,3738,0.03
+Machine Learning,Bias Auditing,1,3738,0.03
+Machine Learning,Claude Agent SDK,1,3738,0.03
+Machine Learning,Cohere,1,3738,0.03
+Machine Learning,D3.js,1,3738,0.03
+Machine Learning,DSPy,1,3738,0.03
+Machine Learning,Databricks Certification,1,3738,0.03
+Machine Learning,Databricks Workflows,1,3738,0.03
+Machine Learning,DuckDB,1,3738,0.03
+Machine Learning,EHR Systems,1,3738,0.03
+Machine Learning,Event-Driven Architecture,1,3738,0.03
+Machine Learning,FHIR,1,3738,0.03
+Machine Learning,Firebase,1,3738,0.03
+Machine Learning,Google BigQuery ML,1,3738,0.03
+Machine Learning,Graph Theory,1,3738,0.03
+Machine Learning,Gymnasium,1,3738,0.03
+Machine Learning,Image Generation,1,3738,0.03
+Machine Learning,Information Theory,1,3738,0.03
+Machine Learning,Julia,1,3738,0.03
+Machine Learning,LanceDB,1,3738,0.03
+Machine Learning,Machine Translation,1,3738,0.03
+Machine Learning,Microsoft 365,1,3738,0.03
+Machine Learning,Microsoft Purview,1,3738,0.03
+Machine Learning,Multilingual NLP,1,3738,0.03
+Machine Learning,PMP,1,3738,0.03
+Machine Learning,PyTorch Lightning,1,3738,0.03
+Machine Learning,Qlik,1,3738,0.03
+Machine Learning,Question Answering,1,3738,0.03
+Machine Learning,Red Teaming,1,3738,0.03
+Machine Learning,Replicate,1,3738,0.03
+Machine Learning,SQL CTEs & Window Functions,1,3738,0.03
+Machine Learning,Security Certification,1,3738,0.03
+Machine Learning,Shadow Deployment,1,3738,0.03
+Machine Learning,Speaker Diarization,1,3738,0.03
+Machine Learning,Speech Enhancement,1,3738,0.03
+Machine Learning,Splunk,1,3738,0.03
+Machine Learning,Summarization,1,3738,0.03
+Machine Learning,Swift,1,3738,0.03
+Machine Learning,VBA,1,3738,0.03
+Machine Learning,Vertex AI Search,1,3738,0.03
+Machine Learning,Vertica,1,3738,0.03
+Machine Learning,Vespa,1,3738,0.03
+Machine Learning,Video Understanding,1,3738,0.03
+Machine Learning,Vue.js,1,3738,0.03
+Machine Learning,Whisper,1,3738,0.03
+NLP,Python,36,152,23.68
+NLP,Large Language Models,22,152,14.47
+NLP,NLP,20,152,13.16
+NLP,PyTorch,18,152,11.84
+NLP,SQL,14,152,9.21
+NLP,Prompt Engineering,11,152,7.24
+NLP,Speech Recognition,10,152,6.58
+NLP,AI Agents,9,152,5.92
+NLP,AWS,8,152,5.26
+NLP,Embeddings,8,152,5.26
+NLP,Fine-tuning,8,152,5.26
+NLP,Hugging Face,8,152,5.26
+NLP,TensorFlow,8,152,5.26
+NLP,Azure,7,152,4.61
+NLP,Data Quality,7,152,4.61
+NLP,Git,7,152,4.61
+NLP,A/B Testing,6,152,3.95
+NLP,CI/CD,6,152,3.95
+NLP,Claude,6,152,3.95
+NLP,Google Cloud Platform,6,152,3.95
+NLP,Information Extraction,6,152,3.95
+NLP,Model Evaluation,6,152,3.95
+NLP,Model Serving,6,152,3.95
+NLP,Named Entity Recognition,6,152,3.95
+NLP,Voice Agents,6,152,3.95
+NLP,Design Patterns,5,152,3.29
+NLP,Matplotlib,5,152,3.29
+NLP,ONNX,5,152,3.29
+NLP,Pandas,5,152,3.29
+NLP,Statistics,5,152,3.29
+NLP,Tool Use / Function Calling,5,152,3.29
+NLP,Fairness & Bias,4,152,2.63
+NLP,GPU Programming,4,152,2.63
+NLP,JavaScript,4,152,2.63
+NLP,Jupyter,4,152,2.63
+NLP,LoRA / PEFT,4,152,2.63
+NLP,Neural Networks,4,152,2.63
+NLP,NumPy,4,152,2.63
+NLP,RAG,4,152,2.63
+NLP,RAG Architectures,4,152,2.63
+NLP,Text-to-Speech,4,152,2.63
+NLP,scikit-learn,4,152,2.63
+NLP,spaCy,4,152,2.63
+NLP,Audio Processing,3,152,1.97
+NLP,CI/CD Pipelines,3,152,1.97
+NLP,CNN,3,152,1.97
+NLP,Claude Agent SDK,3,152,1.97
+NLP,Computer Vision,3,152,1.97
+NLP,Docker,3,152,1.97
+NLP,JSON,3,152,1.97
+NLP,Java,3,152,1.97
+NLP,Kubernetes,3,152,1.97
+NLP,Microservices,3,152,1.97
+NLP,Node.js,3,152,1.97
+NLP,Numerical Methods,3,152,1.97
+NLP,PostgreSQL,3,152,1.97
+NLP,Privacy & Security,3,152,1.97
+NLP,RNN / LSTM,3,152,1.97
+NLP,Text Generation,3,152,1.97
+NLP,AI Evaluation Practice,2,152,1.32
+NLP,AI Safety,2,152,1.32
+NLP,Distributed Systems,2,152,1.32
+NLP,Feature Engineering,2,152,1.32
+NLP,Figma,2,152,1.32
+NLP,Gemini,2,152,1.32
+NLP,Infrastructure as Code,2,152,1.32
+NLP,Linux,2,152,1.32
+NLP,MLOps,2,152,1.32
+NLP,Model Distillation,2,152,1.32
+NLP,NLTK,2,152,1.32
+NLP,OpenAI API,2,152,1.32
+NLP,OpenAI Agents SDK,2,152,1.32
+NLP,Question Answering,2,152,1.32
+NLP,REST APIs,2,152,1.32
+NLP,React,2,152,1.32
+NLP,Ruby,2,152,1.32
+NLP,SaaS Platforms,2,152,1.32
+NLP,Sentiment Analysis,2,152,1.32
+NLP,Snowflake,2,152,1.32
+NLP,Speaker Diarization,2,152,1.32
+NLP,Speech Enhancement,2,152,1.32
+NLP,Terraform,2,152,1.32
+NLP,Text Classification,2,152,1.32
+NLP,Time Series,2,152,1.32
+NLP,Transformers,2,152,1.32
+NLP,TypeScript,2,152,1.32
+NLP,Vector Databases,2,152,1.32
+NLP,Whisper,2,152,1.32
+NLP,vLLM,2,152,1.32
+NLP,AI Governance,1,152,0.66
+NLP,Amazon EC2,1,152,0.66
+NLP,Amazon S3,1,152,0.66
+NLP,Anthropic API,1,152,0.66
+NLP,Apache Spark,1,152,0.66
+NLP,Azure DevOps,1,152,0.66
+NLP,Bash,1,152,0.66
+NLP,C++,1,152,0.66
+NLP,CUDA,1,152,0.66
+NLP,Clustering,1,152,0.66
+NLP,Context Engineering,1,152,0.66
+NLP,Data Mesh,1,152,0.66
+NLP,Data Modeling,1,152,0.66
+NLP,Data Storytelling,1,152,0.66
+NLP,Databricks,1,152,0.66
+NLP,DevOps,1,152,0.66
+NLP,Elasticsearch,1,152,0.66
+NLP,Experimental Design,1,152,0.66
+NLP,GPT,1,152,0.66
+NLP,GitHub Copilot,1,152,0.66
+NLP,Guardrails,1,152,0.66
+NLP,Hypothesis Testing,1,152,0.66
+NLP,JAX,1,152,0.66
+NLP,Kubernetes Certification,1,152,0.66
+NLP,LLM Inference Optimization,1,152,0.66
+NLP,LLM Orchestration,1,152,0.66
+NLP,LLM-as-Judge,1,152,0.66
+NLP,LangChain,1,152,0.66
+NLP,Model Context Protocol,1,152,0.66
+NLP,MongoDB,1,152,0.66
+NLP,Multi-Agent Systems,1,152,0.66
+NLP,Multimodal Models,1,152,0.66
+NLP,Neo4j,1,152,0.66
+NLP,NoSQL,1,152,0.66
+NLP,Oracle,1,152,0.66
+NLP,Pinecone,1,152,0.66
+NLP,Power BI,1,152,0.66
+NLP,Probability,1,152,0.66
+NLP,Regression,1,152,0.66
+NLP,SDLC,1,152,0.66
+NLP,ServiceNow,1,152,0.66
+NLP,Snowflake Cortex,1,152,0.66
+NLP,Stanza,1,152,0.66
+NLP,Streamlit,1,152,0.66
+NLP,Testing & QA,1,152,0.66
+NLP,Tokenization,1,152,0.66
+NLP,Topic Modeling,1,152,0.66
+NLP,Vue,1,152,0.66
+NLP,WCAG Accessibility,1,152,0.66
+NLP,Weaviate,1,152,0.66
+NLP,dbt,1,152,0.66
+NLP,pgvector,1,152,0.66
+Responsible AI,AI Governance,102,460,22.17
+Responsible AI,AI Ethics,82,460,17.83
+Responsible AI,Data Quality,48,460,10.43
+Responsible AI,Python,38,460,8.26
+Responsible AI,AI Agents,37,460,8.04
+Responsible AI,Large Language Models,37,460,8.04
+Responsible AI,Azure,31,460,6.74
+Responsible AI,Red Teaming,30,460,6.52
+Responsible AI,Compliance Frameworks,24,460,5.22
+Responsible AI,AI Safety,21,460,4.57
+Responsible AI,Privacy & Security,20,460,4.35
+Responsible AI,Guardrails,18,460,3.91
+Responsible AI,Microsoft Copilot Studio,16,460,3.48
+Responsible AI,Statistics,16,460,3.48
+Responsible AI,Adversarial Robustness,14,460,3.04
+Responsible AI,Explainability,14,460,3.04
+Responsible AI,RAG,14,460,3.04
+Responsible AI,AWS,13,460,2.83
+Responsible AI,Data Lineage,13,460,2.83
+Responsible AI,Prompt Engineering,12,460,2.61
+Responsible AI,Google Cloud Platform,10,460,2.17
+Responsible AI,OpenAI API,10,460,2.17
+Responsible AI,SQL,10,460,2.17
+Responsible AI,Databricks,8,460,1.74
+Responsible AI,AWS IAM,7,460,1.52
+Responsible AI,Computer Vision,7,460,1.52
+Responsible AI,Power BI,7,460,1.52
+Responsible AI,Security Certification,7,460,1.52
+Responsible AI,Tool Use / Function Calling,7,460,1.52
+Responsible AI,Azure AI Search,6,460,1.3
+Responsible AI,Azure ML,6,460,1.3
+Responsible AI,Bash,6,460,1.3
+Responsible AI,Model Evaluation,6,460,1.3
+Responsible AI,Model Registry,6,460,1.3
+Responsible AI,NLP,6,460,1.3
+Responsible AI,Snowflake,6,460,1.3
+Responsible AI,Git,5,460,1.09
+Responsible AI,Informatica,5,460,1.09
+Responsible AI,LangGraph,5,460,1.09
+Responsible AI,MLOps,5,460,1.09
+Responsible AI,Microsoft Purview,5,460,1.09
+Responsible AI,Model Context Protocol,5,460,1.09
+Responsible AI,AI Evaluation Practice,4,460,0.87
+Responsible AI,Async Programming,4,460,0.87
+Responsible AI,CI/CD,4,460,0.87
+Responsible AI,CI/CD Pipelines,4,460,0.87
+Responsible AI,Cost Optimization,4,460,0.87
+Responsible AI,Data Modeling,4,460,0.87
+Responsible AI,Design Patterns,4,460,0.87
+Responsible AI,Embeddings,4,460,0.87
+Responsible AI,LLM Inference Optimization,4,460,0.87
+Responsible AI,Microsoft Excel,4,460,0.87
+Responsible AI,Microsoft Fabric,4,460,0.87
+Responsible AI,Multimodal Models,4,460,0.87
+Responsible AI,PyTorch,4,460,0.87
+Responsible AI,Tokenization,4,460,0.87
+Responsible AI,AI Observability,3,460,0.65
+Responsible AI,AWS Bedrock,3,460,0.65
+Responsible AI,Arize,3,460,0.65
+Responsible AI,Azure AI Foundry,3,460,0.65
+Responsible AI,Azure Logic Apps,3,460,0.65
+Responsible AI,Claude,3,460,0.65
+Responsible AI,Data Mesh,3,460,0.65
+Responsible AI,Data Storytelling,3,460,0.65
+Responsible AI,DeepEval,3,460,0.65
+Responsible AI,Docker,3,460,0.65
+Responsible AI,Fairness & Bias,3,460,0.65
+Responsible AI,Infrastructure as Code,3,460,0.65
+Responsible AI,Java,3,460,0.65
+Responsible AI,Kubernetes,3,460,0.65
+Responsible AI,LangSmith,3,460,0.65
+Responsible AI,Linux,3,460,0.65
+Responsible AI,R,3,460,0.65
+Responsible AI,SaaS Platforms,3,460,0.65
+Responsible AI,Tableau,3,460,0.65
+Responsible AI,Wav2Vec,3,460,0.65
+Responsible AI,scikit-learn,3,460,0.65
+Responsible AI,Apache Spark,2,460,0.43
+Responsible AI,Azure AI Services,2,460,0.43
+Responsible AI,Azure DevOps,2,460,0.43
+Responsible AI,Code Review,2,460,0.43
+Responsible AI,Distributed Systems,2,460,0.43
+Responsible AI,ETL / ELT,2,460,0.43
+Responsible AI,Experimental Design,2,460,0.43
+Responsible AI,Fine-tuning,2,460,0.43
+Responsible AI,Foundation Models,2,460,0.43
+Responsible AI,JavaScript,2,460,0.43
+Responsible AI,Llama,2,460,0.43
+Responsible AI,Microsoft 365,2,460,0.43
+Responsible AI,Microsoft Entra ID,2,460,0.43
+Responsible AI,Model Monitoring,2,460,0.43
+Responsible AI,Model Serving,2,460,0.43
+Responsible AI,Multi-Agent Systems,2,460,0.43
+Responsible AI,NumPy,2,460,0.43
+Responsible AI,PII Handling,2,460,0.43
+Responsible AI,Pandas,2,460,0.43
+Responsible AI,PostgreSQL,2,460,0.43
+Responsible AI,Redshift,2,460,0.43
+Responsible AI,SDLC,2,460,0.43
+Responsible AI,ServiceNow,2,460,0.43
+Responsible AI,TensorFlow,2,460,0.43
+Responsible AI,dbt,2,460,0.43
+Responsible AI,AI Alignment,1,460,0.22
+Responsible AI,AI-Assisted Development,1,460,0.22
+Responsible AI,AWS Lambda,1,460,0.22
+Responsible AI,Amazon SageMaker,1,460,0.22
+Responsible AI,Annotation & Data Labeling,1,460,0.22
+Responsible AI,Anthropic API,1,460,0.22
+Responsible AI,AutoGen,1,460,0.22
+Responsible AI,Azure Certification,1,460,0.22
+Responsible AI,BigQuery,1,460,0.22
+Responsible AI,C,1,460,0.22
+Responsible AI,C#,1,460,0.22
+Responsible AI,C++,1,460,0.22
+Responsible AI,CRM Systems,1,460,0.22
+Responsible AI,Causal Inference,1,460,0.22
+Responsible AI,Claude Code,1,460,0.22
+Responsible AI,Clustering,1,460,0.22
+Responsible AI,DevOps,1,460,0.22
+Responsible AI,FastAPI,1,460,0.22
+Responsible AI,Flask,1,460,0.22
+Responsible AI,GPT,1,460,0.22
+Responsible AI,Gemini,1,460,0.22
+Responsible AI,Go,1,460,0.22
+Responsible AI,Gradient Boosting,1,460,0.22
+Responsible AI,HTML,1,460,0.22
+Responsible AI,High Performance Computing,1,460,0.22
+Responsible AI,Hugging Face,1,460,0.22
+Responsible AI,Hypothesis Testing,1,460,0.22
+Responsible AI,LangChain,1,460,0.22
+Responsible AI,MCP Servers,1,460,0.22
+Responsible AI,MLflow,1,460,0.22
+Responsible AI,Matplotlib,1,460,0.22
+Responsible AI,Mechanistic Interpretability,1,460,0.22
+Responsible AI,Model Distillation,1,460,0.22
+Responsible AI,MongoDB,1,460,0.22
+Responsible AI,MySQL,1,460,0.22
+Responsible AI,NoSQL,1,460,0.22
+Responsible AI,Node.js,1,460,0.22
+Responsible AI,OCR,1,460,0.22
+Responsible AI,OpenAI Codex,1,460,0.22
+Responsible AI,OpenTelemetry,1,460,0.22
+Responsible AI,Oracle,1,460,0.22
+Responsible AI,PMP,1,460,0.22
+Responsible AI,Plotly,1,460,0.22
+Responsible AI,Probability,1,460,0.22
+Responsible AI,Quantization,1,460,0.22
+Responsible AI,RLHF,1,460,0.22
+Responsible AI,Ruby,1,460,0.22
+Responsible AI,Rust,1,460,0.22
+Responsible AI,SAP,1,460,0.22
+Responsible AI,SLOs and SLAs,1,460,0.22
+Responsible AI,SPSS,1,460,0.22
+Responsible AI,Scala,1,460,0.22
+Responsible AI,Semantic Kernel,1,460,0.22
+Responsible AI,Sentry,1,460,0.22
+Responsible AI,Site Reliability Engineering,1,460,0.22
+Responsible AI,Splunk,1,460,0.22
+Responsible AI,Terraform,1,460,0.22
+Responsible AI,Testing & QA,1,460,0.22
+Responsible AI,Time Series,1,460,0.22
+Responsible AI,Transfer Learning,1,460,0.22
+Responsible AI,TypeScript,1,460,0.22
+Responsible AI,Vertex AI,1,460,0.22
+Robotics AI,C++,175,752,23.27
+Robotics AI,Python,169,752,22.47
+Robotics AI,Autonomous Driving,94,752,12.5
+Robotics AI,ROS,92,752,12.23
+Robotics AI,Linux,71,752,9.44
+Robotics AI,Motion Planning,54,752,7.18
+Robotics AI,Sensor Fusion,48,752,6.38
+Robotics AI,Computer Vision,40,752,5.32
+Robotics AI,Control Systems,36,752,4.79
+Robotics AI,Git,32,752,4.26
+Robotics AI,PyTorch,24,752,3.19
+Robotics AI,C,22,752,2.93
+Robotics AI,Simulation,22,752,2.93
+Robotics AI,3D Vision,21,752,2.79
+Robotics AI,Docker,19,752,2.53
+Robotics AI,Rust,19,752,2.53
+Robotics AI,CI/CD,15,752,1.99
+Robotics AI,Reinforcement Learning,14,752,1.86
+Robotics AI,CUDA,13,752,1.73
+Robotics AI,Manufacturing Execution Systems,13,752,1.73
+Robotics AI,TensorFlow,13,752,1.73
+Robotics AI,Distributed Systems,12,752,1.6
+Robotics AI,MATLAB,11,752,1.46
+Robotics AI,Manipulation,11,752,1.46
+Robotics AI,Bash,9,752,1.2
+Robotics AI,Linear Algebra,9,752,1.2
+Robotics AI,Microsoft Excel,9,752,1.2
+Robotics AI,Imitation Learning,8,752,1.06
+Robotics AI,CI/CD Pipelines,7,752,0.93
+Robotics AI,IoT,7,752,0.93
+Robotics AI,Large Language Models,7,752,0.93
+Robotics AI,A/B Testing,6,752,0.8
+Robotics AI,AWS,6,752,0.8
+Robotics AI,Agent Memory,6,752,0.8
+Robotics AI,Async Programming,6,752,0.8
+Robotics AI,C#,6,752,0.8
+Robotics AI,Design Patterns,6,752,0.8
+Robotics AI,Go,6,752,0.8
+Robotics AI,Testing & QA,6,752,0.8
+Robotics AI,Azure,5,752,0.66
+Robotics AI,Google Cloud Platform,5,752,0.66
+Robotics AI,JAX,5,752,0.66
+Robotics AI,Java,5,752,0.66
+Robotics AI,JavaScript,5,752,0.66
+Robotics AI,Kubernetes,5,752,0.66
+Robotics AI,OpenCV,5,752,0.66
+Robotics AI,Time Series,5,752,0.66
+Robotics AI,AI Agents,4,752,0.53
+Robotics AI,Code Review,4,752,0.53
+Robotics AI,Experimental Design,4,752,0.53
+Robotics AI,Multimodal Models,4,752,0.53
+Robotics AI,SQL,4,752,0.53
+Robotics AI,Transformers,4,752,0.53
+Robotics AI,Vision-Language-Action Models,4,752,0.53
+Robotics AI,gRPC,4,752,0.53
+Robotics AI,Apache Spark,3,752,0.4
+Robotics AI,Distributed Training,3,752,0.4
+Robotics AI,ETL / ELT,3,752,0.4
+Robotics AI,GPU Programming,3,752,0.4
+Robotics AI,Infrastructure as Code,3,752,0.4
+Robotics AI,Object Detection,3,752,0.4
+Robotics AI,Statistics,3,752,0.4
+Robotics AI,Airflow,2,752,0.27
+Robotics AI,CNN,2,752,0.27
+Robotics AI,Data Quality,2,752,0.27
+Robotics AI,Fine-tuning,2,752,0.27
+Robotics AI,Graph Theory,2,752,0.27
+Robotics AI,Guardrails,2,752,0.27
+Robotics AI,Keras,2,752,0.27
+Robotics AI,Model Distillation,2,752,0.27
+Robotics AI,MongoDB,2,752,0.27
+Robotics AI,Neural Networks,2,752,0.27
+Robotics AI,Numerical Methods,2,752,0.27
+Robotics AI,Offline RL,2,752,0.27
+Robotics AI,Probability,2,752,0.27
+Robotics AI,Ray,2,752,0.27
+Robotics AI,React,2,752,0.27
+Robotics AI,SAP,2,752,0.27
+Robotics AI,SDLC,2,752,0.27
+Robotics AI,Spring Boot,2,752,0.27
+Robotics AI,vLLM,2,752,0.27
+Robotics AI,AI Ethics,1,752,0.13
+Robotics AI,AI Safety,1,752,0.13
+Robotics AI,Amazon S3,1,752,0.13
+Robotics AI,Annotation & Data Labeling,1,752,0.13
+Robotics AI,Anomaly Detection,1,752,0.13
+Robotics AI,Batch Inference,1,752,0.13
+Robotics AI,Claude,1,752,0.13
+Robotics AI,Cursor,1,752,0.13
+Robotics AI,Dask,1,752,0.13
+Robotics AI,Data Mesh,1,752,0.13
+Robotics AI,Data Modeling,1,752,0.13
+Robotics AI,Data Storytelling,1,752,0.13
+Robotics AI,Databricks,1,752,0.13
+Robotics AI,Databricks Workflows,1,752,0.13
+Robotics AI,DevOps,1,752,0.13
+Robotics AI,Embeddings,1,752,0.13
+Robotics AI,HTML,1,752,0.13
+Robotics AI,Hive,1,752,0.13
+Robotics AI,Hyperparameter Tuning,1,752,0.13
+Robotics AI,Image Classification,1,752,0.13
+Robotics AI,LoRA / PEFT,1,752,0.13
+Robotics AI,MLOps,1,752,0.13
+Robotics AI,Microservices,1,752,0.13
+Robotics AI,Microsoft 365,1,752,0.13
+Robotics AI,Model Evaluation,1,752,0.13
+Robotics AI,Model Serving,1,752,0.13
+Robotics AI,NLP,1,752,0.13
+Robotics AI,NoSQL,1,752,0.13
+Robotics AI,Node.js,1,752,0.13
+Robotics AI,ONNX,1,752,0.13
+Robotics AI,OpenAI Codex,1,752,0.13
+Robotics AI,Optical Flow,1,752,0.13
+Robotics AI,Parquet / Arrow,1,752,0.13
+Robotics AI,Pose Estimation,1,752,0.13
+Robotics AI,PostgreSQL,1,752,0.13
+Robotics AI,Prefect / Dagster,1,752,0.13
+Robotics AI,Privacy & Security,1,752,0.13
+Robotics AI,Pub/Sub,1,752,0.13
+Robotics AI,Quantization,1,752,0.13
+Robotics AI,R,1,752,0.13
+Robotics AI,Redis,1,752,0.13
+Robotics AI,SQL Server,1,752,0.13
+Robotics AI,SSIS,1,752,0.13
+Robotics AI,Semantic Search,1,752,0.13
+Robotics AI,Synthetic Data,1,752,0.13
+Robotics AI,Terraform,1,752,0.13
+Robotics AI,Triton,1,752,0.13
+Robotics AI,TypeScript,1,752,0.13
+Robotics AI,Wav2Vec,1,752,0.13
+Speech and Audio AI,Python,24,89,26.97
+Speech and Audio AI,Speech Recognition,9,89,10.11
+Speech and Audio AI,Google Cloud Platform,8,89,8.99
+Speech and Audio AI,Java,8,89,8.99
+Speech and Audio AI,AI Agents,7,89,7.87
+Speech and Audio AI,Audio Processing,7,89,7.87
+Speech and Audio AI,SQL,7,89,7.87
+Speech and Audio AI,Large Language Models,6,89,6.74
+Speech and Audio AI,Text-to-Speech,6,89,6.74
+Speech and Audio AI,Voice Agents,6,89,6.74
+Speech and Audio AI,Azure,5,89,5.62
+Speech and Audio AI,C++,5,89,5.62
+Speech and Audio AI,PyTorch,5,89,5.62
+Speech and Audio AI,TensorFlow,5,89,5.62
+Speech and Audio AI,AWS,4,89,4.49
+Speech and Audio AI,Distributed Systems,4,89,4.49
+Speech and Audio AI,Multimodal Models,4,89,4.49
+Speech and Audio AI,Speech Enhancement,4,89,4.49
+Speech and Audio AI,TypeScript,4,89,4.49
+Speech and Audio AI,Async Programming,3,89,3.37
+Speech and Audio AI,Docker,3,89,3.37
+Speech and Audio AI,PostgreSQL,3,89,3.37
+Speech and Audio AI,RAG,3,89,3.37
+Speech and Audio AI,Redis,3,89,3.37
+Speech and Audio AI,Tool Use / Function Calling,3,89,3.37
+Speech and Audio AI,CI/CD,2,89,2.25
+Speech and Audio AI,Cost Optimization,2,89,2.25
+Speech and Audio AI,FastAPI,2,89,2.25
+Speech and Audio AI,IoT,2,89,2.25
+Speech and Audio AI,JavaScript,2,89,2.25
+Speech and Audio AI,Kotlin,2,89,2.25
+Speech and Audio AI,Kubernetes,2,89,2.25
+Speech and Audio AI,Manufacturing Execution Systems,2,89,2.25
+Speech and Audio AI,Node.js,2,89,2.25
+Speech and Audio AI,OAuth / OIDC,2,89,2.25
+Speech and Audio AI,OpenTelemetry,2,89,2.25
+Speech and Audio AI,Prompt Engineering,2,89,2.25
+Speech and Audio AI,REST APIs,2,89,2.25
+Speech and Audio AI,React,2,89,2.25
+Speech and Audio AI,Swift,2,89,2.25
+Speech and Audio AI,Batch Inference,1,89,1.12
+Speech and Audio AI,Benchmark Design,1,89,1.12
+Speech and Audio AI,C#,1,89,1.12
+Speech and Audio AI,Claude Code,1,89,1.12
+Speech and Audio AI,Cursor,1,89,1.12
+Speech and Audio AI,Design Patterns,1,89,1.12
+Speech and Audio AI,Dimensionality Reduction,1,89,1.12
+Speech and Audio AI,Fine-tuning,1,89,1.12
+Speech and Audio AI,Git,1,89,1.12
+Speech and Audio AI,GitHub Copilot,1,89,1.12
+Speech and Audio AI,Hugging Face,1,89,1.12
+Speech and Audio AI,JAX,1,89,1.12
+Speech and Audio AI,Kafka,1,89,1.12
+Speech and Audio AI,Keras,1,89,1.12
+Speech and Audio AI,MATLAB,1,89,1.12
+Speech and Audio AI,Model Distillation,1,89,1.12
+Speech and Audio AI,Model Evaluation,1,89,1.12
+Speech and Audio AI,Model Serving,1,89,1.12
+Speech and Audio AI,MongoDB,1,89,1.12
+Speech and Audio AI,Multi-Agent Systems,1,89,1.12
+Speech and Audio AI,NLP,1,89,1.12
+Speech and Audio AI,Neural Networks,1,89,1.12
+Speech and Audio AI,ONNX,1,89,1.12
+Speech and Audio AI,Object Detection,1,89,1.12
+Speech and Audio AI,OpenAI Codex,1,89,1.12
+Speech and Audio AI,Privacy & Security,1,89,1.12
+Speech and Audio AI,Pub/Sub,1,89,1.12
+Speech and Audio AI,Quantization,1,89,1.12
+Speech and Audio AI,ROS,1,89,1.12
+Speech and Audio AI,Regression,1,89,1.12
+Speech and Audio AI,SQLite,1,89,1.12
+Speech and Audio AI,SaaS Platforms,1,89,1.12
+Speech and Audio AI,Speaker Diarization,1,89,1.12
+Speech and Audio AI,Statistics,1,89,1.12
+Speech and Audio AI,Support Vector Machine,1,89,1.12
+Speech and Audio AI,Synthetic Data,1,89,1.12
+Speech and Audio AI,Tokenization,1,89,1.12
+Speech and Audio AI,Wav2Vec,1,89,1.12
+Speech and Audio AI,Whisper,1,89,1.12
+Speech and Audio AI,Zapier,1,89,1.12

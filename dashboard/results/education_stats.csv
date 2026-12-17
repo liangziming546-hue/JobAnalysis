@@ -1,0 +1,95 @@
+﻿job_category,education_minimum,jobs,group_jobs,rate_pct
+AI Evaluation,Unknown,115,170,67.65
+AI Evaluation,bachelor,34,170,20.0
+AI Evaluation,master,15,170,8.82
+AI Evaluation,phd,5,170,2.94
+AI Evaluation,highschool,1,170,0.59
+AI Product,Unknown,1323,2046,64.66
+AI Product,bachelor,535,2046,26.15
+AI Product,master,145,2046,7.09
+AI Product,highschool,26,2046,1.27
+AI Product,associate,10,2046,0.49
+AI Product,phd,7,2046,0.34
+AI Research,Unknown,1418,3091,45.88
+AI Research,bachelor,584,3091,18.89
+AI Research,master,547,3091,17.7
+AI Research,phd,527,3091,17.05
+AI Research,highschool,15,3091,0.49
+Agentic AI,Unknown,1271,2180,58.3
+Agentic AI,bachelor,652,2180,29.91
+Agentic AI,master,189,2180,8.67
+Agentic AI,phd,39,2180,1.79
+Agentic AI,highschool,18,2180,0.83
+Agentic AI,associate,11,2180,0.5
+Artificial Intelligence,Unknown,2957,5359,55.18
+Artificial Intelligence,bachelor,1773,5359,33.08
+Artificial Intelligence,master,458,5359,8.55
+Artificial Intelligence,phd,96,5359,1.79
+Artificial Intelligence,highschool,51,5359,0.95
+Artificial Intelligence,associate,24,5359,0.45
+Computer Vision,Unknown,205,578,35.47
+Computer Vision,bachelor,172,578,29.76
+Computer Vision,master,171,578,29.58
+Computer Vision,phd,26,578,4.5
+Computer Vision,highschool,4,578,0.69
+Data Engineering (AI/ML),Unknown,3721,6658,55.89
+Data Engineering (AI/ML),bachelor,2322,6658,34.88
+Data Engineering (AI/ML),master,531,6658,7.98
+Data Engineering (AI/ML),highschool,71,6658,1.07
+Data Engineering (AI/ML),associate,11,6658,0.17
+Data Engineering (AI/ML),phd,2,6658,0.03
+Data Science,Unknown,1820,4884,37.26
+Data Science,bachelor,1799,4884,36.83
+Data Science,master,933,4884,19.1
+Data Science,highschool,137,4884,2.81
+Data Science,phd,127,4884,2.6
+Data Science,associate,68,4884,1.39
+Deep Learning,master,52,136,38.24
+Deep Learning,bachelor,44,136,32.35
+Deep Learning,Unknown,32,136,23.53
+Deep Learning,phd,7,136,5.15
+Deep Learning,highschool,1,136,0.74
+Generative AI,Unknown,436,824,52.91
+Generative AI,bachelor,258,824,31.31
+Generative AI,master,105,824,12.74
+Generative AI,highschool,12,824,1.46
+Generative AI,phd,12,824,1.46
+Generative AI,associate,1,824,0.12
+Large Language Models,Unknown,635,997,63.69
+Large Language Models,bachelor,162,997,16.25
+Large Language Models,master,131,997,13.14
+Large Language Models,phd,65,997,6.52
+Large Language Models,highschool,4,997,0.4
+MLOps,Unknown,957,1670,57.31
+MLOps,bachelor,622,1670,37.25
+MLOps,master,78,1670,4.67
+MLOps,highschool,8,1670,0.48
+MLOps,phd,4,1670,0.24
+MLOps,associate,1,1670,0.06
+Machine Learning,Unknown,1900,3738,50.83
+Machine Learning,bachelor,1047,3738,28.01
+Machine Learning,master,570,3738,15.25
+Machine Learning,phd,190,3738,5.08
+Machine Learning,highschool,28,3738,0.75
+Machine Learning,associate,3,3738,0.08
+NLP,Unknown,89,152,58.55
+NLP,bachelor,29,152,19.08
+NLP,master,23,152,15.13
+NLP,phd,6,152,3.95
+NLP,highschool,5,152,3.29
+Responsible AI,Unknown,259,460,56.3
+Responsible AI,bachelor,147,460,31.96
+Responsible AI,master,35,460,7.61
+Responsible AI,phd,10,460,2.17
+Responsible AI,highschool,5,460,1.09
+Responsible AI,associate,4,460,0.87
+Robotics AI,Unknown,336,752,44.68
+Robotics AI,bachelor,282,752,37.5
+Robotics AI,master,78,752,10.37
+Robotics AI,phd,33,752,4.39
+Robotics AI,highschool,19,752,2.53
+Robotics AI,associate,4,752,0.53
+Speech and Audio AI,Unknown,51,89,57.3
+Speech and Audio AI,bachelor,27,89,30.34
+Speech and Audio AI,master,10,89,11.24
+Speech and Audio AI,phd,1,89,1.12

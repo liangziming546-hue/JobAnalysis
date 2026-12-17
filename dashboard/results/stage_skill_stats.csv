@@ -1,0 +1,782 @@
+﻿career_stage,skill,jobs,group_jobs,rate_pct
+Intern/Entry,Python,618,1844,33.51
+Intern/Entry,SQL,240,1844,13.02
+Intern/Entry,Statistics,215,1844,11.66
+Intern/Entry,PyTorch,207,1844,11.23
+Intern/Entry,Git,133,1844,7.21
+Intern/Entry,TensorFlow,131,1844,7.1
+Intern/Entry,C++,114,1844,6.18
+Intern/Entry,Large Language Models,112,1844,6.07
+Intern/Entry,Computer Vision,87,1844,4.72
+Intern/Entry,AI Agents,83,1844,4.5
+Intern/Entry,AWS,69,1844,3.74
+Intern/Entry,Azure,69,1844,3.74
+Intern/Entry,scikit-learn,62,1844,3.36
+Intern/Entry,NLP,59,1844,3.2
+Intern/Entry,Pandas,57,1844,3.09
+Intern/Entry,Java,55,1844,2.98
+Intern/Entry,Linux,54,1844,2.93
+Intern/Entry,Data Storytelling,53,1844,2.87
+Intern/Entry,R,53,1844,2.87
+Intern/Entry,NumPy,51,1844,2.77
+Intern/Entry,Reinforcement Learning,50,1844,2.71
+Intern/Entry,Prompt Engineering,49,1844,2.66
+Intern/Entry,Google Cloud Platform,47,1844,2.55
+Intern/Entry,Docker,45,1844,2.44
+Intern/Entry,Apache Spark,42,1844,2.28
+Intern/Entry,Data Modeling,41,1844,2.22
+Intern/Entry,Model Evaluation,41,1844,2.22
+Intern/Entry,JAX,40,1844,2.17
+Intern/Entry,Databricks,39,1844,2.11
+Intern/Entry,Multimodal Models,38,1844,2.06
+Intern/Entry,C,36,1844,1.95
+Intern/Entry,ETL / ELT,36,1844,1.95
+Intern/Entry,Power BI,36,1844,1.95
+Intern/Entry,CI/CD,33,1844,1.79
+Intern/Entry,Fine-tuning,33,1844,1.79
+Intern/Entry,Data Quality,32,1844,1.74
+Intern/Entry,Microsoft Excel,32,1844,1.74
+Intern/Entry,Transformers,31,1844,1.68
+Intern/Entry,RAG,30,1844,1.63
+Intern/Entry,Distributed Systems,28,1844,1.52
+Intern/Entry,JavaScript,28,1844,1.52
+Intern/Entry,Tableau,28,1844,1.52
+Intern/Entry,A/B Testing,27,1844,1.46
+Intern/Entry,MLOps,26,1844,1.41
+Intern/Entry,Snowflake,26,1844,1.41
+Intern/Entry,REST APIs,25,1844,1.36
+Intern/Entry,Time Series,24,1844,1.3
+Intern/Entry,TypeScript,24,1844,1.3
+Intern/Entry,Tool Use / Function Calling,22,1844,1.19
+Intern/Entry,AI Ethics,21,1844,1.14
+Intern/Entry,Hugging Face,21,1844,1.14
+Intern/Entry,LangChain,21,1844,1.14
+Intern/Entry,LangGraph,21,1844,1.14
+Intern/Entry,Claude Code,19,1844,1.03
+Intern/Entry,Embeddings,19,1844,1.03
+Intern/Entry,Feature Engineering,19,1844,1.03
+Intern/Entry,Privacy & Security,19,1844,1.03
+Intern/Entry,Airflow,18,1844,0.98
+Intern/Entry,C#,18,1844,0.98
+Intern/Entry,CI/CD Pipelines,18,1844,0.98
+Intern/Entry,Claude,18,1844,0.98
+Intern/Entry,DevOps,18,1844,0.98
+Intern/Entry,Kubernetes,18,1844,0.98
+Intern/Entry,PostgreSQL,18,1844,0.98
+Intern/Entry,Go,17,1844,0.92
+Intern/Entry,Numerical Methods,17,1844,0.92
+Intern/Entry,Hadoop,16,1844,0.87
+Intern/Entry,ROS,16,1844,0.87
+Intern/Entry,React,16,1844,0.87
+Intern/Entry,Linear Algebra,15,1844,0.81
+Intern/Entry,Matplotlib,15,1844,0.81
+Intern/Entry,NoSQL,15,1844,0.81
+Intern/Entry,Node.js,15,1844,0.81
+Intern/Entry,GPU Programming,14,1844,0.76
+Intern/Entry,HTML,14,1844,0.76
+Intern/Entry,Model Context Protocol,14,1844,0.76
+Intern/Entry,Model Serving,14,1844,0.76
+Intern/Entry,GitHub Copilot,13,1844,0.7
+Intern/Entry,Keras,12,1844,0.65
+Intern/Entry,Audio Processing,11,1844,0.6
+Intern/Entry,Autonomous Driving,11,1844,0.6
+Intern/Entry,Cursor,11,1844,0.6
+Intern/Entry,Experimental Design,11,1844,0.6
+Intern/Entry,FastAPI,11,1844,0.6
+Intern/Entry,Hypothesis Testing,11,1844,0.6
+Intern/Entry,Jupyter,11,1844,0.6
+Intern/Entry,Looker,11,1844,0.6
+Intern/Entry,Scala,11,1844,0.6
+Intern/Entry,vLLM,11,1844,0.6
+Intern/Entry,Clustering,10,1844,0.54
+Intern/Entry,Distributed Training,10,1844,0.54
+Intern/Entry,GPT,10,1844,0.54
+Intern/Entry,MATLAB,10,1844,0.54
+Intern/Entry,MySQL,10,1844,0.54
+Intern/Entry,OpenAI API,10,1844,0.54
+Intern/Entry,SQL Server,10,1844,0.54
+Intern/Entry,Spring Boot,10,1844,0.54
+Intern/Entry,Testing & QA,10,1844,0.54
+Intern/Entry,AWS Bedrock,9,1844,0.49
+Intern/Entry,Amazon S3,9,1844,0.49
+Intern/Entry,BigQuery,9,1844,0.49
+Intern/Entry,Econometrics,9,1844,0.49
+Intern/Entry,High Performance Computing,9,1844,0.49
+Intern/Entry,JSON,9,1844,0.49
+Intern/Entry,Kafka,9,1844,0.49
+Intern/Entry,LlamaIndex,9,1844,0.49
+Intern/Entry,MLflow,9,1844,0.49
+Intern/Entry,Microservices,9,1844,0.49
+Intern/Entry,OpenCV,9,1844,0.49
+Intern/Entry,Sensor Fusion,9,1844,0.49
+Intern/Entry,Terraform,9,1844,0.49
+Intern/Entry,AI Governance,8,1844,0.43
+Intern/Entry,Bayesian Methods,8,1844,0.43
+Intern/Entry,CUDA,8,1844,0.43
+Intern/Entry,Code Review,8,1844,0.43
+Intern/Entry,CrewAI,8,1844,0.43
+Intern/Entry,Design Patterns,8,1844,0.43
+Intern/Entry,Gemini,8,1844,0.43
+Intern/Entry,Guardrails,8,1844,0.43
+Intern/Entry,LLM Inference Optimization,8,1844,0.43
+Intern/Entry,Motion Planning,8,1844,0.43
+Intern/Entry,Vision-Language-Action Models,8,1844,0.43
+Intern/Entry,Amazon EMR,7,1844,0.38
+Intern/Entry,Amazon SageMaker,7,1844,0.38
+Intern/Entry,Anthropic API,7,1844,0.38
+Intern/Entry,AutoGen,7,1844,0.38
+Intern/Entry,Exploratory Data Analysis,7,1844,0.38
+Intern/Entry,Neural Networks,7,1844,0.38
+Intern/Entry,OpenAI Codex,7,1844,0.38
+Intern/Entry,Plotly,7,1844,0.38
+Intern/Entry,Redshift,7,1844,0.38
+Intern/Entry,AWS Glue,6,1844,0.33
+Intern/Entry,Amazon EC2,6,1844,0.33
+Intern/Entry,Azure ML,6,1844,0.33
+Intern/Entry,Bash,6,1844,0.33
+Intern/Entry,CSS,6,1844,0.33
+Intern/Entry,Causal Inference,6,1844,0.33
+Intern/Entry,Context Engineering,6,1844,0.33
+Intern/Entry,Rust,6,1844,0.33
+Intern/Entry,SDLC,6,1844,0.33
+Intern/Entry,XGBoost,6,1844,0.33
+Intern/Entry,Anomaly Detection,5,1844,0.27
+Intern/Entry,Azure Data Factory,5,1844,0.27
+Intern/Entry,Data Lineage,5,1844,0.27
+Intern/Entry,DevSecOps,5,1844,0.27
+Intern/Entry,Django,5,1844,0.27
+Intern/Entry,Dremio,5,1844,0.27
+Intern/Entry,Explainability,5,1844,0.27
+Intern/Entry,Gradient Boosting,5,1844,0.27
+Intern/Entry,Hive,5,1844,0.27
+Intern/Entry,Image Classification,5,1844,0.27
+Intern/Entry,Imitation Learning,5,1844,0.27
+Intern/Entry,Llama,5,1844,0.27
+Intern/Entry,Multi-Agent Systems,5,1844,0.27
+Intern/Entry,RLHF,5,1844,0.27
+Intern/Entry,Random Forest,5,1844,0.27
+Intern/Entry,Regression,5,1844,0.27
+Intern/Entry,Remote Sensing,5,1844,0.27
+Intern/Entry,SAS,5,1844,0.27
+Intern/Entry,Semantic Search,5,1844,0.27
+Intern/Entry,Streamlit,5,1844,0.27
+Intern/Entry,dbt,5,1844,0.27
+Intern/Entry,AI Safety,4,1844,0.22
+Intern/Entry,Adversarial Robustness,4,1844,0.22
+Intern/Entry,Azure DevOps,4,1844,0.22
+Intern/Entry,CNN,4,1844,0.22
+Intern/Entry,Control Systems,4,1844,0.22
+Intern/Entry,Data Mesh,4,1844,0.22
+Intern/Entry,Flask,4,1844,0.22
+Intern/Entry,GANs,4,1844,0.22
+Intern/Entry,GRPO,4,1844,0.22
+Intern/Entry,Informatica,4,1844,0.22
+Intern/Entry,Infrastructure as Code,4,1844,0.22
+Intern/Entry,LoRA / PEFT,4,1844,0.22
+Intern/Entry,Microsoft Fabric,4,1844,0.22
+Intern/Entry,Mistral,4,1844,0.22
+Intern/Entry,Model Distillation,4,1844,0.22
+Intern/Entry,Model Registry,4,1844,0.22
+Intern/Entry,MongoDB,4,1844,0.22
+Intern/Entry,NLTK,4,1844,0.22
+Intern/Entry,Next.js,4,1844,0.22
+Intern/Entry,Object Detection,4,1844,0.22
+Intern/Entry,Recommender Systems,4,1844,0.22
+Intern/Entry,SaaS Platforms,4,1844,0.22
+Intern/Entry,Support Vector Machine,4,1844,0.22
+Intern/Entry,Talend,4,1844,0.22
+Intern/Entry,Tokenization,4,1844,0.22
+Intern/Entry,Transfer Learning,4,1844,0.22
+Intern/Entry,Vertex AI,4,1844,0.22
+Intern/Entry,Zapier,4,1844,0.22
+Intern/Entry,pgvector,4,1844,0.22
+Intern/Entry,AWS Certification,3,1844,0.16
+Intern/Entry,AWS Lambda,3,1844,0.16
+Intern/Entry,Argo,3,1844,0.16
+Intern/Entry,Azure Databricks,3,1844,0.16
+Intern/Entry,DAX,3,1844,0.16
+Intern/Entry,DeepSeek,3,1844,0.16
+Intern/Entry,Dimensionality Reduction,3,1844,0.16
+Intern/Entry,Event-Driven Architecture,3,1844,0.16
+Intern/Entry,FAISS,3,1844,0.16
+Intern/Entry,Figma,3,1844,0.16
+Intern/Entry,GraphQL,3,1844,0.16
+Intern/Entry,Information Extraction,3,1844,0.16
+Intern/Entry,Kotlin,3,1844,0.16
+Intern/Entry,LightGBM,3,1844,0.16
+Intern/Entry,MCP Servers,3,1844,0.16
+Intern/Entry,Microsoft 365,3,1844,0.16
+Intern/Entry,Parquet / Arrow,3,1844,0.16
+Intern/Entry,Pinecone,3,1844,0.16
+Intern/Entry,Probability,3,1844,0.16
+Intern/Entry,Qlik,3,1844,0.16
+Intern/Entry,Quantization,3,1844,0.16
+Intern/Entry,Qwen,3,1844,0.16
+Intern/Entry,RNN / LSTM,3,1844,0.16
+Intern/Entry,SQL CTEs & Window Functions,3,1844,0.16
+Intern/Entry,Salesforce,3,1844,0.16
+Intern/Entry,Structured Output,3,1844,0.16
+Intern/Entry,Survival Analysis,3,1844,0.16
+Intern/Entry,Triton,3,1844,0.16
+Intern/Entry,Vector Databases,3,1844,0.16
+Intern/Entry,Video Understanding,3,1844,0.16
+Intern/Entry,XML,3,1844,0.16
+Intern/Entry,YOLO,3,1844,0.16
+Intern/Entry,spaCy,3,1844,0.16
+Intern/Entry,3D Vision,2,1844,0.11
+Intern/Entry,AI-Assisted Development,2,1844,0.11
+Intern/Entry,AWS IAM,2,1844,0.11
+Intern/Entry,Agent2Agent Protocol,2,1844,0.11
+Intern/Entry,Albumentations,2,1844,0.11
+Intern/Entry,Annotation & Data Labeling,2,1844,0.11
+Intern/Entry,Async Programming,2,1844,0.11
+Intern/Entry,Azure AI Foundry,2,1844,0.11
+Intern/Entry,Bias Auditing,2,1844,0.11
+Intern/Entry,Claude Agent SDK,2,1844,0.11
+Intern/Entry,Compliance Frameworks,2,1844,0.11
+Intern/Entry,Fairness & Bias,2,1844,0.11
+Intern/Entry,Flink,2,1844,0.11
+Intern/Entry,Foundation Models,2,1844,0.11
+Intern/Entry,GPU Infrastructure,2,1844,0.11
+Intern/Entry,Google ADK,2,1844,0.11
+Intern/Entry,Graph Machine Learning,2,1844,0.11
+Intern/Entry,Graph Theory,2,1844,0.11
+Intern/Entry,Gurobi,2,1844,0.11
+Intern/Entry,Helm,2,1844,0.11
+Intern/Entry,Hyperparameter Tuning,2,1844,0.11
+Intern/Entry,IoT,2,1844,0.11
+Intern/Entry,LLM Orchestration,2,1844,0.11
+Intern/Entry,Manipulation,2,1844,0.11
+Intern/Entry,Manufacturing Execution Systems,2,1844,0.11
+Intern/Entry,Offline RL,2,1844,0.11
+Intern/Entry,Oracle,2,1844,0.11
+Intern/Entry,PHP,2,1844,0.11
+Intern/Entry,PII Handling,2,1844,0.11
+Intern/Entry,Palantir Foundry,2,1844,0.11
+Intern/Entry,Perl,2,1844,0.11
+Intern/Entry,Playwright,2,1844,0.11
+Intern/Entry,RAG Architectures,2,1844,0.11
+Intern/Entry,SAP,2,1844,0.11
+Intern/Entry,SSIS,2,1844,0.11
+Intern/Entry,Security Certification,2,1844,0.11
+Intern/Entry,Sentiment Analysis,2,1844,0.11
+Intern/Entry,ServiceNow,2,1844,0.11
+Intern/Entry,Simulation,2,1844,0.11
+Intern/Entry,Splunk,2,1844,0.11
+Intern/Entry,Stripe,2,1844,0.11
+Intern/Entry,Synthetic Data,2,1844,0.11
+Intern/Entry,Text Classification,2,1844,0.11
+Intern/Entry,Text Generation,2,1844,0.11
+Intern/Entry,Vue,2,1844,0.11
+Intern/Entry,Weaviate,2,1844,0.11
+Intern/Entry,AI Evaluation Practice,1,1844,0.05
+Intern/Entry,Apache NiFi,1,1844,0.05
+Intern/Entry,Azure AI Search,1,1844,0.05
+Intern/Entry,Azure Bicep,1,1844,0.05
+Intern/Entry,Azure SQL,1,1844,0.05
+Intern/Entry,BERT,1,1844,0.05
+Intern/Entry,Batch Inference,1,1844,0.05
+Intern/Entry,CRM Systems,1,1844,0.05
+Intern/Entry,Cassandra,1,1844,0.05
+Intern/Entry,Chain-of-Thought Reasoning,1,1844,0.05
+Intern/Entry,ChromaDB,1,1844,0.05
+Intern/Entry,Chunking Strategies,1,1844,0.05
+Intern/Entry,ClickHouse,1,1844,0.05
+Intern/Entry,Cloud Run,1,1844,0.05
+Intern/Entry,D3.js,1,1844,0.05
+Intern/Entry,Dask,1,1844,0.05
+Intern/Entry,Datadog,1,1844,0.05
+Intern/Entry,DeepEval,1,1844,0.05
+Intern/Entry,Delta Live Tables,1,1844,0.05
+Intern/Entry,Diffusion Models,1,1844,0.05
+Intern/Entry,ELK Stack,1,1844,0.05
+Intern/Entry,Elasticsearch,1,1844,0.05
+Intern/Entry,FHIR,1,1844,0.05
+Intern/Entry,Fivetran,1,1844,0.05
+Intern/Entry,Fortran,1,1844,0.05
+Intern/Entry,Generative AI,1,1844,0.05
+Intern/Entry,Google Dataflow,1,1844,0.05
+Intern/Entry,Google Dataproc,1,1844,0.05
+Intern/Entry,Grafana,1,1844,0.05
+Intern/Entry,Haystack,1,1844,0.05
+Intern/Entry,Image Generation,1,1844,0.05
+Intern/Entry,Image Segmentation,1,1844,0.05
+Intern/Entry,InfiniBand,1,1844,0.05
+Intern/Entry,Kubeflow,1,1844,0.05
+Intern/Entry,LLM Observability,1,1844,0.05
+Intern/Entry,LangSmith,1,1844,0.05
+Intern/Entry,Medical Imaging,1,1844,0.05
+Intern/Entry,Message Queues,1,1844,0.05
+Intern/Entry,Model Monitoring,1,1844,0.05
+Intern/Entry,Monte Carlo Methods,1,1844,0.05
+Intern/Entry,Multilingual NLP,1,1844,0.05
+Intern/Entry,Music Information Retrieval,1,1844,0.05
+Intern/Entry,NCCL,1,1844,0.05
+Intern/Entry,Named Entity Recognition,1,1844,0.05
+Intern/Entry,Neo4j,1,1844,0.05
+Intern/Entry,OAuth / OIDC,1,1844,0.05
+Intern/Entry,OCR,1,1844,0.05
+Intern/Entry,ONNX,1,1844,0.05
+Intern/Entry,Optical Flow,1,1844,0.05
+Intern/Entry,Optimization,1,1844,0.05
+Intern/Entry,Prefect / Dagster,1,1844,0.05
+Intern/Entry,Pydantic,1,1844,0.05
+Intern/Entry,Ray,1,1844,0.05
+Intern/Entry,Red Teaming,1,1844,0.05
+Intern/Entry,Redis,1,1844,0.05
+Intern/Entry,SLOs and SLAs,1,1844,0.05
+Intern/Entry,SPSS,1,1844,0.05
+Intern/Entry,Semantic Kernel,1,1844,0.05
+Intern/Entry,Serverless,1,1844,0.05
+Intern/Entry,Site Reliability Engineering,1,1844,0.05
+Intern/Entry,Snowflake Cortex,1,1844,0.05
+Intern/Entry,Snowpark,1,1844,0.05
+Intern/Entry,Speaker Diarization,1,1844,0.05
+Intern/Entry,Speech Enhancement,1,1844,0.05
+Intern/Entry,Speech Recognition,1,1844,0.05
+Intern/Entry,Summarization,1,1844,0.05
+Intern/Entry,Text-to-Speech,1,1844,0.05
+Intern/Entry,Topic Modeling,1,1844,0.05
+Intern/Entry,VBA,1,1844,0.05
+Intern/Entry,Verilog,1,1844,0.05
+Intern/Entry,Vertica,1,1844,0.05
+Intern/Entry,Vue.js,1,1844,0.05
+Intern/Entry,Wav2Vec,1,1844,0.05
+Intern/Entry,Whisper,1,1844,0.05
+Intern/Entry,Windsurf,1,1844,0.05
+Other stated level,Python,4694,16684,28.13
+Other stated level,SQL,2406,16684,14.42
+Other stated level,AI Agents,1650,16684,9.89
+Other stated level,Azure,1626,16684,9.75
+Other stated level,Large Language Models,1560,16684,9.35
+Other stated level,AWS,1462,16684,8.76
+Other stated level,Statistics,1394,16684,8.36
+Other stated level,CI/CD,1364,16684,8.18
+Other stated level,Google Cloud Platform,1114,16684,6.68
+Other stated level,PyTorch,1035,16684,6.2
+Other stated level,Apache Spark,1004,16684,6.02
+Other stated level,Git,998,16684,5.98
+Other stated level,Databricks,991,16684,5.94
+Other stated level,Data Modeling,955,16684,5.72
+Other stated level,Kubernetes,940,16684,5.63
+Other stated level,RAG,905,16684,5.42
+Other stated level,Data Quality,874,16684,5.24
+Other stated level,Docker,824,16684,4.94
+Other stated level,ETL / ELT,795,16684,4.77
+Other stated level,MLOps,779,16684,4.67
+Other stated level,TensorFlow,715,16684,4.29
+Other stated level,Snowflake,712,16684,4.27
+Other stated level,Java,664,16684,3.98
+Other stated level,Prompt Engineering,648,16684,3.88
+Other stated level,Distributed Systems,604,16684,3.62
+Other stated level,Airflow,596,16684,3.57
+Other stated level,Tool Use / Function Calling,585,16684,3.51
+Other stated level,C++,546,16684,3.27
+Other stated level,LangChain,529,16684,3.17
+Other stated level,NLP,529,16684,3.17
+Other stated level,A/B Testing,521,16684,3.12
+Other stated level,Infrastructure as Code,498,16684,2.98
+Other stated level,Model Evaluation,472,16684,2.83
+Other stated level,Fine-tuning,464,16684,2.78
+Other stated level,scikit-learn,459,16684,2.75
+Other stated level,AI Ethics,447,16684,2.68
+Other stated level,Terraform,446,16684,2.67
+Other stated level,Embeddings,443,16684,2.66
+Other stated level,DevOps,442,16684,2.65
+Other stated level,Time Series,440,16684,2.64
+Other stated level,LangGraph,438,16684,2.63
+Other stated level,CI/CD Pipelines,423,16684,2.54
+Other stated level,Guardrails,413,16684,2.48
+Other stated level,TypeScript,408,16684,2.45
+Other stated level,BigQuery,392,16684,2.35
+Other stated level,Computer Vision,388,16684,2.33
+Other stated level,Model Serving,374,16684,2.24
+Other stated level,Data Mesh,353,16684,2.12
+Other stated level,Model Context Protocol,352,16684,2.11
+Other stated level,Kafka,346,16684,2.07
+Other stated level,Design Patterns,324,16684,1.94
+Other stated level,Pandas,322,16684,1.93
+Other stated level,MLflow,311,16684,1.86
+Other stated level,Vector Databases,311,16684,1.86
+Other stated level,Microservices,310,16684,1.86
+Other stated level,R,310,16684,1.86
+Other stated level,Scala,302,16684,1.81
+Other stated level,Power BI,299,16684,1.79
+Other stated level,PostgreSQL,293,16684,1.76
+Other stated level,Go,287,16684,1.72
+Other stated level,Multi-Agent Systems,286,16684,1.71
+Other stated level,Azure ML,278,16684,1.67
+Other stated level,Feature Engineering,274,16684,1.64
+Other stated level,Claude Code,273,16684,1.64
+Other stated level,AI Governance,271,16684,1.62
+Other stated level,OpenAI API,263,16684,1.58
+Other stated level,dbt,260,16684,1.56
+Other stated level,Privacy & Security,248,16684,1.49
+Other stated level,JavaScript,247,16684,1.48
+Other stated level,Linux,247,16684,1.48
+Other stated level,Vertex AI,247,16684,1.48
+Other stated level,Data Storytelling,246,16684,1.47
+Other stated level,Tableau,246,16684,1.47
+Other stated level,Amazon S3,242,16684,1.45
+Other stated level,Claude,237,16684,1.42
+Other stated level,SaaS Platforms,235,16684,1.41
+Other stated level,NumPy,234,16684,1.4
+Other stated level,Code Review,230,16684,1.38
+Other stated level,GitHub Copilot,228,16684,1.37
+Other stated level,Multimodal Models,227,16684,1.36
+Other stated level,AWS Bedrock,223,16684,1.34
+Other stated level,AWS IAM,219,16684,1.31
+Other stated level,Amazon SageMaker,213,16684,1.28
+Other stated level,Redshift,213,16684,1.28
+Other stated level,NoSQL,208,16684,1.25
+Other stated level,FastAPI,207,16684,1.24
+Other stated level,Clustering,203,16684,1.22
+Other stated level,REST APIs,201,16684,1.2
+Other stated level,GPU Programming,197,16684,1.18
+Other stated level,Causal Inference,194,16684,1.16
+Other stated level,LlamaIndex,188,16684,1.13
+Other stated level,Hadoop,186,16684,1.11
+Other stated level,Hugging Face,185,16684,1.11
+Other stated level,Reinforcement Learning,183,16684,1.1
+Other stated level,SDLC,180,16684,1.08
+Other stated level,Azure DevOps,174,16684,1.04
+Other stated level,React,171,16684,1.02
+Other stated level,Bash,168,16684,1.01
+Other stated level,Distributed Training,168,16684,1.01
+Other stated level,Context Engineering,167,16684,1.0
+Other stated level,Model Registry,164,16684,0.98
+Other stated level,AutoGen,163,16684,0.98
+Other stated level,Azure Data Factory,163,16684,0.98
+Other stated level,Neural Networks,163,16684,0.98
+Other stated level,Cursor,162,16684,0.97
+Other stated level,Experimental Design,161,16684,0.96
+Other stated level,Explainability,161,16684,0.96
+Other stated level,Microsoft Fabric,160,16684,0.96
+Other stated level,C#,155,16684,0.93
+Other stated level,CrewAI,155,16684,0.93
+Other stated level,Gemini,152,16684,0.91
+Other stated level,AWS Lambda,151,16684,0.91
+Other stated level,Serverless,147,16684,0.88
+Other stated level,Anomaly Detection,146,16684,0.88
+Other stated level,Transformers,143,16684,0.86
+Other stated level,Kubeflow,142,16684,0.85
+Other stated level,Data Lineage,140,16684,0.84
+Other stated level,Semantic Kernel,139,16684,0.83
+Other stated level,AWS Glue,138,16684,0.83
+Other stated level,SQL Server,138,16684,0.83
+Other stated level,Chunking Strategies,137,16684,0.82
+Other stated level,Model Monitoring,133,16684,0.8
+Other stated level,Node.js,129,16684,0.77
+Other stated level,PII Handling,129,16684,0.77
+Other stated level,vLLM,128,16684,0.77
+Other stated level,Azure AI Foundry,127,16684,0.76
+Other stated level,Microsoft Excel,127,16684,0.76
+Other stated level,Cost Optimization,124,16684,0.74
+Other stated level,Anthropic API,123,16684,0.74
+Other stated level,FinOps,123,16684,0.74
+Other stated level,Prefect / Dagster,123,16684,0.74
+Other stated level,XGBoost,121,16684,0.73
+Other stated level,Semantic Search,119,16684,0.71
+Other stated level,SLOs and SLAs,116,16684,0.7
+Other stated level,GPT,114,16684,0.68
+Other stated level,Dremio,111,16684,0.67
+Other stated level,JAX,111,16684,0.67
+Other stated level,Parquet / Arrow,111,16684,0.67
+Other stated level,Salesforce,110,16684,0.66
+Other stated level,Pinecone,104,16684,0.62
+Other stated level,Elasticsearch,103,16684,0.62
+Other stated level,OpenAI Codex,102,16684,0.61
+Other stated level,Oracle,102,16684,0.61
+Other stated level,Testing & QA,101,16684,0.61
+Other stated level,LLM Orchestration,100,16684,0.6
+Other stated level,Looker,100,16684,0.6
+Other stated level,OpenTelemetry,99,16684,0.59
+Other stated level,Hypothesis Testing,97,16684,0.58
+Other stated level,C,95,16684,0.57
+Other stated level,MongoDB,95,16684,0.57
+Other stated level,OAuth / OIDC,95,16684,0.57
+Other stated level,Sensor Fusion,95,16684,0.57
+Other stated level,Autonomous Driving,94,16684,0.56
+Other stated level,MCP Servers,93,16684,0.56
+Other stated level,LangSmith,92,16684,0.55
+Other stated level,Hive,91,16684,0.55
+Other stated level,Rust,91,16684,0.55
+Other stated level,Quantization,89,16684,0.53
+Other stated level,RBAC,89,16684,0.53
+Other stated level,Adversarial Robustness,88,16684,0.53
+Other stated level,Azure AI Search,88,16684,0.53
+Other stated level,Grafana,87,16684,0.52
+Other stated level,Flink,86,16684,0.52
+Other stated level,CUDA,84,16684,0.5
+Other stated level,Agent Memory,83,16684,0.5
+Other stated level,Async Programming,83,16684,0.5
+Other stated level,MySQL,82,16684,0.49
+Other stated level,AI Evaluation Practice,80,16684,0.48
+Other stated level,Microsoft Copilot Studio,80,16684,0.48
+Other stated level,Compliance Frameworks,79,16684,0.47
+Other stated level,Azure Databricks,78,16684,0.47
+Other stated level,Azure Synapse,78,16684,0.47
+Other stated level,JSON,78,16684,0.47
+Other stated level,Keras,76,16684,0.46
+Other stated level,Microsoft Entra ID,76,16684,0.46
+Other stated level,Pub/Sub,74,16684,0.44
+Other stated level,Ray,74,16684,0.44
+Other stated level,Google ADK,73,16684,0.44
+Other stated level,LoRA / PEFT,73,16684,0.44
+Other stated level,Prometheus,73,16684,0.44
+Other stated level,HTML,72,16684,0.43
+Other stated level,Streamlit,72,16684,0.43
+Other stated level,Amazon EMR,71,16684,0.43
+Other stated level,Cloud Run,71,16684,0.43
+Other stated level,SAP,71,16684,0.43
+Other stated level,Sentiment Analysis,71,16684,0.43
+Other stated level,Reranking,70,16684,0.42
+Other stated level,pgvector,70,16684,0.42
+Other stated level,Informatica,69,16684,0.41
+Other stated level,Numerical Methods,69,16684,0.41
+Other stated level,Red Teaming,69,16684,0.41
+Other stated level,Spark SQL,69,16684,0.41
+Other stated level,ServiceNow,67,16684,0.4
+Other stated level,ROS,66,16684,0.4
+Other stated level,Amazon ECS,64,16684,0.38
+Other stated level,Databricks Workflows,64,16684,0.38
+Other stated level,Fivetran,64,16684,0.38
+Other stated level,RAG Architectures,64,16684,0.38
+Other stated level,Azure Monitor,63,16684,0.38
+Other stated level,GraphQL,63,16684,0.38
+Other stated level,Model Distillation,63,16684,0.38
+Other stated level,Redis,63,16684,0.38
+Other stated level,SAS,63,16684,0.38
+Other stated level,Message Queues,62,16684,0.37
+Other stated level,RLHF,62,16684,0.37
+Other stated level,Synthetic Data,62,16684,0.37
+Other stated level,Google Dataflow,61,16684,0.37
+Other stated level,IoT,61,16684,0.37
+Other stated level,CRM Systems,60,16684,0.36
+Other stated level,Hybrid Search,60,16684,0.36
+Other stated level,Weaviate,58,16684,0.35
+Other stated level,Change Data Capture,57,16684,0.34
+Other stated level,LightGBM,57,16684,0.34
+Other stated level,MATLAB,57,16684,0.34
+Other stated level,Bayesian Methods,56,16684,0.34
+Other stated level,Flask,56,16684,0.34
+Other stated level,Agent2Agent Protocol,55,16684,0.33
+Other stated level,Amazon VPC,55,16684,0.33
+Other stated level,Llama,55,16684,0.33
+Other stated level,Datadog,54,16684,0.32
+Other stated level,Delta Live Tables,54,16684,0.32
+Other stated level,Snowpark,54,16684,0.32
+Other stated level,Site Reliability Engineering,52,16684,0.31
+Other stated level,Amazon EC2,51,16684,0.31
+Other stated level,Audio Processing,51,16684,0.31
+Other stated level,Azure Key Vault,51,16684,0.31
+Other stated level,DynamoDB,50,16684,0.3
+Other stated level,Econometrics,49,16684,0.29
+Other stated level,gRPC,49,16684,0.29
+Other stated level,DevSecOps,48,16684,0.29
+Other stated level,Exploratory Data Analysis,48,16684,0.29
+Other stated level,Gradient Boosting,48,16684,0.29
+Other stated level,Matplotlib,48,16684,0.29
+Other stated level,Azure SQL,47,16684,0.28
+Other stated level,Spring Boot,47,16684,0.28
+Other stated level,API Gateway,46,16684,0.28
+Other stated level,Foundation Models,46,16684,0.28
+Other stated level,Object Detection,46,16684,0.28
+Other stated level,Snowflake Cortex,46,16684,0.28
+Other stated level,Weights & Biases,46,16684,0.28
+Other stated level,AI Observability,45,16684,0.27
+Other stated level,FAISS,44,16684,0.26
+Other stated level,AI Safety,42,16684,0.25
+Other stated level,Architecture Decision Records,41,16684,0.25
+Other stated level,LLM Inference Optimization,41,16684,0.25
+Other stated level,Motion Planning,41,16684,0.25
+Other stated level,Neo4j,41,16684,0.25
+Other stated level,Azure AI Services,40,16684,0.24
+Other stated level,High Performance Computing,40,16684,0.24
+Other stated level,Structured Output,40,16684,0.24
+Other stated level,CosmosDB,39,16684,0.23
+Other stated level,Linear Algebra,39,16684,0.23
+Other stated level,ONNX,39,16684,0.23
+Other stated level,OpenAI Agents SDK,39,16684,0.23
+Other stated level,Helm,38,16684,0.23
+Other stated level,LLM-as-Judge,38,16684,0.23
+Other stated level,Milvus,38,16684,0.23
+Other stated level,Next.js,38,16684,0.23
+Other stated level,Tokenization,38,16684,0.23
+Other stated level,Azure Logic Apps,37,16684,0.22
+Other stated level,3D Vision,36,16684,0.22
+Other stated level,AWS Certification,36,16684,0.22
+Other stated level,Jupyter,36,16684,0.22
+Other stated level,Microsoft 365,36,16684,0.22
+Other stated level,Regression,36,16684,0.22
+Other stated level,GPU Infrastructure,35,16684,0.21
+Other stated level,Kotlin,35,16684,0.21
+Other stated level,Pydantic,35,16684,0.21
+Other stated level,Triton,35,16684,0.21
+Other stated level,Arize,34,16684,0.2
+Other stated level,DeepEval,34,16684,0.2
+Other stated level,OpenCV,34,16684,0.2
+Other stated level,Batch Inference,33,16684,0.2
+Other stated level,Feature Store,33,16684,0.2
+Other stated level,Haystack,33,16684,0.2
+Other stated level,Microsoft Purview,33,16684,0.2
+Other stated level,Agent Evaluation,32,16684,0.19
+Other stated level,Control Systems,32,16684,0.19
+Other stated level,Information Extraction,32,16684,0.19
+Other stated level,Probability,32,16684,0.19
+Other stated level,Vertica,32,16684,0.19
+Other stated level,CSS,31,16684,0.19
+Other stated level,Google Dataproc,31,16684,0.19
+Other stated level,Argo,30,16684,0.18
+Other stated level,Azure Bicep,30,16684,0.18
+Other stated level,ClickHouse,30,16684,0.18
+Other stated level,Event-Driven Architecture,30,16684,0.18
+Other stated level,XML,30,16684,0.18
+Other stated level,AI-Assisted Development,29,16684,0.17
+Other stated level,Claude Agent SDK,29,16684,0.17
+Other stated level,DAX,28,16684,0.17
+Other stated level,Django,28,16684,0.17
+Other stated level,Mistral,28,16684,0.17
+Other stated level,OCR,28,16684,0.17
+Other stated level,Hyperparameter Tuning,27,16684,0.16
+Other stated level,Random Forest,27,16684,0.16
+Other stated level,SSIS,27,16684,0.16
+Other stated level,Security Certification,27,16684,0.16
+Other stated level,Simulation,27,16684,0.16
+Other stated level,Palantir Foundry,26,16684,0.16
+Other stated level,Qlik,26,16684,0.16
+Other stated level,LLM Observability,25,16684,0.15
+Other stated level,Polars,25,16684,0.15
+Other stated level,Qdrant,25,16684,0.15
+Other stated level,Speech Recognition,25,16684,0.15
+Other stated level,Zapier,25,16684,0.15
+Other stated level,Apache NiFi,24,16684,0.14
+Other stated level,Cassandra,24,16684,0.14
+Other stated level,Databricks Certification,24,16684,0.14
+Other stated level,Gurobi,24,16684,0.14
+Other stated level,Plotly,24,16684,0.14
+Other stated level,Recommender Systems,24,16684,0.14
+Other stated level,Vertex AI Search,24,16684,0.14
+Other stated level,Manufacturing Execution Systems,23,16684,0.14
+Other stated level,Talend,23,16684,0.14
+Other stated level,Optimization,22,16684,0.13
+Other stated level,Playwright,22,16684,0.13
+Other stated level,Text Classification,22,16684,0.13
+Other stated level,Figma,21,16684,0.13
+Other stated level,Ruby,21,16684,0.13
+Other stated level,Amazon EventBridge,20,16684,0.12
+Other stated level,CNN,20,16684,0.12
+Other stated level,EHR Systems,20,16684,0.12
+Other stated level,Manipulation,20,16684,0.12
+Other stated level,Voice Agents,20,16684,0.12
+Other stated level,Vue,20,16684,0.12
+Other stated level,GRPO,19,16684,0.11
+Other stated level,InfiniBand,19,16684,0.11
+Other stated level,SQL CTEs & Window Functions,19,16684,0.11
+Other stated level,GCP Certification,18,16684,0.11
+Other stated level,Imitation Learning,18,16684,0.11
+Other stated level,Medical Imaging,18,16684,0.11
+Other stated level,Support Vector Machine,18,16684,0.11
+Other stated level,DVC,17,16684,0.1
+Other stated level,Monte Carlo Methods,17,16684,0.1
+Other stated level,Ollama,17,16684,0.1
+Other stated level,RNN / LSTM,17,16684,0.1
+Other stated level,Image Segmentation,16,16684,0.1
+Other stated level,PMP,16,16684,0.1
+Other stated level,Airbyte,15,16684,0.09
+Other stated level,Benchmark Design,15,16684,0.09
+Other stated level,Braintrust,15,16684,0.09
+Other stated level,Dimensionality Reduction,15,16684,0.09
+Other stated level,Pydantic AI,15,16684,0.09
+Other stated level,Qwen,15,16684,0.09
+Other stated level,Text-to-Speech,15,16684,0.09
+Other stated level,Wav2Vec,15,16684,0.09
+Other stated level,Windsurf,15,16684,0.09
+Other stated level,BERT,14,16684,0.08
+Other stated level,Diffusion Models,14,16684,0.08
+Other stated level,Fairness & Bias,14,16684,0.08
+Other stated level,GANs,14,16684,0.08
+Other stated level,HBase,14,16684,0.08
+Other stated level,Named Entity Recognition,14,16684,0.08
+Other stated level,Survival Analysis,14,16684,0.08
+Other stated level,Azure OpenAI,13,16684,0.08
+Other stated level,ELK Stack,13,16684,0.08
+Other stated level,Splunk,13,16684,0.08
+Other stated level,Transfer Learning,13,16684,0.08
+Other stated level,Image Classification,12,16684,0.07
+Other stated level,LiteLLM,12,16684,0.07
+Other stated level,spaCy,12,16684,0.07
+Other stated level,Cohere,11,16684,0.07
+Other stated level,FHIR,11,16684,0.07
+Other stated level,Optical Flow,11,16684,0.07
+Other stated level,PHP,11,16684,0.07
+Other stated level,Vue.js,11,16684,0.07
+Other stated level,Chain-of-Thought Reasoning,10,16684,0.06
+Other stated level,D3.js,10,16684,0.06
+Other stated level,DSPy,10,16684,0.06
+Other stated level,Graph Theory,10,16684,0.06
+Other stated level,NLTK,10,16684,0.06
+Other stated level,Pose Estimation,10,16684,0.06
+Other stated level,Sentry,10,16684,0.06
+Other stated level,Text Generation,10,16684,0.06
+Other stated level,Vision-Language-Action Models,10,16684,0.06
+Other stated level,ChromaDB,9,16684,0.05
+Other stated level,DuckDB,9,16684,0.05
+Other stated level,Graph Machine Learning,9,16684,0.05
+Other stated level,Kubernetes Certification,9,16684,0.05
+Other stated level,Annotation & Data Labeling,8,16684,0.05
+Other stated level,Dask,8,16684,0.05
+Other stated level,SageMaker Pipelines,8,16684,0.05
+Other stated level,DeepSeek,7,16684,0.04
+Other stated level,Image Generation,7,16684,0.04
+Other stated level,NCCL,7,16684,0.04
+Other stated level,SPSS,7,16684,0.04
+Other stated level,Speech Enhancement,7,16684,0.04
+Other stated level,Topic Modeling,7,16684,0.04
+Other stated level,Video Understanding,7,16684,0.04
+Other stated level,llama.cpp,7,16684,0.04
+Other stated level,ETL Processes,6,16684,0.04
+Other stated level,Firebase,6,16684,0.04
+Other stated level,Fortran,6,16684,0.04
+Other stated level,Google BigQuery ML,6,16684,0.04
+Other stated level,Stripe,6,16684,0.04
+Other stated level,Gensim,5,16684,0.03
+Other stated level,Julia,5,16684,0.03
+Other stated level,Offline RL,5,16684,0.03
+Other stated level,PyTorch Lightning,5,16684,0.03
+Other stated level,Question Answering,5,16684,0.03
+Other stated level,Remote Sensing,5,16684,0.03
+Other stated level,Scaling Laws,5,16684,0.03
+Other stated level,Shadow Deployment,5,16684,0.03
+Other stated level,Swift,5,16684,0.03
+Other stated level,WCAG Accessibility,5,16684,0.03
+Other stated level,YOLO,5,16684,0.03
+Other stated level,CatBoost,4,16684,0.02
+Other stated level,InfluxDB,4,16684,0.02
+Other stated level,Replicate,4,16684,0.02
+Other stated level,VBA,4,16684,0.02
+Other stated level,Whisper,4,16684,0.02
+Other stated level,ClearML,3,16684,0.02
+Other stated level,Comet ML,3,16684,0.02
+Other stated level,Information Theory,3,16684,0.02
+Other stated level,Multi-Armed Bandits,3,16684,0.02
+Other stated level,Multilingual NLP,3,16684,0.02
+Other stated level,Perl,3,16684,0.02
+Other stated level,AI Alignment,2,16684,0.01
+Other stated level,Albumentations,2,16684,0.01
+Other stated level,Azure Certification,2,16684,0.01
+Other stated level,Coreference Resolution,2,16684,0.01
+Other stated level,Gymnasium,2,16684,0.01
+Other stated level,Machine Translation,2,16684,0.01
+Other stated level,Replit Agent,2,16684,0.01
+Other stated level,Summarization,2,16684,0.01
+Other stated level,Devin,1,16684,0.01
+Other stated level,Haskell,1,16684,0.01
+Other stated level,LanceDB,1,16684,0.01
+Other stated level,Mechanistic Interpretability,1,16684,0.01
+Other stated level,Metaflow,1,16684,0.01
+Other stated level,Music Information Retrieval,1,16684,0.01
+Other stated level,Redis Vector,1,16684,0.01
+Other stated level,SQLite,1,16684,0.01
+Other stated level,Verilog,1,16684,0.01
+Other stated level,Vespa,1,16684,0.01

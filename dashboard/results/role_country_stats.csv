@@ -1,0 +1,953 @@
+﻿job_category,country_name,jobs,group_jobs,rate_pct
+AI Evaluation,United States,65,170,38.24
+AI Evaluation,India,22,170,12.94
+AI Evaluation,Germany,11,170,6.47
+AI Evaluation,Unknown,11,170,6.47
+AI Evaluation,Singapore,5,170,2.94
+AI Evaluation,United Kingdom,5,170,2.94
+AI Evaluation,Mexico,4,170,2.35
+AI Evaluation,Brazil,3,170,1.76
+AI Evaluation,Canada,3,170,1.76
+AI Evaluation,Czechia,3,170,1.76
+AI Evaluation,France,3,170,1.76
+AI Evaluation,Netherlands,3,170,1.76
+AI Evaluation,Poland,3,170,1.76
+AI Evaluation,Switzerland,3,170,1.76
+AI Evaluation,Argentina,2,170,1.18
+AI Evaluation,Hong Kong,2,170,1.18
+AI Evaluation,Ireland,2,170,1.18
+AI Evaluation,Japan,2,170,1.18
+AI Evaluation,Pakistan,2,170,1.18
+AI Evaluation,South Korea,2,170,1.18
+AI Evaluation,Spain,2,170,1.18
+AI Evaluation,Australia,1,170,0.59
+AI Evaluation,Austria,1,170,0.59
+AI Evaluation,Belgium,1,170,0.59
+AI Evaluation,China,1,170,0.59
+AI Evaluation,Egypt,1,170,0.59
+AI Evaluation,Indonesia,1,170,0.59
+AI Evaluation,Italy,1,170,0.59
+AI Evaluation,New Zealand,1,170,0.59
+AI Evaluation,Philippines,1,170,0.59
+AI Evaluation,Saudi Arabia,1,170,0.59
+AI Evaluation,Sweden,1,170,0.59
+AI Evaluation,Taiwan,1,170,0.59
+AI Product,United States,766,2046,37.44
+AI Product,Unknown,172,2046,8.41
+AI Product,United Kingdom,124,2046,6.06
+AI Product,Germany,122,2046,5.96
+AI Product,India,97,2046,4.74
+AI Product,Canada,96,2046,4.69
+AI Product,Singapore,54,2046,2.64
+AI Product,France,52,2046,2.54
+AI Product,Poland,44,2046,2.15
+AI Product,Spain,32,2046,1.56
+AI Product,Netherlands,30,2046,1.47
+AI Product,Australia,29,2046,1.42
+AI Product,Brazil,19,2046,0.93
+AI Product,Italy,19,2046,0.93
+AI Product,Philippines,19,2046,0.93
+AI Product,Portugal,19,2046,0.93
+AI Product,Belgium,18,2046,0.88
+AI Product,China,17,2046,0.83
+AI Product,Ireland,16,2046,0.78
+AI Product,Japan,16,2046,0.78
+AI Product,Switzerland,16,2046,0.78
+AI Product,Colombia,14,2046,0.68
+AI Product,Malaysia,14,2046,0.68
+AI Product,Austria,13,2046,0.64
+AI Product,Romania,12,2046,0.59
+AI Product,Sweden,12,2046,0.59
+AI Product,Israel,11,2046,0.54
+AI Product,Taiwan,11,2046,0.54
+AI Product,Mexico,10,2046,0.49
+AI Product,United Arab Emirates,10,2046,0.49
+AI Product,Hong Kong,9,2046,0.44
+AI Product,Finland,8,2046,0.39
+AI Product,Greece,8,2046,0.39
+AI Product,Saudi Arabia,8,2046,0.39
+AI Product,South Africa,8,2046,0.39
+AI Product,Argentina,7,2046,0.34
+AI Product,Bulgaria,6,2046,0.29
+AI Product,Denmark,6,2046,0.29
+AI Product,Egypt,6,2046,0.29
+AI Product,Pakistan,6,2046,0.29
+AI Product,Czechia,5,2046,0.24
+AI Product,Hungary,5,2046,0.24
+AI Product,Thailand,5,2046,0.24
+AI Product,Turkey,5,2046,0.24
+AI Product,Ukraine,5,2046,0.24
+AI Product,Luxembourg,4,2046,0.2
+AI Product,Morocco,4,2046,0.2
+AI Product,New Zealand,4,2046,0.2
+AI Product,Armenia,3,2046,0.15
+AI Product,Costa Rica,3,2046,0.15
+AI Product,Croatia,3,2046,0.15
+AI Product,Cyprus,3,2046,0.15
+AI Product,Lebanon,3,2046,0.15
+AI Product,Norway,3,2046,0.15
+AI Product,Peru,3,2046,0.15
+AI Product,Slovakia,3,2046,0.15
+AI Product,South Korea,3,2046,0.15
+AI Product,Vietnam,3,2046,0.15
+AI Product,Indonesia,2,2046,0.1
+AI Product,Lithuania,2,2046,0.1
+AI Product,Qatar,2,2046,0.1
+AI Product,Sri Lanka,2,2046,0.1
+AI Product,Chile,1,2046,0.05
+AI Product,Dominican Republic,1,2046,0.05
+AI Product,Estonia,1,2046,0.05
+AI Product,Jamaica,1,2046,0.05
+AI Product,Jordan,1,2046,0.05
+AI Product,Kazakhstan,1,2046,0.05
+AI Product,Kenya,1,2046,0.05
+AI Product,Kosovo,1,2046,0.05
+AI Product,Latvia,1,2046,0.05
+AI Product,Nigeria,1,2046,0.05
+AI Product,North Macedonia,1,2046,0.05
+AI Product,Oman,1,2046,0.05
+AI Product,Serbia,1,2046,0.05
+AI Product,Slovenia,1,2046,0.05
+AI Product,Tunisia,1,2046,0.05
+AI Research,United States,1945,3091,62.92
+AI Research,United Kingdom,178,3091,5.76
+AI Research,India,154,3091,4.98
+AI Research,Canada,120,3091,3.88
+AI Research,Singapore,110,3091,3.56
+AI Research,Unknown,81,3091,2.62
+AI Research,Germany,65,3091,2.1
+AI Research,Israel,64,3091,2.07
+AI Research,France,33,3091,1.07
+AI Research,Japan,32,3091,1.04
+AI Research,Netherlands,28,3091,0.91
+AI Research,Hong Kong,25,3091,0.81
+AI Research,Switzerland,25,3091,0.81
+AI Research,Poland,18,3091,0.58
+AI Research,China,17,3091,0.55
+AI Research,South Korea,16,3091,0.52
+AI Research,Brazil,14,3091,0.45
+AI Research,Finland,14,3091,0.45
+AI Research,Ireland,14,3091,0.45
+AI Research,Costa Rica,12,3091,0.39
+AI Research,Italy,11,3091,0.36
+AI Research,Australia,10,3091,0.32
+AI Research,Mexico,9,3091,0.29
+AI Research,Sweden,9,3091,0.29
+AI Research,Spain,8,3091,0.26
+AI Research,United Arab Emirates,8,3091,0.26
+AI Research,Hungary,5,3091,0.16
+AI Research,Malaysia,5,3091,0.16
+AI Research,Philippines,4,3091,0.13
+AI Research,Serbia,4,3091,0.13
+AI Research,Cyprus,3,3091,0.1
+AI Research,Denmark,3,3091,0.1
+AI Research,Lithuania,3,3091,0.1
+AI Research,Pakistan,3,3091,0.1
+AI Research,Romania,3,3091,0.1
+AI Research,Slovakia,3,3091,0.1
+AI Research,Taiwan,3,3091,0.1
+AI Research,Belgium,2,3091,0.06
+AI Research,Czechia,2,3091,0.06
+AI Research,Greece,2,3091,0.06
+AI Research,Indonesia,2,3091,0.06
+AI Research,Norway,2,3091,0.06
+AI Research,Portugal,2,3091,0.06
+AI Research,Qatar,2,3091,0.06
+AI Research,Saudi Arabia,2,3091,0.06
+AI Research,Sri Lanka,2,3091,0.06
+AI Research,Vietnam,2,3091,0.06
+AI Research,Argentina,1,3091,0.03
+AI Research,Armenia,1,3091,0.03
+AI Research,Austria,1,3091,0.03
+AI Research,Bangladesh,1,3091,0.03
+AI Research,Colombia,1,3091,0.03
+AI Research,Egypt,1,3091,0.03
+AI Research,Estonia,1,3091,0.03
+AI Research,Malta,1,3091,0.03
+AI Research,New Zealand,1,3091,0.03
+AI Research,South Africa,1,3091,0.03
+AI Research,Turkey,1,3091,0.03
+AI Research,Ukraine,1,3091,0.03
+Agentic AI,United States,829,2180,38.03
+Agentic AI,India,196,2180,8.99
+Agentic AI,Unknown,171,2180,7.84
+Agentic AI,Germany,140,2180,6.42
+Agentic AI,Canada,112,2180,5.14
+Agentic AI,United Kingdom,111,2180,5.09
+Agentic AI,France,56,2180,2.57
+Agentic AI,Spain,43,2180,1.97
+Agentic AI,Poland,32,2180,1.47
+Agentic AI,Netherlands,31,2180,1.42
+Agentic AI,Singapore,30,2180,1.38
+Agentic AI,Israel,29,2180,1.33
+Agentic AI,China,22,2180,1.01
+Agentic AI,Czechia,18,2180,0.83
+Agentic AI,Switzerland,17,2180,0.78
+Agentic AI,Japan,16,2180,0.73
+Agentic AI,Portugal,15,2180,0.69
+Agentic AI,Argentina,14,2180,0.64
+Agentic AI,Ireland,14,2180,0.64
+Agentic AI,Italy,13,2180,0.6
+Agentic AI,Romania,13,2180,0.6
+Agentic AI,Hungary,12,2180,0.55
+Agentic AI,Philippines,12,2180,0.55
+Agentic AI,Sweden,12,2180,0.55
+Agentic AI,Brazil,11,2180,0.5
+Agentic AI,Mexico,11,2180,0.5
+Agentic AI,United Arab Emirates,11,2180,0.5
+Agentic AI,Vietnam,11,2180,0.5
+Agentic AI,Pakistan,10,2180,0.46
+Agentic AI,South Africa,10,2180,0.46
+Agentic AI,Australia,9,2180,0.41
+Agentic AI,Belgium,9,2180,0.41
+Agentic AI,Malaysia,9,2180,0.41
+Agentic AI,Taiwan,9,2180,0.41
+Agentic AI,Austria,8,2180,0.37
+Agentic AI,Bulgaria,7,2180,0.32
+Agentic AI,Greece,7,2180,0.32
+Agentic AI,Hong Kong,7,2180,0.32
+Agentic AI,Norway,7,2180,0.32
+Agentic AI,South Korea,7,2180,0.32
+Agentic AI,Denmark,5,2180,0.23
+Agentic AI,Egypt,5,2180,0.23
+Agentic AI,Finland,5,2180,0.23
+Agentic AI,Morocco,5,2180,0.23
+Agentic AI,Serbia,5,2180,0.23
+Agentic AI,Sri Lanka,4,2180,0.18
+Agentic AI,Lithuania,3,2180,0.14
+Agentic AI,Mauritius,3,2180,0.14
+Agentic AI,Peru,3,2180,0.14
+Agentic AI,Qatar,3,2180,0.14
+Agentic AI,Saudi Arabia,3,2180,0.14
+Agentic AI,Turkey,3,2180,0.14
+Agentic AI,Costa Rica,2,2180,0.09
+Agentic AI,Kenya,2,2180,0.09
+Agentic AI,Luxembourg,2,2180,0.09
+Agentic AI,Thailand,2,2180,0.09
+Agentic AI,Ukraine,2,2180,0.09
+Agentic AI,Bangladesh,1,2180,0.05
+Agentic AI,Colombia,1,2180,0.05
+Agentic AI,Croatia,1,2180,0.05
+Agentic AI,Cyprus,1,2180,0.05
+Agentic AI,Ecuador,1,2180,0.05
+Agentic AI,Ethiopia,1,2180,0.05
+Agentic AI,Georgia,1,2180,0.05
+Agentic AI,Indonesia,1,2180,0.05
+Agentic AI,Jordan,1,2180,0.05
+Agentic AI,Kazakhstan,1,2180,0.05
+Agentic AI,Kosovo,1,2180,0.05
+Agentic AI,Malta,1,2180,0.05
+Agentic AI,Montenegro,1,2180,0.05
+Agentic AI,New Zealand,1,2180,0.05
+Agentic AI,Nigeria,1,2180,0.05
+Agentic AI,North Macedonia,1,2180,0.05
+Agentic AI,Panama,1,2180,0.05
+Agentic AI,Rwanda,1,2180,0.05
+Agentic AI,Slovakia,1,2180,0.05
+Agentic AI,Tunisia,1,2180,0.05
+Agentic AI,Uganda,1,2180,0.05
+Agentic AI,Uruguay,1,2180,0.05
+Artificial Intelligence,United States,1840,5359,34.33
+Artificial Intelligence,India,581,5359,10.84
+Artificial Intelligence,Unknown,446,5359,8.32
+Artificial Intelligence,United Kingdom,241,5359,4.5
+Artificial Intelligence,Canada,214,5359,3.99
+Artificial Intelligence,Germany,202,5359,3.77
+Artificial Intelligence,Singapore,158,5359,2.95
+Artificial Intelligence,France,139,5359,2.59
+Artificial Intelligence,Netherlands,90,5359,1.68
+Artificial Intelligence,Poland,88,5359,1.64
+Artificial Intelligence,Spain,74,5359,1.38
+Artificial Intelligence,Sweden,63,5359,1.18
+Artificial Intelligence,Philippines,59,5359,1.1
+Artificial Intelligence,Portugal,59,5359,1.1
+Artificial Intelligence,Australia,55,5359,1.03
+Artificial Intelligence,Brazil,49,5359,0.91
+Artificial Intelligence,China,48,5359,0.9
+Artificial Intelligence,Mexico,44,5359,0.82
+Artificial Intelligence,Pakistan,44,5359,0.82
+Artificial Intelligence,Israel,42,5359,0.78
+Artificial Intelligence,Italy,39,5359,0.73
+Artificial Intelligence,Switzerland,38,5359,0.71
+Artificial Intelligence,Belgium,34,5359,0.63
+Artificial Intelligence,Greece,34,5359,0.63
+Artificial Intelligence,Malaysia,34,5359,0.63
+Artificial Intelligence,Argentina,33,5359,0.62
+Artificial Intelligence,Ireland,31,5359,0.58
+Artificial Intelligence,Czechia,29,5359,0.54
+Artificial Intelligence,Bulgaria,26,5359,0.49
+Artificial Intelligence,Taiwan,25,5359,0.47
+Artificial Intelligence,United Arab Emirates,25,5359,0.47
+Artificial Intelligence,Japan,24,5359,0.45
+Artificial Intelligence,Romania,24,5359,0.45
+Artificial Intelligence,South Korea,24,5359,0.45
+Artificial Intelligence,Egypt,23,5359,0.43
+Artificial Intelligence,Vietnam,23,5359,0.43
+Artificial Intelligence,Denmark,21,5359,0.39
+Artificial Intelligence,South Africa,21,5359,0.39
+Artificial Intelligence,Hong Kong,19,5359,0.35
+Artificial Intelligence,Finland,18,5359,0.34
+Artificial Intelligence,Hungary,18,5359,0.34
+Artificial Intelligence,Ukraine,18,5359,0.34
+Artificial Intelligence,Saudi Arabia,17,5359,0.32
+Artificial Intelligence,Thailand,16,5359,0.3
+Artificial Intelligence,Indonesia,15,5359,0.28
+Artificial Intelligence,Austria,14,5359,0.26
+Artificial Intelligence,Lithuania,12,5359,0.22
+Artificial Intelligence,Norway,12,5359,0.22
+Artificial Intelligence,Sri Lanka,12,5359,0.22
+Artificial Intelligence,Morocco,11,5359,0.21
+Artificial Intelligence,Colombia,10,5359,0.19
+Artificial Intelligence,Luxembourg,9,5359,0.17
+Artificial Intelligence,New Zealand,9,5359,0.17
+Artificial Intelligence,Turkey,9,5359,0.17
+Artificial Intelligence,Costa Rica,8,5359,0.15
+Artificial Intelligence,Slovakia,8,5359,0.15
+Artificial Intelligence,Chile,6,5359,0.11
+Artificial Intelligence,Cyprus,6,5359,0.11
+Artificial Intelligence,Jordan,6,5359,0.11
+Artificial Intelligence,Lebanon,6,5359,0.11
+Artificial Intelligence,Nigeria,5,5359,0.09
+Artificial Intelligence,Estonia,4,5359,0.07
+Artificial Intelligence,Bahrain,3,5359,0.06
+Artificial Intelligence,Bangladesh,3,5359,0.06
+Artificial Intelligence,Croatia,3,5359,0.06
+Artificial Intelligence,Georgia,3,5359,0.06
+Artificial Intelligence,Kenya,3,5359,0.06
+Artificial Intelligence,North Macedonia,3,5359,0.06
+Artificial Intelligence,Peru,3,5359,0.06
+Artificial Intelligence,Serbia,3,5359,0.06
+Artificial Intelligence,Albania,2,5359,0.04
+Artificial Intelligence,Armenia,2,5359,0.04
+Artificial Intelligence,Kuwait,2,5359,0.04
+Artificial Intelligence,Malta,2,5359,0.04
+Artificial Intelligence,Qatar,2,5359,0.04
+Artificial Intelligence,Tunisia,2,5359,0.04
+Artificial Intelligence,Bolivia,1,5359,0.02
+Artificial Intelligence,Cambodia,1,5359,0.02
+Artificial Intelligence,Ecuador,1,5359,0.02
+Artificial Intelligence,Ethiopia,1,5359,0.02
+Artificial Intelligence,Kazakhstan,1,5359,0.02
+Artificial Intelligence,Kosovo,1,5359,0.02
+Artificial Intelligence,Latvia,1,5359,0.02
+Artificial Intelligence,Rwanda,1,5359,0.02
+Artificial Intelligence,Slovenia,1,5359,0.02
+Artificial Intelligence,Uganda,1,5359,0.02
+Artificial Intelligence,Uruguay,1,5359,0.02
+Computer Vision,United States,301,578,52.08
+Computer Vision,Germany,49,578,8.48
+Computer Vision,Canada,22,578,3.81
+Computer Vision,France,19,578,3.29
+Computer Vision,India,19,578,3.29
+Computer Vision,United Kingdom,17,578,2.94
+Computer Vision,Unknown,15,578,2.6
+Computer Vision,Singapore,12,578,2.08
+Computer Vision,Switzerland,12,578,2.08
+Computer Vision,China,11,578,1.9
+Computer Vision,Ukraine,8,578,1.38
+Computer Vision,Israel,7,578,1.21
+Computer Vision,Japan,7,578,1.21
+Computer Vision,Finland,6,578,1.04
+Computer Vision,Belgium,5,578,0.87
+Computer Vision,Sweden,5,578,0.87
+Computer Vision,Portugal,4,578,0.69
+Computer Vision,South Korea,4,578,0.69
+Computer Vision,Spain,4,578,0.69
+Computer Vision,Australia,3,578,0.52
+Computer Vision,Brazil,3,578,0.52
+Computer Vision,Italy,3,578,0.52
+Computer Vision,Netherlands,3,578,0.52
+Computer Vision,Poland,3,578,0.52
+Computer Vision,Saudi Arabia,3,578,0.52
+Computer Vision,Taiwan,3,578,0.52
+Computer Vision,Austria,2,578,0.35
+Computer Vision,Czechia,2,578,0.35
+Computer Vision,Hong Kong,2,578,0.35
+Computer Vision,Ireland,2,578,0.35
+Computer Vision,Philippines,2,578,0.35
+Computer Vision,Slovenia,2,578,0.35
+Computer Vision,Turkey,2,578,0.35
+Computer Vision,United Arab Emirates,2,578,0.35
+Computer Vision,Vietnam,2,578,0.35
+Computer Vision,Argentina,1,578,0.17
+Computer Vision,Croatia,1,578,0.17
+Computer Vision,Egypt,1,578,0.17
+Computer Vision,Estonia,1,578,0.17
+Computer Vision,Hungary,1,578,0.17
+Computer Vision,Indonesia,1,578,0.17
+Computer Vision,Latvia,1,578,0.17
+Computer Vision,Malta,1,578,0.17
+Computer Vision,New Zealand,1,578,0.17
+Computer Vision,Pakistan,1,578,0.17
+Computer Vision,Russia,1,578,0.17
+Computer Vision,Serbia,1,578,0.17
+Data Engineering (AI/ML),United States,1801,6658,27.05
+Data Engineering (AI/ML),India,894,6658,13.43
+Data Engineering (AI/ML),Unknown,789,6658,11.85
+Data Engineering (AI/ML),United Kingdom,263,6658,3.95
+Data Engineering (AI/ML),France,262,6658,3.94
+Data Engineering (AI/ML),Germany,214,6658,3.21
+Data Engineering (AI/ML),Canada,203,6658,3.05
+Data Engineering (AI/ML),Poland,162,6658,2.43
+Data Engineering (AI/ML),Spain,141,6658,2.12
+Data Engineering (AI/ML),Singapore,128,6658,1.92
+Data Engineering (AI/ML),Portugal,120,6658,1.8
+Data Engineering (AI/ML),Netherlands,116,6658,1.74
+Data Engineering (AI/ML),Australia,102,6658,1.53
+Data Engineering (AI/ML),Mexico,92,6658,1.38
+Data Engineering (AI/ML),Sweden,80,6658,1.2
+Data Engineering (AI/ML),Philippines,77,6658,1.16
+Data Engineering (AI/ML),Belgium,74,6658,1.11
+Data Engineering (AI/ML),Brazil,74,6658,1.11
+Data Engineering (AI/ML),South Africa,62,6658,0.93
+Data Engineering (AI/ML),Romania,61,6658,0.92
+Data Engineering (AI/ML),Malaysia,49,6658,0.74
+Data Engineering (AI/ML),Argentina,45,6658,0.68
+Data Engineering (AI/ML),Italy,45,6658,0.68
+Data Engineering (AI/ML),Colombia,41,6658,0.62
+Data Engineering (AI/ML),Hungary,41,6658,0.62
+Data Engineering (AI/ML),Ireland,34,6658,0.51
+Data Engineering (AI/ML),Bulgaria,32,6658,0.48
+Data Engineering (AI/ML),Greece,30,6658,0.45
+Data Engineering (AI/ML),Pakistan,29,6658,0.44
+Data Engineering (AI/ML),Czechia,27,6658,0.41
+Data Engineering (AI/ML),Denmark,25,6658,0.38
+Data Engineering (AI/ML),Switzerland,25,6658,0.38
+Data Engineering (AI/ML),China,24,6658,0.36
+Data Engineering (AI/ML),Thailand,24,6658,0.36
+Data Engineering (AI/ML),Vietnam,24,6658,0.36
+Data Engineering (AI/ML),Ukraine,23,6658,0.35
+Data Engineering (AI/ML),Hong Kong,22,6658,0.33
+Data Engineering (AI/ML),Austria,21,6658,0.32
+Data Engineering (AI/ML),Japan,21,6658,0.32
+Data Engineering (AI/ML),Egypt,20,6658,0.3
+Data Engineering (AI/ML),Israel,20,6658,0.3
+Data Engineering (AI/ML),Norway,20,6658,0.3
+Data Engineering (AI/ML),Indonesia,17,6658,0.26
+Data Engineering (AI/ML),Morocco,17,6658,0.26
+Data Engineering (AI/ML),New Zealand,17,6658,0.26
+Data Engineering (AI/ML),United Arab Emirates,17,6658,0.26
+Data Engineering (AI/ML),Lithuania,15,6658,0.23
+Data Engineering (AI/ML),Luxembourg,15,6658,0.23
+Data Engineering (AI/ML),South Korea,15,6658,0.23
+Data Engineering (AI/ML),Serbia,14,6658,0.21
+Data Engineering (AI/ML),Finland,12,6658,0.18
+Data Engineering (AI/ML),Sri Lanka,12,6658,0.18
+Data Engineering (AI/ML),Costa Rica,11,6658,0.17
+Data Engineering (AI/ML),Slovakia,11,6658,0.17
+Data Engineering (AI/ML),Latvia,8,6658,0.12
+Data Engineering (AI/ML),Estonia,7,6658,0.11
+Data Engineering (AI/ML),Jamaica,7,6658,0.11
+Data Engineering (AI/ML),Saudi Arabia,7,6658,0.11
+Data Engineering (AI/ML),Taiwan,7,6658,0.11
+Data Engineering (AI/ML),Malta,6,6658,0.09
+Data Engineering (AI/ML),Peru,6,6658,0.09
+Data Engineering (AI/ML),Chile,5,6658,0.08
+Data Engineering (AI/ML),Cyprus,5,6658,0.08
+Data Engineering (AI/ML),Albania,4,6658,0.06
+Data Engineering (AI/ML),Croatia,4,6658,0.06
+Data Engineering (AI/ML),Ecuador,4,6658,0.06
+Data Engineering (AI/ML),Nigeria,4,6658,0.06
+Data Engineering (AI/ML),Slovenia,4,6658,0.06
+Data Engineering (AI/ML),Turkey,4,6658,0.06
+Data Engineering (AI/ML),Uruguay,4,6658,0.06
+Data Engineering (AI/ML),Lebanon,3,6658,0.05
+Data Engineering (AI/ML),North Macedonia,3,6658,0.05
+Data Engineering (AI/ML),Uganda,3,6658,0.05
+Data Engineering (AI/ML),Algeria,2,6658,0.03
+Data Engineering (AI/ML),Bangladesh,2,6658,0.03
+Data Engineering (AI/ML),Bosnia and Herzegovina,2,6658,0.03
+Data Engineering (AI/ML),Dominican Republic,2,6658,0.03
+Data Engineering (AI/ML),Georgia,2,6658,0.03
+Data Engineering (AI/ML),Ghana,2,6658,0.03
+Data Engineering (AI/ML),Kosovo,2,6658,0.03
+Data Engineering (AI/ML),Mauritius,2,6658,0.03
+Data Engineering (AI/ML),Panama,2,6658,0.03
+Data Engineering (AI/ML),Tunisia,2,6658,0.03
+Data Engineering (AI/ML),Bahrain,1,6658,0.02
+Data Engineering (AI/ML),Belarus,1,6658,0.02
+Data Engineering (AI/ML),Brunei,1,6658,0.02
+Data Engineering (AI/ML),Ivory Coast,1,6658,0.02
+Data Engineering (AI/ML),Kazakhstan,1,6658,0.02
+Data Engineering (AI/ML),Kenya,1,6658,0.02
+Data Engineering (AI/ML),Moldova,1,6658,0.02
+Data Engineering (AI/ML),Mongolia,1,6658,0.02
+Data Engineering (AI/ML),Montenegro,1,6658,0.02
+Data Engineering (AI/ML),Paraguay,1,6658,0.02
+Data Engineering (AI/ML),Russia,1,6658,0.02
+Data Engineering (AI/ML),Senegal,1,6658,0.02
+Data Engineering (AI/ML),Trinidad and Tobago,1,6658,0.02
+Data Science,United States,2098,4884,42.96
+Data Science,India,457,4884,9.36
+Data Science,Unknown,316,4884,6.47
+Data Science,United Kingdom,267,4884,5.47
+Data Science,Germany,211,4884,4.32
+Data Science,Singapore,152,4884,3.11
+Data Science,Canada,151,4884,3.09
+Data Science,France,142,4884,2.91
+Data Science,Spain,76,4884,1.56
+Data Science,Netherlands,63,4884,1.29
+Data Science,Poland,57,4884,1.17
+Data Science,Australia,53,4884,1.09
+Data Science,Mexico,53,4884,1.09
+Data Science,South Africa,47,4884,0.96
+Data Science,Brazil,43,4884,0.88
+Data Science,Portugal,39,4884,0.8
+Data Science,Israel,36,4884,0.74
+Data Science,Malaysia,36,4884,0.74
+Data Science,Philippines,34,4884,0.7
+Data Science,China,33,4884,0.68
+Data Science,Sweden,29,4884,0.59
+Data Science,Italy,28,4884,0.57
+Data Science,Indonesia,26,4884,0.53
+Data Science,Taiwan,24,4884,0.49
+Data Science,Hong Kong,22,4884,0.45
+Data Science,United Arab Emirates,22,4884,0.45
+Data Science,Romania,20,4884,0.41
+Data Science,Argentina,19,4884,0.39
+Data Science,Ireland,19,4884,0.39
+Data Science,Japan,18,4884,0.37
+Data Science,South Korea,17,4884,0.35
+Data Science,Colombia,15,4884,0.31
+Data Science,Switzerland,15,4884,0.31
+Data Science,Thailand,14,4884,0.29
+Data Science,Czechia,13,4884,0.27
+Data Science,Denmark,13,4884,0.27
+Data Science,Morocco,12,4884,0.25
+Data Science,Austria,11,4884,0.23
+Data Science,Belgium,11,4884,0.23
+Data Science,Egypt,11,4884,0.23
+Data Science,Vietnam,11,4884,0.23
+Data Science,Hungary,8,4884,0.16
+Data Science,Saudi Arabia,8,4884,0.16
+Data Science,Bulgaria,7,4884,0.14
+Data Science,Greece,7,4884,0.14
+Data Science,Pakistan,7,4884,0.14
+Data Science,Turkey,7,4884,0.14
+Data Science,Cyprus,6,4884,0.12
+Data Science,Sri Lanka,6,4884,0.12
+Data Science,Chile,5,4884,0.1
+Data Science,Finland,5,4884,0.1
+Data Science,Lithuania,5,4884,0.1
+Data Science,Norway,5,4884,0.1
+Data Science,Qatar,5,4884,0.1
+Data Science,Slovakia,5,4884,0.1
+Data Science,Ukraine,5,4884,0.1
+Data Science,Costa Rica,4,4884,0.08
+Data Science,Luxembourg,4,4884,0.08
+Data Science,New Zealand,4,4884,0.08
+Data Science,Panama,4,4884,0.08
+Data Science,Slovenia,4,4884,0.08
+Data Science,Serbia,3,4884,0.06
+Data Science,Bahrain,2,4884,0.04
+Data Science,Croatia,2,4884,0.04
+Data Science,Estonia,2,4884,0.04
+Data Science,Jamaica,2,4884,0.04
+Data Science,Jordan,2,4884,0.04
+Data Science,Kazakhstan,2,4884,0.04
+Data Science,Kenya,2,4884,0.04
+Data Science,Malta,2,4884,0.04
+Data Science,Peru,2,4884,0.04
+Data Science,Rwanda,2,4884,0.04
+Data Science,Tunisia,2,4884,0.04
+Data Science,Uruguay,2,4884,0.04
+Data Science,Armenia,1,4884,0.02
+Data Science,Belarus,1,4884,0.02
+Data Science,Dominican Republic,1,4884,0.02
+Data Science,Ghana,1,4884,0.02
+Data Science,Guatemala,1,4884,0.02
+Data Science,Kuwait,1,4884,0.02
+Data Science,Latvia,1,4884,0.02
+Data Science,Lebanon,1,4884,0.02
+Data Science,Mauritius,1,4884,0.02
+Data Science,Nigeria,1,4884,0.02
+Data Science,Senegal,1,4884,0.02
+Data Science,Uganda,1,4884,0.02
+Deep Learning,United States,53,136,38.97
+Deep Learning,China,16,136,11.76
+Deep Learning,Israel,16,136,11.76
+Deep Learning,France,13,136,9.56
+Deep Learning,Switzerland,5,136,3.68
+Deep Learning,United Kingdom,5,136,3.68
+Deep Learning,Germany,4,136,2.94
+Deep Learning,India,4,136,2.94
+Deep Learning,Taiwan,3,136,2.21
+Deep Learning,Canada,2,136,1.47
+Deep Learning,Netherlands,2,136,1.47
+Deep Learning,South Korea,2,136,1.47
+Deep Learning,Unknown,2,136,1.47
+Deep Learning,Brazil,1,136,0.74
+Deep Learning,Denmark,1,136,0.74
+Deep Learning,Hong Kong,1,136,0.74
+Deep Learning,Ireland,1,136,0.74
+Deep Learning,Italy,1,136,0.74
+Deep Learning,Romania,1,136,0.74
+Deep Learning,Sweden,1,136,0.74
+Deep Learning,Turkey,1,136,0.74
+Deep Learning,Vietnam,1,136,0.74
+Generative AI,United States,217,824,26.33
+Generative AI,India,156,824,18.93
+Generative AI,Unknown,68,824,8.25
+Generative AI,Germany,56,824,6.8
+Generative AI,France,39,824,4.73
+Generative AI,Singapore,33,824,4.0
+Generative AI,Spain,27,824,3.28
+Generative AI,Canada,23,824,2.79
+Generative AI,Poland,22,824,2.67
+Generative AI,United Kingdom,18,824,2.18
+Generative AI,Italy,16,824,1.94
+Generative AI,Netherlands,14,824,1.7
+Generative AI,Romania,11,824,1.33
+Generative AI,Portugal,8,824,0.97
+Generative AI,Switzerland,8,824,0.97
+Generative AI,Israel,7,824,0.85
+Generative AI,Brazil,6,824,0.73
+Generative AI,Japan,6,824,0.73
+Generative AI,Malaysia,6,824,0.73
+Generative AI,Mexico,6,824,0.73
+Generative AI,Philippines,6,824,0.73
+Generative AI,Ireland,5,824,0.61
+Generative AI,Pakistan,5,824,0.61
+Generative AI,Ukraine,5,824,0.61
+Generative AI,United Arab Emirates,5,824,0.61
+Generative AI,Austria,4,824,0.49
+Generative AI,Australia,3,824,0.36
+Generative AI,Belgium,3,824,0.36
+Generative AI,Bulgaria,3,824,0.36
+Generative AI,China,3,824,0.36
+Generative AI,Egypt,3,824,0.36
+Generative AI,Greece,3,824,0.36
+Generative AI,Hungary,3,824,0.36
+Generative AI,Saudi Arabia,3,824,0.36
+Generative AI,Colombia,2,824,0.24
+Generative AI,Slovakia,2,824,0.24
+Generative AI,South Korea,2,824,0.24
+Generative AI,Turkey,2,824,0.24
+Generative AI,Vietnam,2,824,0.24
+Generative AI,Argentina,1,824,0.12
+Generative AI,Armenia,1,824,0.12
+Generative AI,Chile,1,824,0.12
+Generative AI,Costa Rica,1,824,0.12
+Generative AI,Czechia,1,824,0.12
+Generative AI,Indonesia,1,824,0.12
+Generative AI,Jordan,1,824,0.12
+Generative AI,North Macedonia,1,824,0.12
+Generative AI,Norway,1,824,0.12
+Generative AI,Sweden,1,824,0.12
+Generative AI,Taiwan,1,824,0.12
+Generative AI,Thailand,1,824,0.12
+Generative AI,Tunisia,1,824,0.12
+Large Language Models,Unknown,294,997,29.49
+Large Language Models,United States,282,997,28.28
+Large Language Models,India,78,997,7.82
+Large Language Models,Germany,59,997,5.92
+Large Language Models,France,33,997,3.31
+Large Language Models,United Kingdom,32,997,3.21
+Large Language Models,Canada,24,997,2.41
+Large Language Models,Singapore,23,997,2.31
+Large Language Models,South Korea,16,997,1.6
+Large Language Models,Netherlands,14,997,1.4
+Large Language Models,Israel,10,997,1.0
+Large Language Models,Switzerland,10,997,1.0
+Large Language Models,Philippines,9,997,0.9
+Large Language Models,Costa Rica,8,997,0.8
+Large Language Models,Czechia,8,997,0.8
+Large Language Models,China,7,997,0.7
+Large Language Models,Japan,7,997,0.7
+Large Language Models,Poland,7,997,0.7
+Large Language Models,Spain,7,997,0.7
+Large Language Models,United Arab Emirates,6,997,0.6
+Large Language Models,Belgium,4,997,0.4
+Large Language Models,Hong Kong,4,997,0.4
+Large Language Models,Portugal,4,997,0.4
+Large Language Models,Greece,3,997,0.3
+Large Language Models,Italy,3,997,0.3
+Large Language Models,Pakistan,3,997,0.3
+Large Language Models,Romania,3,997,0.3
+Large Language Models,Saudi Arabia,3,997,0.3
+Large Language Models,Sweden,3,997,0.3
+Large Language Models,Turkey,3,997,0.3
+Large Language Models,Argentina,2,997,0.2
+Large Language Models,Brazil,2,997,0.2
+Large Language Models,Denmark,2,997,0.2
+Large Language Models,Finland,2,997,0.2
+Large Language Models,Serbia,2,997,0.2
+Large Language Models,Taiwan,2,997,0.2
+Large Language Models,Vietnam,2,997,0.2
+Large Language Models,Chile,1,997,0.1
+Large Language Models,Colombia,1,997,0.1
+Large Language Models,Egypt,1,997,0.1
+Large Language Models,Georgia,1,997,0.1
+Large Language Models,Hungary,1,997,0.1
+Large Language Models,Iceland,1,997,0.1
+Large Language Models,Indonesia,1,997,0.1
+Large Language Models,Lebanon,1,997,0.1
+Large Language Models,Lithuania,1,997,0.1
+Large Language Models,Malta,1,997,0.1
+Large Language Models,Mexico,1,997,0.1
+Large Language Models,New Zealand,1,997,0.1
+Large Language Models,South Africa,1,997,0.1
+Large Language Models,Thailand,1,997,0.1
+Large Language Models,Ukraine,1,997,0.1
+Large Language Models,Uzbekistan,1,997,0.1
+MLOps,United States,681,1670,40.78
+MLOps,Unknown,200,1670,11.98
+MLOps,India,138,1670,8.26
+MLOps,United Kingdom,88,1670,5.27
+MLOps,Canada,68,1670,4.07
+MLOps,Germany,65,1670,3.89
+MLOps,France,39,1670,2.34
+MLOps,Singapore,32,1670,1.92
+MLOps,Poland,25,1670,1.5
+MLOps,Spain,24,1670,1.44
+MLOps,Netherlands,23,1670,1.38
+MLOps,Israel,22,1670,1.32
+MLOps,China,20,1670,1.2
+MLOps,Switzerland,16,1670,0.96
+MLOps,Japan,14,1670,0.84
+MLOps,Portugal,14,1670,0.84
+MLOps,Ireland,12,1670,0.72
+MLOps,South Korea,11,1670,0.66
+MLOps,Malaysia,10,1670,0.6
+MLOps,Romania,10,1670,0.6
+MLOps,Austria,9,1670,0.54
+MLOps,Brazil,9,1670,0.54
+MLOps,Denmark,8,1670,0.48
+MLOps,Mexico,8,1670,0.48
+MLOps,Vietnam,8,1670,0.48
+MLOps,Pakistan,7,1670,0.42
+MLOps,Sweden,7,1670,0.42
+MLOps,United Arab Emirates,7,1670,0.42
+MLOps,Argentina,6,1670,0.36
+MLOps,Australia,6,1670,0.36
+MLOps,Belgium,6,1670,0.36
+MLOps,Ukraine,6,1670,0.36
+MLOps,Bulgaria,5,1670,0.3
+MLOps,Estonia,5,1670,0.3
+MLOps,Hungary,5,1670,0.3
+MLOps,Czechia,4,1670,0.24
+MLOps,Egypt,4,1670,0.24
+MLOps,Italy,4,1670,0.24
+MLOps,Serbia,4,1670,0.24
+MLOps,Colombia,3,1670,0.18
+MLOps,Finland,3,1670,0.18
+MLOps,Hong Kong,3,1670,0.18
+MLOps,Latvia,3,1670,0.18
+MLOps,Lithuania,3,1670,0.18
+MLOps,Saudi Arabia,3,1670,0.18
+MLOps,Costa Rica,2,1670,0.12
+MLOps,Indonesia,2,1670,0.12
+MLOps,Lebanon,2,1670,0.12
+MLOps,Luxembourg,2,1670,0.12
+MLOps,Norway,2,1670,0.12
+MLOps,Taiwan,2,1670,0.12
+MLOps,Cyprus,1,1670,0.06
+MLOps,Georgia,1,1670,0.06
+MLOps,Kazakhstan,1,1670,0.06
+MLOps,Kenya,1,1670,0.06
+MLOps,Morocco,1,1670,0.06
+MLOps,Nigeria,1,1670,0.06
+MLOps,Panama,1,1670,0.06
+MLOps,Philippines,1,1670,0.06
+MLOps,South Africa,1,1670,0.06
+MLOps,Turkey,1,1670,0.06
+Machine Learning,United States,1587,3738,42.46
+Machine Learning,Unknown,592,3738,15.84
+Machine Learning,India,397,3738,10.62
+Machine Learning,United Kingdom,189,3738,5.06
+Machine Learning,Canada,120,3738,3.21
+Machine Learning,Germany,98,3738,2.62
+Machine Learning,France,74,3738,1.98
+Machine Learning,Singapore,61,3738,1.63
+Machine Learning,Poland,43,3738,1.15
+Machine Learning,Brazil,31,3738,0.83
+Machine Learning,Netherlands,29,3738,0.78
+Machine Learning,Switzerland,26,3738,0.7
+Machine Learning,South Korea,25,3738,0.67
+Machine Learning,Australia,24,3738,0.64
+Machine Learning,Spain,24,3738,0.64
+Machine Learning,China,21,3738,0.56
+Machine Learning,Ireland,20,3738,0.54
+Machine Learning,Portugal,20,3738,0.54
+Machine Learning,Greece,15,3738,0.4
+Machine Learning,Israel,14,3738,0.37
+Machine Learning,Mexico,14,3738,0.37
+Machine Learning,Pakistan,14,3738,0.37
+Machine Learning,Belgium,13,3738,0.35
+Machine Learning,Bulgaria,13,3738,0.35
+Machine Learning,Hong Kong,13,3738,0.35
+Machine Learning,Hungary,13,3738,0.35
+Machine Learning,Malaysia,13,3738,0.35
+Machine Learning,South Africa,13,3738,0.35
+Machine Learning,Argentina,12,3738,0.32
+Machine Learning,Japan,12,3738,0.32
+Machine Learning,Philippines,12,3738,0.32
+Machine Learning,Romania,12,3738,0.32
+Machine Learning,Sweden,11,3738,0.29
+Machine Learning,Egypt,10,3738,0.27
+Machine Learning,Italy,10,3738,0.27
+Machine Learning,Serbia,10,3738,0.27
+Machine Learning,Taiwan,10,3738,0.27
+Machine Learning,United Arab Emirates,10,3738,0.27
+Machine Learning,Czechia,9,3738,0.24
+Machine Learning,Ukraine,9,3738,0.24
+Machine Learning,Finland,8,3738,0.21
+Machine Learning,Indonesia,8,3738,0.21
+Machine Learning,Denmark,7,3738,0.19
+Machine Learning,Austria,6,3738,0.16
+Machine Learning,Colombia,5,3738,0.13
+Machine Learning,Cyprus,5,3738,0.13
+Machine Learning,Vietnam,5,3738,0.13
+Machine Learning,Norway,4,3738,0.11
+Machine Learning,Chile,3,3738,0.08
+Machine Learning,Croatia,3,3738,0.08
+Machine Learning,Estonia,3,3738,0.08
+Machine Learning,Lebanon,3,3738,0.08
+Machine Learning,Lithuania,3,3738,0.08
+Machine Learning,Saudi Arabia,3,3738,0.08
+Machine Learning,Slovenia,3,3738,0.08
+Machine Learning,Costa Rica,2,3738,0.05
+Machine Learning,Luxembourg,2,3738,0.05
+Machine Learning,New Zealand,2,3738,0.05
+Machine Learning,Nigeria,2,3738,0.05
+Machine Learning,Slovakia,2,3738,0.05
+Machine Learning,Tunisia,2,3738,0.05
+Machine Learning,Turkey,2,3738,0.05
+Machine Learning,Bangladesh,1,3738,0.03
+Machine Learning,Bolivia,1,3738,0.03
+Machine Learning,Kenya,1,3738,0.03
+Machine Learning,Latvia,1,3738,0.03
+Machine Learning,Malta,1,3738,0.03
+Machine Learning,Moldova,1,3738,0.03
+Machine Learning,Mongolia,1,3738,0.03
+Machine Learning,Morocco,1,3738,0.03
+Machine Learning,Nepal,1,3738,0.03
+Machine Learning,Peru,1,3738,0.03
+Machine Learning,Sri Lanka,1,3738,0.03
+Machine Learning,Thailand,1,3738,0.03
+NLP,United States,40,152,26.32
+NLP,Germany,18,152,11.84
+NLP,India,11,152,7.24
+NLP,Unknown,11,152,7.24
+NLP,Belgium,9,152,5.92
+NLP,United Kingdom,8,152,5.26
+NLP,Canada,7,152,4.61
+NLP,Singapore,6,152,3.95
+NLP,France,5,152,3.29
+NLP,Japan,5,152,3.29
+NLP,Poland,4,152,2.63
+NLP,Spain,3,152,1.97
+NLP,Austria,2,152,1.32
+NLP,Colombia,2,152,1.32
+NLP,Czechia,2,152,1.32
+NLP,Greece,2,152,1.32
+NLP,Mexico,2,152,1.32
+NLP,China,1,152,0.66
+NLP,Croatia,1,152,0.66
+NLP,Estonia,1,152,0.66
+NLP,Finland,1,152,0.66
+NLP,Ireland,1,152,0.66
+NLP,Luxembourg,1,152,0.66
+NLP,Philippines,1,152,0.66
+NLP,Portugal,1,152,0.66
+NLP,Romania,1,152,0.66
+NLP,Saudi Arabia,1,152,0.66
+NLP,South Korea,1,152,0.66
+NLP,Switzerland,1,152,0.66
+NLP,Tunisia,1,152,0.66
+NLP,Ukraine,1,152,0.66
+NLP,United Arab Emirates,1,152,0.66
+Responsible AI,United States,164,460,35.65
+Responsible AI,Unknown,64,460,13.91
+Responsible AI,India,52,460,11.3
+Responsible AI,Singapore,27,460,5.87
+Responsible AI,Canada,25,460,5.43
+Responsible AI,United Kingdom,17,460,3.7
+Responsible AI,Germany,14,460,3.04
+Responsible AI,Australia,10,460,2.17
+Responsible AI,France,8,460,1.74
+Responsible AI,Netherlands,8,460,1.74
+Responsible AI,Poland,8,460,1.74
+Responsible AI,Denmark,5,460,1.09
+Responsible AI,Italy,5,460,1.09
+Responsible AI,Spain,5,460,1.09
+Responsible AI,Belgium,4,460,0.87
+Responsible AI,Japan,4,460,0.87
+Responsible AI,Czechia,3,460,0.65
+Responsible AI,Ireland,3,460,0.65
+Responsible AI,Switzerland,3,460,0.65
+Responsible AI,Brazil,2,460,0.43
+Responsible AI,Hong Kong,2,460,0.43
+Responsible AI,Malaysia,2,460,0.43
+Responsible AI,Mexico,2,460,0.43
+Responsible AI,New Zealand,2,460,0.43
+Responsible AI,Portugal,2,460,0.43
+Responsible AI,Sweden,2,460,0.43
+Responsible AI,United Arab Emirates,2,460,0.43
+Responsible AI,Austria,1,460,0.22
+Responsible AI,China,1,460,0.22
+Responsible AI,Colombia,1,460,0.22
+Responsible AI,Finland,1,460,0.22
+Responsible AI,Greece,1,460,0.22
+Responsible AI,Hungary,1,460,0.22
+Responsible AI,Israel,1,460,0.22
+Responsible AI,Norway,1,460,0.22
+Responsible AI,Philippines,1,460,0.22
+Responsible AI,Romania,1,460,0.22
+Responsible AI,Saudi Arabia,1,460,0.22
+Responsible AI,Slovakia,1,460,0.22
+Responsible AI,South Africa,1,460,0.22
+Responsible AI,Thailand,1,460,0.22
+Responsible AI,Vietnam,1,460,0.22
+Robotics AI,United States,416,752,55.32
+Robotics AI,Germany,55,752,7.31
+Robotics AI,Switzerland,34,752,4.52
+Robotics AI,United Kingdom,29,752,3.86
+Robotics AI,Singapore,26,752,3.46
+Robotics AI,Belgium,15,752,1.99
+Robotics AI,Canada,15,752,1.99
+Robotics AI,China,15,752,1.99
+Robotics AI,Mexico,15,752,1.99
+Robotics AI,India,14,752,1.86
+Robotics AI,Netherlands,13,752,1.73
+Robotics AI,South Korea,12,752,1.6
+Robotics AI,Japan,11,752,1.46
+Robotics AI,Unknown,10,752,1.33
+Robotics AI,Poland,9,752,1.2
+Robotics AI,France,7,752,0.93
+Robotics AI,United Arab Emirates,7,752,0.93
+Robotics AI,Italy,6,752,0.8
+Robotics AI,Spain,6,752,0.8
+Robotics AI,Greece,4,752,0.53
+Robotics AI,Israel,4,752,0.53
+Robotics AI,Austria,3,752,0.4
+Robotics AI,Norway,3,752,0.4
+Robotics AI,Portugal,3,752,0.4
+Robotics AI,Australia,2,752,0.27
+Robotics AI,Brazil,2,752,0.27
+Robotics AI,Hungary,2,752,0.27
+Robotics AI,Ireland,2,752,0.27
+Robotics AI,Sweden,2,752,0.27
+Robotics AI,Taiwan,2,752,0.27
+Robotics AI,Vietnam,2,752,0.27
+Robotics AI,Croatia,1,752,0.13
+Robotics AI,Czechia,1,752,0.13
+Robotics AI,Estonia,1,752,0.13
+Robotics AI,Finland,1,752,0.13
+Robotics AI,Mongolia,1,752,0.13
+Robotics AI,Romania,1,752,0.13
+Speech and Audio AI,United States,46,89,51.69
+Speech and Audio AI,India,14,89,15.73
+Speech and Audio AI,United Kingdom,7,89,7.87
+Speech and Audio AI,Unknown,5,89,5.62
+Speech and Audio AI,Germany,4,89,4.49
+Speech and Audio AI,Canada,2,89,2.25
+Speech and Audio AI,Netherlands,2,89,2.25
+Speech and Audio AI,Philippines,2,89,2.25
+Speech and Audio AI,France,1,89,1.12
+Speech and Audio AI,Greece,1,89,1.12
+Speech and Audio AI,Israel,1,89,1.12
+Speech and Audio AI,Saudi Arabia,1,89,1.12
+Speech and Audio AI,Singapore,1,89,1.12
+Speech and Audio AI,Spain,1,89,1.12
+Speech and Audio AI,Switzerland,1,89,1.12

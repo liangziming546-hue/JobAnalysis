@@ -1,0 +1,85 @@
+﻿job_category,experience_group,jobs,group_jobs,rate_pct
+AI Evaluation,Unknown,68,170,40.0
+AI Evaluation,3-5,39,170,22.94
+AI Evaluation,1-2,36,170,21.18
+AI Evaluation,6-10,27,170,15.88
+AI Product,Unknown,879,2046,42.96
+AI Product,3-5,576,2046,28.15
+AI Product,6-10,326,2046,15.93
+AI Product,1-2,213,2046,10.41
+AI Product,11+,52,2046,2.54
+AI Research,Unknown,1662,3091,53.77
+AI Research,3-5,801,3091,25.91
+AI Research,1-2,319,3091,10.32
+AI Research,6-10,263,3091,8.51
+AI Research,11+,46,3091,1.49
+Agentic AI,Unknown,927,2180,42.52
+Agentic AI,3-5,546,2180,25.05
+Agentic AI,6-10,360,2180,16.51
+Agentic AI,1-2,268,2180,12.29
+Agentic AI,11+,79,2180,3.62
+Artificial Intelligence,Unknown,2173,5359,40.55
+Artificial Intelligence,3-5,1544,5359,28.81
+Artificial Intelligence,1-2,856,5359,15.97
+Artificial Intelligence,6-10,671,5359,12.52
+Artificial Intelligence,11+,115,5359,2.15
+Computer Vision,Unknown,242,578,41.87
+Computer Vision,3-5,203,578,35.12
+Computer Vision,1-2,82,578,14.19
+Computer Vision,6-10,48,578,8.3
+Computer Vision,11+,3,578,0.52
+Data Engineering (AI/ML),3-5,2523,6658,37.89
+Data Engineering (AI/ML),Unknown,2326,6658,34.94
+Data Engineering (AI/ML),6-10,823,6658,12.36
+Data Engineering (AI/ML),1-2,799,6658,12.0
+Data Engineering (AI/ML),11+,187,6658,2.81
+Data Science,Unknown,1936,4884,39.64
+Data Science,3-5,1478,4884,30.26
+Data Science,1-2,730,4884,14.95
+Data Science,6-10,670,4884,13.72
+Data Science,11+,70,4884,1.43
+Deep Learning,Unknown,70,136,51.47
+Deep Learning,3-5,34,136,25.0
+Deep Learning,1-2,13,136,9.56
+Deep Learning,6-10,12,136,8.82
+Deep Learning,11+,7,136,5.15
+Generative AI,Unknown,336,824,40.78
+Generative AI,3-5,211,824,25.61
+Generative AI,1-2,127,824,15.41
+Generative AI,6-10,126,824,15.29
+Generative AI,11+,24,824,2.91
+Large Language Models,Unknown,424,997,42.53
+Large Language Models,3-5,311,997,31.19
+Large Language Models,1-2,103,997,10.33
+Large Language Models,11+,93,997,9.33
+Large Language Models,6-10,66,997,6.62
+MLOps,Unknown,590,1670,35.33
+MLOps,3-5,550,1670,32.93
+MLOps,6-10,284,1670,17.01
+MLOps,1-2,200,1670,11.98
+MLOps,11+,46,1670,2.75
+Machine Learning,3-5,1506,3738,40.29
+Machine Learning,Unknown,1246,3738,33.33
+Machine Learning,6-10,400,3738,10.7
+Machine Learning,1-2,393,3738,10.51
+Machine Learning,11+,193,3738,5.16
+NLP,Unknown,70,152,46.05
+NLP,3-5,47,152,30.92
+NLP,1-2,16,152,10.53
+NLP,6-10,16,152,10.53
+NLP,11+,3,152,1.97
+Responsible AI,Unknown,195,460,42.39
+Responsible AI,3-5,134,460,29.13
+Responsible AI,6-10,73,460,15.87
+Responsible AI,1-2,38,460,8.26
+Responsible AI,11+,20,460,4.35
+Robotics AI,Unknown,323,752,42.95
+Robotics AI,3-5,237,752,31.52
+Robotics AI,1-2,101,752,13.43
+Robotics AI,6-10,82,752,10.9
+Robotics AI,11+,9,752,1.2
+Speech and Audio AI,Unknown,35,89,39.33
+Speech and Audio AI,1-2,21,89,23.6
+Speech and Audio AI,3-5,20,89,22.47
+Speech and Audio AI,6-10,10,89,11.24
+Speech and Audio AI,11+,3,89,3.37

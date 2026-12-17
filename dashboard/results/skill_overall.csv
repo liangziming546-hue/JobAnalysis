@@ -1,0 +1,446 @@
+﻿skill,jobs,rate_pct
+Python,9669,28.62
+SQL,4617,13.67
+Large Language Models,3115,9.22
+Azure,2790,8.26
+AI Agents,2648,7.84
+AWS,2631,7.79
+Statistics,2612,7.73
+PyTorch,2385,7.06
+CI/CD,2215,6.56
+Git,2111,6.25
+Google Cloud Platform,1951,5.77
+Apache Spark,1832,5.42
+Data Modeling,1794,5.31
+Data Quality,1766,5.23
+Databricks,1716,5.08
+Kubernetes,1560,4.62
+TensorFlow,1528,4.52
+Docker,1508,4.46
+ETL / ELT,1471,4.35
+RAG,1388,4.11
+Computer Vision,1387,4.11
+MLOps,1296,3.84
+Prompt Engineering,1238,3.66
+Java,1229,3.64
+C++,1211,3.58
+Snowflake,1189,3.52
+NLP,1088,3.22
+Distributed Systems,1030,3.05
+Airflow,958,2.84
+Tool Use / Function Calling,953,2.82
+LangChain,912,2.7
+Fine-tuning,896,2.65
+scikit-learn,877,2.6
+TypeScript,856,2.53
+Model Evaluation,842,2.49
+A/B Testing,818,2.42
+DevOps,799,2.37
+Infrastructure as Code,763,2.26
+Terraform,734,2.17
+LangGraph,729,2.16
+CI/CD Pipelines,713,2.11
+Embeddings,710,2.1
+Pandas,700,2.07
+Time Series,697,2.06
+Power BI,686,2.03
+AI Ethics,677,2.0
+R,669,1.98
+BigQuery,637,1.89
+Model Serving,630,1.86
+Kafka,612,1.81
+Linux,608,1.8
+PostgreSQL,605,1.79
+Data Storytelling,599,1.77
+Go,583,1.73
+Model Context Protocol,564,1.67
+Guardrails,556,1.65
+Scala,553,1.64
+Tableau,536,1.59
+Claude Code,520,1.54
+NumPy,514,1.52
+JavaScript,510,1.51
+Feature Engineering,501,1.48
+OpenAI API,495,1.47
+Design Patterns,493,1.46
+Data Mesh,490,1.45
+MLflow,482,1.43
+Microservices,480,1.42
+Claude,477,1.41
+Neural Networks,475,1.41
+Multimodal Models,464,1.37
+REST APIs,456,1.35
+NoSQL,455,1.35
+Vector Databases,455,1.35
+Reinforcement Learning,453,1.34
+dbt,441,1.31
+Multi-Agent Systems,433,1.28
+Privacy & Security,430,1.27
+Azure ML,423,1.25
+GPU Programming,415,1.23
+GitHub Copilot,415,1.23
+Amazon S3,410,1.21
+Hadoop,401,1.19
+Hugging Face,395,1.17
+AI Governance,393,1.16
+FastAPI,390,1.15
+Code Review,384,1.14
+SaaS Platforms,381,1.13
+Redshift,380,1.12
+Vertex AI,349,1.03
+JAX,336,0.99
+React,332,0.98
+LlamaIndex,331,0.98
+Cursor,328,0.97
+Amazon SageMaker,326,0.96
+AWS IAM,324,0.96
+Bash,321,0.95
+AWS Bedrock,320,0.95
+Clustering,312,0.92
+Transformers,306,0.91
+Distributed Training,304,0.9
+Microsoft Excel,292,0.86
+Azure Data Factory,287,0.85
+C#,283,0.84
+Gemini,282,0.83
+vLLM,280,0.83
+CrewAI,273,0.81
+Azure DevOps,272,0.81
+Causal Inference,266,0.79
+Node.js,264,0.78
+AWS Glue,258,0.76
+Context Engineering,255,0.75
+Microsoft Fabric,255,0.75
+Explainability,254,0.75
+AutoGen,253,0.75
+Experimental Design,252,0.75
+GPT,248,0.73
+SQL Server,244,0.72
+AWS Lambda,239,0.71
+Data Lineage,239,0.71
+CUDA,237,0.7
+Anthropic API,234,0.69
+Model Registry,232,0.69
+MySQL,232,0.69
+SDLC,232,0.69
+C,229,0.68
+Rust,224,0.66
+Anomaly Detection,221,0.65
+Prefect / Dagster,219,0.65
+Model Monitoring,209,0.62
+Quantization,208,0.62
+Serverless,207,0.61
+Salesforce,202,0.6
+Chunking Strategies,200,0.59
+MongoDB,196,0.58
+Semantic Kernel,196,0.58
+Oracle,193,0.57
+Kubeflow,192,0.57
+XGBoost,192,0.57
+OpenAI Codex,191,0.57
+JSON,190,0.56
+Pinecone,190,0.56
+Semantic Search,188,0.56
+Testing & QA,185,0.55
+MCP Servers,184,0.54
+Parquet / Arrow,183,0.54
+Azure AI Foundry,178,0.53
+Dremio,177,0.52
+Sensor Fusion,175,0.52
+Elasticsearch,173,0.51
+Keras,173,0.51
+Hypothesis Testing,171,0.51
+LLM Orchestration,168,0.5
+ROS,167,0.49
+LangSmith,166,0.49
+Looker,166,0.49
+AI Evaluation Practice,164,0.49
+Adversarial Robustness,164,0.49
+Grafana,164,0.49
+Hive,163,0.48
+OAuth / OIDC,163,0.48
+Cost Optimization,162,0.48
+Numerical Methods,160,0.47
+Audio Processing,155,0.46
+PII Handling,150,0.44
+Ray,150,0.44
+Amazon EMR,149,0.44
+Compliance Frameworks,147,0.44
+Async Programming,146,0.43
+Autonomous Driving,146,0.43
+OpenTelemetry,144,0.43
+FinOps,143,0.42
+MATLAB,143,0.42
+HTML,142,0.42
+Matplotlib,142,0.42
+SLOs and SLAs,142,0.42
+RLHF,140,0.41
+Agent Memory,138,0.41
+Flink,137,0.41
+RBAC,137,0.41
+Microsoft Copilot Studio,133,0.39
+Azure Databricks,130,0.38
+Prometheus,130,0.38
+SAP,130,0.38
+Flask,127,0.38
+Spark SQL,125,0.37
+IoT,124,0.37
+Azure AI Search,122,0.36
+Azure Synapse,122,0.36
+SAS,122,0.36
+pgvector,122,0.36
+Linear Algebra,121,0.36
+Red Teaming,121,0.36
+Streamlit,120,0.36
+Reranking,119,0.35
+LoRA / PEFT,118,0.35
+GraphQL,116,0.34
+Model Distillation,115,0.34
+Synthetic Data,113,0.33
+LLM Inference Optimization,110,0.33
+Weaviate,110,0.33
+Microsoft Entra ID,109,0.32
+Google ADK,108,0.32
+Object Detection,108,0.32
+Speech Recognition,107,0.32
+Google Dataflow,105,0.31
+OpenCV,105,0.31
+RAG Architectures,105,0.31
+ServiceNow,104,0.31
+Jupyter,103,0.3
+Pub/Sub,103,0.3
+CRM Systems,102,0.3
+Llama,102,0.3
+Amazon ECS,100,0.3
+Bayesian Methods,100,0.3
+Hybrid Search,100,0.3
+Exploratory Data Analysis,99,0.29
+Redis,98,0.29
+Amazon EC2,96,0.28
+Informatica,96,0.28
+Message Queues,96,0.28
+AI Safety,93,0.28
+Agent2Agent Protocol,93,0.28
+Change Data Capture,93,0.28
+ONNX,93,0.28
+Spring Boot,93,0.28
+Cloud Run,92,0.27
+Databricks Workflows,92,0.27
+Econometrics,92,0.27
+Palantir Foundry,91,0.27
+Plotly,91,0.27
+Next.js,90,0.27
+DynamoDB,89,0.26
+LightGBM,89,0.26
+FAISS,88,0.26
+Fivetran,88,0.26
+GPU Infrastructure,85,0.25
+Site Reliability Engineering,85,0.25
+DevSecOps,84,0.25
+Regression,84,0.25
+Sentiment Analysis,84,0.25
+Triton,84,0.25
+Azure Key Vault,83,0.25
+Azure SQL,83,0.25
+Control Systems,83,0.25
+3D Vision,82,0.24
+High Performance Computing,82,0.24
+Motion Planning,82,0.24
+OpenAI Agents SDK,82,0.24
+Helm,80,0.24
+Datadog,79,0.23
+Neo4j,79,0.23
+CSS,77,0.23
+Delta Live Tables,77,0.23
+Gradient Boosting,77,0.23
+Zapier,77,0.23
+Azure Monitor,76,0.22
+Amazon VPC,75,0.22
+Django,75,0.22
+gRPC,75,0.22
+Foundation Models,73,0.22
+Tokenization,73,0.22
+Apache NiFi,71,0.21
+Snowpark,71,0.21
+Weights & Biases,71,0.21
+AI-Assisted Development,70,0.21
+Microsoft 365,70,0.21
+Mistral,69,0.2
+Security Certification,68,0.2
+Structured Output,68,0.2
+OCR,66,0.2
+Probability,66,0.2
+Milvus,65,0.19
+Snowflake Cortex,65,0.19
+DeepEval,64,0.19
+Qlik,64,0.19
+API Gateway,63,0.19
+Cassandra,62,0.18
+XML,62,0.18
+Information Extraction,61,0.18
+LLM-as-Judge,61,0.18
+Random Forest,60,0.18
+AI Observability,59,0.17
+Argo,59,0.17
+Kotlin,59,0.17
+Simulation,59,0.17
+Talend,59,0.17
+AWS Certification,58,0.17
+Azure AI Services,57,0.17
+ClickHouse,57,0.17
+Hyperparameter Tuning,57,0.17
+Azure Logic Apps,56,0.17
+CosmosDB,55,0.16
+Polars,54,0.16
+SSIS,54,0.16
+DAX,53,0.16
+Pydantic,53,0.16
+Speech Enhancement,53,0.16
+spaCy,53,0.16
+Azure Bicep,52,0.15
+EHR Systems,52,0.15
+Gurobi,52,0.15
+Microsoft Purview,52,0.15
+Batch Inference,51,0.15
+GRPO,51,0.15
+Claude Agent SDK,50,0.15
+Qdrant,50,0.15
+Agent Evaluation,49,0.15
+Figma,49,0.15
+Imitation Learning,49,0.15
+Vertica,49,0.15
+Haystack,48,0.14
+SQL CTEs & Window Functions,48,0.14
+NLTK,47,0.14
+Architecture Decision Records,46,0.14
+Manufacturing Execution Systems,45,0.13
+LLM Observability,44,0.13
+Text Classification,44,0.13
+Arize,43,0.13
+Feature Store,43,0.13
+CNN,42,0.12
+Google Dataproc,42,0.12
+Vue,42,0.12
+Playwright,41,0.12
+Text-to-Speech,41,0.12
+Event-Driven Architecture,40,0.12
+Image Segmentation,40,0.12
+Recommender Systems,40,0.12
+Support Vector Machine,40,0.12
+Fairness & Bias,39,0.12
+Ruby,39,0.12
+ELK Stack,38,0.11
+Named Entity Recognition,38,0.11
+GANs,37,0.11
+Databricks Certification,36,0.11
+Dimensionality Reduction,36,0.11
+Splunk,36,0.11
+InfiniBand,34,0.1
+Optimization,34,0.1
+Stripe,34,0.1
+Manipulation,33,0.1
+Vision-Language-Action Models,33,0.1
+Amazon EventBridge,32,0.09
+Azure OpenAI,32,0.09
+BERT,32,0.09
+Benchmark Design,32,0.09
+HBase,32,0.09
+Image Classification,32,0.09
+Pydantic AI,32,0.09
+Qwen,31,0.09
+RNN / LSTM,31,0.09
+Braintrust,30,0.09
+Monte Carlo Methods,30,0.09
+Ollama,30,0.09
+Vertex AI Search,30,0.09
+DVC,29,0.09
+ETL Processes,29,0.09
+Transfer Learning,29,0.09
+Wav2Vec,29,0.09
+Diffusion Models,28,0.08
+Graph Theory,28,0.08
+Medical Imaging,28,0.08
+SPSS,28,0.08
+FHIR,27,0.08
+Remote Sensing,27,0.08
+Airbyte,26,0.08
+Voice Agents,26,0.08
+Dask,24,0.07
+NCCL,24,0.07
+Video Understanding,24,0.07
+LiteLLM,23,0.07
+PMP,23,0.07
+Pose Estimation,23,0.07
+Annotation & Data Labeling,22,0.07
+D3.js,22,0.07
+Vue.js,22,0.07
+Windsurf,22,0.07
+llama.cpp,22,0.07
+ChromaDB,21,0.06
+DuckDB,21,0.06
+GCP Certification,21,0.06
+Gensim,21,0.06
+Optical Flow,21,0.06
+Topic Modeling,21,0.06
+DeepSeek,20,0.06
+Graph Machine Learning,20,0.06
+Survival Analysis,20,0.06
+YOLO,20,0.06
+Perl,19,0.06
+Chain-of-Thought Reasoning,18,0.05
+Kubernetes Certification,18,0.05
+Question Answering,18,0.05
+Cohere,16,0.05
+PHP,16,0.05
+Swift,16,0.05
+VBA,16,0.05
+Text Generation,15,0.04
+Scaling Laws,14,0.04
+DSPy,13,0.04
+Image Generation,13,0.04
+Verilog,13,0.04
+Offline RL,12,0.04
+Sentry,12,0.04
+CatBoost,11,0.03
+Firebase,11,0.03
+Fortran,11,0.03
+Google BigQuery ML,11,0.03
+Julia,11,0.03
+Whisper,11,0.03
+SageMaker Pipelines,10,0.03
+Albumentations,9,0.03
+Multilingual NLP,8,0.02
+Replit Agent,8,0.02
+Stanza,8,0.02
+InfluxDB,7,0.02
+PyTorch Lightning,7,0.02
+WCAG Accessibility,7,0.02
+Azure Certification,6,0.02
+Gymnasium,6,0.02
+Replicate,6,0.02
+Summarization,6,0.02
+Haskell,5,0.01
+Information Theory,5,0.01
+Machine Translation,5,0.01
+Shadow Deployment,5,0.01
+Speaker Diarization,5,0.01
+Together AI,5,0.01
+AI Alignment,4,0.01
+ClearML,4,0.01
+Mechanistic Interpretability,4,0.01
+Multi-Armed Bandits,4,0.01
+Music Information Retrieval,4,0.01
+SQLite,4,0.01
+Bias Auditing,3,0.01
+Comet ML,3,0.01
+Coreference Resolution,3,0.01
+LanceDB,3,0.01
+Metaflow,3,0.01
+Assembly,1,0.0
+Devin,1,0.0
+Generative AI,1,0.0
+Groq,1,0.0
+Model Cards,1,0.0
+Redis Vector,1,0.0
+Streamlit Apps,1,0.0
+Vespa,1,0.0
